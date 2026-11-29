@@ -6,7 +6,7 @@
   "title": "Inflation, Interest Rates & the Economy",
   "goal": "Understand how inflation is measured, what drives it, and how central banks use interest rates to steer the economy.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "In June 2022, prices were up 9.1% in a year.",
-      "body": "That was the biggest 12-month rise in U.S. consumer prices since 1981. Groceries, rent, gas: almost everything cost noticeably more than the year before. Why does that happen, and what can anyone do about it?",
+      "body": "That was the biggest 12-month rise in U.S. consumer prices since 1981. Groceries, rent, gas: almost everything cost more. **Why, and what can anyone do about it?**",
       "visual": {
         "kind": "bigNumber",
         "value": 9.1,
@@ -35,7 +35,7 @@
         "s4"
       ],
       "heading": "What inflation is",
-      "body": "Inflation is a general and ongoing rise in the level of prices across an entire economy. Not one product getting pricier, but most of them, year after year. The flip side: each dollar buys less. Inflation reduces the buying power of money.",
+      "body": "**Inflation** is a general, ongoing rise in prices across a whole economy. Not one product, but most of them, year after year. The flip side: **each dollar buys less**.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -278,7 +278,7 @@
         "note": "How tightly the money supply drives prices is debated. The equation always holds by definition, but velocity, which looked fairly predictable from 1960 to about 1980, has bounced up and down since, so printing money doesn't translate into inflation in any fixed way."
       },
       "heading": "The quantity equation",
-      "body": "One classic way to link money and prices: the money supply times how often each dollar is spent (velocity) equals the price level times real output. If velocity and output were steady, more money would mean higher prices.",
+      "body": "One classic link: money supply × how often each dollar is spent (**velocity**) = price level × real output. If velocity and output held steady, **more money would mean higher prices**.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -348,7 +348,7 @@
         "s3"
       ],
       "heading": "The Fed's job",
-      "body": "Congress gave the Federal Reserve two goals, the dual mandate: **maximum employment** and **stable prices**. The Fed defines stable prices as inflation of 2% over the longer run, measured by the price index for personal consumption expenditures (PCE).",
+      "body": "Congress gave the Federal Reserve a **dual mandate**: **maximum employment** and **stable prices**. Stable means 2% inflation over the longer run, measured by the PCE price index.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -524,7 +524,7 @@
         "note": "Economists still debate how strong the inflation–unemployment tradeoff is and how much it depends on what people expect inflation to be."
       },
       "heading": "The Phillips curve: a tradeoff that moves",
-      "body": "A Phillips curve shows a tradeoff between unemployment and inflation: push unemployment down and inflation tends to rise. But in the 1970s, both rose together, \"stagflation.\" Once people come to expect inflation, the tradeoff can disappear, and the curve shifts.",
+      "body": "A **Phillips curve** shows a tradeoff: push unemployment down and inflation tends to rise. But in the 1970s both rose together: **stagflation**. Once people expect inflation, the tradeoff can vanish.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.5,
@@ -641,7 +641,7 @@
         "s4"
       ],
       "heading": "When inflation spins out of control",
-      "body": "Hyperinflation destroys a currency. Germany suffered it between 1921 and 1928. In November 2008, Zimbabwe's annual inflation rate reached 79.6 billion percent; prices roughly doubled every day, and in 2009 the country abandoned its currency.",
+      "body": "**Hyperinflation** destroys a currency. Germany suffered it from 1921 to 1928. In November 2008, Zimbabwe hit 79.6 billion percent a year; prices roughly doubled daily. In 2009 it abandoned its currency.",
       "visual": {
         "kind": "bigNumber",
         "value": 79.6,
@@ -730,7 +730,7 @@
         }
       ],
       "dataNote": "Computed with the standard amortization formula; principal and interest only.",
-      "caption": "Going from 3% to 7% raises the monthly payment by about $730, and total interest over 30 years from about $155,000 to about $419,000. That's how higher rates cool the housing market."
+      "caption": "From 3% to 7%, the monthly payment rises about $730, and 30-year interest goes from about $155,000 to $419,000. That's how **higher rates cool housing**."
     },
     {
       "id": "for-you",
@@ -739,7 +739,7 @@
         "s4"
       ],
       "heading": "What it means for you",
-      "body": "Savings: compare your interest rate with inflation, since a positive nominal rate can still be a negative real one. Loans: higher rates raise the cost of new borrowing, especially big, long loans like mortgages. Pay: a raise smaller than inflation is a pay cut in real terms.",
+      "body": "**Savings**: a positive rate below inflation is a real loss. **Loans**: higher rates make big, long loans like mortgages cost more. **Pay**: a raise below inflation is a real pay cut.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -779,7 +779,7 @@
         "s3"
       ],
       "heading": "Why it matters",
-      "body": "Interest-rate decisions ripple into almost every financial choice you'll make: what a mortgage costs, what your savings earn, whether employers are hiring. Knowing the mechanism makes the headlines make sense. This is general education, not financial advice.",
+      "body": "Rate decisions ripple into what a mortgage costs, what savings earn, and whether employers hire. **Knowing the mechanism makes the headlines make sense.** General education, not financial advice.",
       "visual": {
         "kind": "symbol",
         "name": "chart.line.uptrend.xyaxis",

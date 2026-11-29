@@ -6,12 +6,12 @@
   "title": "Money, Interest & Compounding",
   "goal": "Understand what money does, how simple and compound interest differ, and why time is the strongest lever.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook", "type": "hook", "computed": "$1,000 × 1.07^40",
       "headline": "$1,000, left alone for 40 years.",
-      "body": "At 7% a year, it grows to about **$14,974**, and nobody added a cent. This lesson is about where the other $13,974 came from, and why the same math works against you on debt.",
+      "body": "At 7% a year, it grows to about **$14,974**, and nobody added a cent. Where did the other $13,974 come from? And why does the same math **work against you on debt**?",
       "visual": { "kind": "bigNumber", "value": 14974.46, "decimals": 0, "prefix": "$", "label": "after 40 years at 7%", "countUp": true,
                   "dataKind": "computed", "dataNote": "1,000 × 1.07^40. A steady 7% is a simplification; real returns go up and down.",
                   "accessibilityLabel": "About fourteen thousand nine hundred seventy-four dollars." }
@@ -19,7 +19,7 @@
     {
       "id": "functions", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "What money is for",
-      "body": "Economists define money by what it does. It's a **medium of exchange** (it sits between buyer and seller), a **store of value** (it keeps buying power over time), a **unit of account** (the ruler we measure prices with) and a **standard of deferred payment** (debts are written in it).",
+      "body": "Money is defined by what it does. A **medium of exchange**. A **store of value**. A **unit of account**: the ruler for prices. A **standard of deferred payment**: debts are written in it.",
       "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "a", "label": "Medium of exchange", "symbol": "arrow.left.arrow.right", "style": "filled", "step": 1 },
@@ -31,7 +31,7 @@
     {
       "id": "barter", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Why not just trade?",
-      "body": "Barter, trading one good straight for another, needs a **double coincidence of wants**: each person must want exactly what the other has. A baker who wants shoes has to find a shoemaker who wants bread. Money breaks that chain, which is why barter is so inefficient for a modern economy.",
+      "body": "**Barter** needs a **double coincidence of wants**: a baker who wants shoes must find a shoemaker who wants bread. Money breaks that chain.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "baker", "label": "Baker", "detail": "wants shoes", "symbol": "birthday.cake", "style": "outline", "step": 1 },
@@ -71,7 +71,7 @@
     {
       "id": "formula", "type": "textVisual",
       "heading": "The whole idea in one line",
-      "body": "**P** is what you start with, **r** the yearly rate, **n** how many times a year interest is added, and **t** the number of years. Because **t** sits in the exponent, growth multiplies instead of adding.",
+      "body": "**P** is what you start with, **r** the yearly rate, **n** how often interest is added per year, **t** the years. Since **t** is in the exponent, growth **multiplies instead of adding**.",
       "visual": { "kind": "formula", "parts": [
         { "text": "A", "label": "final amount" }, { "text": " = " }, { "text": "P", "label": "start" },
         { "text": "(1 + " }, { "text": "r", "label": "rate" }, { "text": "/" }, { "text": "n", "label": "times / yr" }, { "text": ")" },
@@ -94,7 +94,7 @@
     {
       "id": "rule-of-72", "type": "textVisual", "computed": "72 ÷ 7 = 10.3; exact doubling time = ln 2 ÷ ln 1.07 = 10.24 years",
       "heading": "A shortcut: the rule of 72",
-      "body": "Divide 72 by the yearly percentage rate to estimate how many years it takes to double. At 7%, 72 ÷ 7 ≈ 10.3 years. The exact answer is 10.24, close enough for mental math. It's an approximation that works best for rates in the single digits.",
+      "body": "Divide 72 by the rate to estimate the years to double. At 7%: 72 ÷ 7 ≈ 10.3 years (exactly 10.24). **Works best for single-digit rates.**",
       "visual": { "kind": "formula", "parts": [
         { "text": "72", "color": "ink" }, { "text": " ÷ " }, { "text": "rate", "label": "% per year" }, { "text": " ≈ " }, { "text": "years", "label": "to double" } ],
         "accessibilityLabel": "Seventy-two divided by the yearly rate is about the number of years to double." }
@@ -112,7 +112,7 @@
     {
       "id": "card-rate", "type": "textVisual", "sourceRefs": ["s2", "s3"],
       "heading": "Compounding against you",
-      "body": "On debt, the same math runs in reverse. Credit card interest is quoted as a yearly rate called the **annual percentage rate (APR)**. Across all accounts at US banks, the average was about 21% in the third quarter of 2026.",
+      "body": "On debt, the math runs in reverse. Card interest is quoted as an **annual percentage rate (APR)**. Across US bank accounts, the average was about **21%** in the third quarter of 2026.",
       "visual": { "kind": "bigNumber", "value": 21.19, "decimals": 2, "suffix": "%", "label": "average credit card APR, all accounts, Q3 2026 (preliminary)", "countUp": true, "dataKind": "sourced",
                   "accessibilityLabel": "Twenty-one point one nine percent average credit card interest rate." }
     },
@@ -128,7 +128,7 @@
     {
       "id": "inflation", "type": "textVisual", "computed": "4% − 3% ≈ 1%, an approximation",
       "heading": "Growth you can actually spend",
-      "body": "Prices rise too. If your savings earn 4% while prices rise 3%, your money buys only about 1% more than before. Interest that only keeps pace with rising prices isn't making you richer.",
+      "body": "Prices rise too. Earn 4% while prices rise 3%, and your money buys only about 1% more. **Keeping pace isn't getting richer.**",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "n", "label": "Rate you earn", "detail": "4%", "symbol": "arrow.up", "style": "filled", "step": 1 },
@@ -171,7 +171,7 @@
     {
       "id": "why", "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Compounding is the quiet force behind savings, student loans, mortgages and credit cards. You can't control markets or rates, but you can control when you start, which debts you pay first and how long money gets to grow.",
+      "body": "Compounding drives savings, student loans, mortgages and credit cards. You can't control rates, but you control **when you start**, which debts you pay first, and how long money grows.",
       "visual": { "kind": "symbol", "name": "leaf.arrow.triangle.circlepath", "caption": "Small, early, steady",
                   "accessibilityLabel": "A leaf with circular arrows, standing for steady growth." }
     },

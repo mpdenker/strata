@@ -6,11 +6,11 @@
   "title": "Social Influence & Persuasion",
   "goal": "See how other people shape what we do through conformity, obedience and norms, and how persuasion works.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
       "headline": "Which line matches? Everyone else just gave the wrong answer.",
-      "body": "You can see the right answer plainly. One by one, the people before you name a different line, calmly and with confidence. Now it's your turn to say yours out loud.",
+      "body": "The right answer is plain to see. One by one, the people before you name a different line, calmly and confidently. **Now it's your turn.**",
       "visual": { "kind": "shapes", "aspectRatio": 1.6,
         "items": [
           { "shape": "line", "points": [[0.15, 0.2], [0.15, 0.75]], "stroke": "ink", "step": 1 },
@@ -25,7 +25,7 @@
 
     { "id": "asch", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Asch's line experiment",
-      "body": "In the 1950s, Solomon Asch seated one real participant among a group of actors who had been told to give wrong answers on some trials. **76%** of participants went along with the group's wrong answer at least once.",
+      "body": "In the 1950s, Solomon Asch seated one real participant among actors told to give wrong answers on some trials. **76%** went along with the group's wrong answer at least once.",
       "visual": { "kind": "iconArray", "total": 100, "columns": 10, "symbol": "person.fill",
         "groups": [ { "count": 76, "color": "topic", "label": "conformed at least once" }, { "count": 24, "color": "muted", "label": "never conformed" } ],
         "accessibilityLabel": "One hundred figures: seventy-six highlighted for conformed at least once, twenty-four for never." } },
@@ -41,7 +41,7 @@
 
     { "id": "milgram", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Milgram: how far would you go?",
-      "body": "In Stanley Milgram's 1963 study, 40 men were told they were helping test learning. As the \"teacher,\" each was to give shocks to a \"learner\" (an actor, unharmed) for every mistake, in 15-volt steps up to 450 volts. When they hesitated, the experimenter told them to continue. **65%** went all the way to the maximum.",
+      "body": "In Milgram's 1963 study, 40 men were told to shock a \"learner\" (an actor, unharmed) for each mistake, in 15-volt steps up to 450 volts. When they hesitated, they were told to continue. **65%** went to the maximum.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "e", "label": "Experimenter", "detail": "\"Please continue\"", "symbol": "person.badge.shield.checkmark", "style": "outline", "step": 1 },
@@ -63,7 +63,7 @@
     { "id": "prison", "type": "keyIdea", "sourceRefs": ["s2"], "symbol": "exclamationmark.bubble",
       "contested": { "note": "The Stanford Prison Experiment has been criticized since it began: for its ethics, for how participants were recruited, for guidance that may have shaped the guards' behavior, and for how far its results generalize." },
       "statement": "Famous studies need a second look.",
-      "body": "In Philip Zimbardo's 1971 Stanford Prison Experiment, students were assigned to be guards or prisoners. Scheduled to run for several weeks, it was stopped after six days as guards became abusive. It's often told as proof that roles make people cruel. Critics question that conclusion." },
+      "body": "In Zimbardo's 1971 Stanford Prison Experiment, students played guards or prisoners. Planned for weeks, it was stopped after six days as guards turned abusive. It's often told as proof that roles make people cruel. **Critics question that.**" },
 
     { "id": "check-1", "type": "check", "questions": [
       { "id": "c1q1", "kind": "multipleChoice", "sourceRefs": ["s1"],
@@ -77,7 +77,7 @@
 
     { "id": "groupthink", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Groups bend opinions too",
-      "body": "**Groupthink** (Janis, 1972): members shift their opinions to match what they believe the group consensus is, and doubts go unspoken. **Group polarization**: discussion strengthens a group's original leaning. **Social loafing**: people put in less effort when contributions are pooled.",
+      "body": "**Groupthink** (Janis, 1972): people match the perceived consensus and doubts go unspoken. **Group polarization**: discussion strengthens a group's leaning. **Social loafing**: people slack when efforts are pooled.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "g", "label": "Groupthink", "detail": "agree to keep the peace", "symbol": "person.3", "style": "filled", "step": 1 },
@@ -96,7 +96,7 @@
 
     { "id": "two-routes", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Two routes to persuasion",
-      "body": "Richard Petty and John Cacioppo's **elaboration likelihood model** says messages persuade by two routes. The **central route** works through the quality of the arguments, when you're motivated and able to think. The **peripheral route** works through cues, like who is delivering the message, when you aren't.",
+      "body": "The **elaboration likelihood model** (Petty and Cacioppo) has two routes. The **central route**: the strength of the arguments, when you're able and motivated to think. The **peripheral route**: cues like who's speaking, when you aren't.",
       "visual": { "kind": "diagram", "layout": "column",
         "nodes": [
           { "id": "m", "label": "A persuasive message", "symbol": "megaphone", "style": "outline", "step": 1 },
@@ -114,7 +114,7 @@
 
     { "id": "dissonance", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Cognitive dissonance",
-      "body": "Leon Festinger (1957) described the discomfort of holding inconsistent attitudes and behaviors. To ease it, we often change the attitude to fit what we already did. It's one reason commitment techniques like the foot in the door work.",
+      "body": "Leon Festinger (1957) described **cognitive dissonance**: the discomfort of attitudes clashing with actions. To ease it, we often change the attitude to fit what we did. It's why the foot in the door works.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "a", "label": "\"I care about health\"", "symbol": "heart", "style": "outline", "step": 1 },
@@ -142,7 +142,7 @@
 
     { "id": "resist", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Getting back on the central route",
-      "body": "Slow down: pressure works best when you don't think. Ask who benefits from your yes. Separate the message from the messenger: would the argument still convince you from someone you didn't like?",
+      "body": "**Slow down**: pressure works best when you don't think. Ask who benefits from your yes. Would the argument still convince you from someone you didn't like?",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "s", "label": "Slow down", "symbol": "hourglass", "style": "filled", "step": 1 },
@@ -152,7 +152,7 @@
 
     { "id": "why", "type": "textVisual", "sourceRefs": ["s1", "s3"],
       "heading": "Why it matters",
-      "body": "The same forces show up in scams, sales pages, workplaces and online pile-ons. They also work for good: telling people what most others do can spread helpful behavior, like reusing towels. Recognizing the technique gives you back the choice.",
+      "body": "These forces drive scams, sales pages and online pile-ons. They also work for good: telling people what most others do can spread helpful habits. **Spotting the technique gives you back the choice.**",
       "visual": { "kind": "symbol", "name": "person.3", "caption": "We're shaped by the people around us",
         "accessibilityLabel": "A small group of people, standing for social influence." } },
 

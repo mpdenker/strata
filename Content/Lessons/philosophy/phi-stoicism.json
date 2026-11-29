@@ -6,7 +6,7 @@
   "title": "Stoicism",
   "goal": "Understand the Stoics' core ideas (virtue, what's in your control, emotions as judgments) and how they practiced them.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -187,7 +187,7 @@
         "s1"
       ],
       "heading": "What virtue looks like",
-      "body": "Virtue isn't one trait but a family of them. The Stoics named **prudence** (practical wisdom), **justice**, **courage** and **moderation**. They saw these as expressions of one good character, not separate skills.",
+      "body": "The Stoics named four virtues: **prudence** (practical wisdom), **justice**, **courage** and **moderation**. Not separate skills, but expressions of **one good character**.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -231,7 +231,7 @@
         "s2"
       ],
       "heading": "Two circles",
-      "body": "Epictetus's teaching starts with a sort. Some things are up to you: your opinions, aims, desires and aversions. Others aren't: your body, property, reputation and position. Peace comes from putting your effort only into the first circle.",
+      "body": "Epictetus starts with a sort. **Up to you**: your opinions, aims, desires and aversions. **Not up to you**: your body, property, reputation and position. Put your effort only into the first.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.8,
@@ -356,7 +356,7 @@
         "s1"
       ],
       "heading": "Emotions run on judgments",
-      "body": "The Stoics analyzed each harmful passion as a kind of judgment, often a false one, such as \"this loss is terrible for me.\" Change the judgment and the passion changes. They weren't against feeling: they described good feelings that respond to things that are genuinely good.",
+      "body": "The Stoics saw each harmful passion as a **judgment**, often false, like \"this loss is terrible for me.\" Change the judgment and the passion changes. They weren't against feeling: they described good feelings too, ones that respond to what's genuinely good.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -449,7 +449,7 @@
         "s1"
       ],
       "heading": "Agreement with nature, citizens of one city",
-      "body": "The Stoic goal was **living in agreement with nature**, which includes our nature as rational, social beings. That led to a striking idea: all rational beings make up the citizenry of one universal city, a **cosmopolis**.",
+      "body": "The Stoic goal: **living in agreement with nature**, including our nature as rational, social beings. So all rational beings are citizens of one universal city: a **cosmopolis**.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -591,7 +591,7 @@
       "id": "why",
       "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Stoicism offers a working method rather than a mood: sort what you control, examine your judgments, act well, and review. Whether or not you accept every Stoic claim, those habits are easy to test in an ordinary week.",
+      "body": "Stoicism is a **working method**, not a mood: sort what you control, examine your judgments, act well, review. Those habits are easy to test in an ordinary week.",
       "visual": {
         "kind": "symbol",
         "name": "checklist",

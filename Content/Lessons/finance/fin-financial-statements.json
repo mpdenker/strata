@@ -6,7 +6,7 @@
   "title": "Reading Financial Statements",
   "goal": "Read an income statement, balance sheet and cash-flow statement, and see how they connect.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "A company can be profitable and still run out of cash.",
-      "body": "Profit is what accounting rules say you earned. Cash is what's actually in the bank. They're related, but not the same: a business can book big sales to customers who haven't paid yet, and still miss payroll. Reading financial statements means knowing which number answers which question.",
+      "body": "**Profit** is what accounting rules say you earned. **Cash** is what's in the bank. A business can book big sales to customers who haven't paid, and still miss payroll.",
       "visual": {
         "kind": "symbol",
         "name": "banknote",
@@ -31,7 +31,7 @@
         "s2"
       ],
       "heading": "Who reads them, and why",
-      "body": "Investors use financial statements to judge whether a company is worth owning; lenders, whether it can repay; managers and employees, how the business is really doing. Companies whose shares trade publicly are regulated by the U.S. Securities and Exchange Commission, which requires them to report their results.",
+      "body": "Investors ask: is it worth owning? Lenders: can it repay? Employees: how is it really doing? Public companies must report results under the U.S. **Securities and Exchange Commission**.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -79,7 +79,7 @@
         "s1"
       ],
       "heading": "The four main statements",
-      "body": "The **balance sheet** shows what a company owns and owes at one moment. The **income statement** shows how much it made and spent over a period. The **cash flow statement** shows where cash actually came from and went. The **statement of shareholders' equity** shows how the owners' stake changed.",
+      "body": "**Balance sheet**: what it owns and owes, at one moment. **Income statement**: what it made and spent over a period. **Cash flow statement**: where cash came from and went. **Shareholders' equity**: how the owners' stake changed.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -216,7 +216,7 @@
         "s1"
       ],
       "heading": "The balance sheet, balanced",
-      "body": "Assets sit on one side: cash, inventory, equipment, buildings. On the other side: liabilities, like loans and unpaid bills, plus shareholders' equity. If a company borrows $10,000 in cash, assets and liabilities both rise by $10,000, and the scale stays level.",
+      "body": "**Assets** on one side: cash, inventory, buildings. **Liabilities** plus **shareholders' equity** on the other. Borrow $10,000 in cash and both sides rise by $10,000: the scale stays level.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.8,
@@ -425,7 +425,7 @@
         "s1"
       ],
       "heading": "How the statements connect",
-      "body": "Net income from the income statement flows into the statement of owner's equity, increasing retained earnings, which shows up in equity on the balance sheet. The cash flow statement explains how the cash on the balance sheet changed. And it shows how cash differs from net income: related, but not equivalent.",
+      "body": "**Net income** flows into **retained earnings**, which shows up in equity on the balance sheet. The cash flow statement explains how cash changed, and how it differs from net income.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -479,7 +479,7 @@
         "s1"
       ],
       "heading": "Three quick ratios",
-      "body": "**Operating margin** = income from operations ÷ net revenues: how much of each sales dollar survives operating costs. **Working capital** = current assets − current liabilities: can it pay the bills due soon? **Debt-to-equity** = total liabilities ÷ shareholders' equity: how much it leans on borrowed money.",
+      "body": "**Operating margin** = operating income ÷ revenue: how much of each sales dollar survives. **Working capital** = current assets − current liabilities: can it pay soon? **Debt-to-equity** = liabilities ÷ equity: how much it leans on borrowing.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -547,7 +547,7 @@
       ],
       "computed": "Operating margin 123,216 ÷ 391,035 ≈ 31.5%; debt-to-equity 308,030 ÷ 56,950 ≈ 5.4; 308,030 + 56,950 = 364,980.",
       "heading": "Real example: Apple, fiscal 2024",
-      "body": "Apple's annual report (Form 10-K) for the year ended 28 September 2024, read top to bottom in $ millions. Operating margin: about 31.5%. Notice the balance sheet balances exactly, and that debt-to-equity is about 5.4.",
+      "body": "Apple's annual report (Form 10-K) for the year ended 28 September 2024, in $ millions. Operating margin: about **31.5%**. The balance sheet balances exactly, and debt-to-equity is about 5.4.",
       "visual": {
         "kind": "layers",
         "direction": "down",
@@ -587,7 +587,7 @@
         "s1"
       ],
       "heading": "A warning sign to look for",
-      "body": "Compare net income with cash from operating activities over several years. If profits keep rising while operating cash flow shrinks, ask why: customers may not be paying, or inventory may be piling up. Over time, real profits should show up as real cash.",
+      "body": "Compare net income with **operating cash flow** over several years. Rising profits with shrinking cash? Ask why: customers may not be paying, or inventory may be piling up.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -626,7 +626,7 @@
         "s1"
       ],
       "heading": "Why it matters",
-      "body": "Whether you're choosing an employer, investing, or starting a business, these statements are the shared language of business. You don't need to be an accountant to read the headlines on each one and ask good questions. This lesson is general education, not financial advice.",
+      "body": "These statements are the **shared language of business**. You don't need to be an accountant to read the headlines and ask good questions. General education, not financial advice.",
       "visual": {
         "kind": "symbol",
         "name": "doc.text",

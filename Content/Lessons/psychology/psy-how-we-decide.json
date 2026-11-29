@@ -6,7 +6,7 @@
   "title": "How We Make Decisions",
   "goal": "Compare the rational-chooser model with how people actually decide: expected value, prospect theory and defaults.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "A sure 3,000, or an 80% chance at 4,000?",
-      "body": "Kahneman and Tversky put this choice to 95 people (in Israeli pounds, at a time when a family's median monthly income was about 3,000). Which would you take? Hold your answer.",
+      "body": "Kahneman and Tversky put this choice to 95 people, in Israeli pounds, when a family's median monthly income was about 3,000. Which would you take? **Hold your answer.**",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -44,7 +44,7 @@
       "id": "anatomy",
       "type": "textVisual",
       "heading": "Anatomy of a decision",
-      "body": "Almost any decision under uncertainty has the same parts: the **options** you can choose, the **outcomes** each might lead to, the **probability** of each outcome, and how much you **value** each one. Theories of choice differ in how they combine these.",
+      "body": "Most decisions under uncertainty have four parts: **options**, the **outcomes** they might lead to, the **probability** of each, and how much you **value** each one. Theories differ in how they combine them.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -140,7 +140,7 @@
         "s2"
       ],
       "heading": "Utility, not money",
-      "body": "Expected-utility theory, which goes back to Daniel Bernoulli in 1738, says we weigh outcomes by their **utility**: how much they're worth *to us*. If each extra unit of money adds a little less utility than the last, a sure thing can rationally beat a gamble with a higher average.",
+      "body": "Daniel Bernoulli (1738) said we weigh outcomes by **utility**: what they're worth *to us*. If each extra dollar adds a little less, a sure thing can rationally beat a gamble with a higher average.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -223,7 +223,7 @@
         "s2"
       ],
       "heading": "Good enough beats best",
-      "body": "Herbert Simon argued that real people have limited time, information and brainpower: **bounded rationality**. Instead of optimizing, we often **satisfice**: choose the first option that meets or exceeds an aspiration level, a threshold for \"acceptable.\" It's a sensible strategy when searching is costly.",
+      "body": "Herbert Simon: real people have limited time, information and brainpower, or **bounded rationality**. So we often **satisfice**: take the first option that clears our bar for \"acceptable.\" Sensible when searching is costly.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -418,7 +418,7 @@
         "s3"
       ],
       "heading": "The power of the default",
-      "body": "In an online experiment, people chose whether to be organ donors. When donating was the default, the donor rate was about twice as high as when it wasn't. With no default, **79%** chose to donate. Across European countries, opt-out countries had effective consent rates nearly 60 percentage points higher than opt-in countries.",
+      "body": "Online, when organ donation was the **default**, about twice as many people were donors. With no default, **79%** chose to donate. European opt-out countries had consent rates nearly 60 points higher than opt-in ones.",
       "visual": {
         "kind": "iconArray",
         "total": 100,
@@ -450,7 +450,7 @@
         "note": "The authors themselves found signs of publication bias, and critics who adjusted for it argue the true average effect of nudges could be much smaller, even close to zero."
       },
       "statement": "Nudges work, but how much is debated.",
-      "body": "A 2022 meta-analysis pooled over 200 studies (455 effect sizes, more than 2 million people). The average effect of \"choice architecture\" was moderate (d = 0.45). Changing the structure of the choice worked best, and defaults were the strongest single technique (d = 0.62)."
+      "body": "A 2022 meta-analysis pooled over 200 studies and more than 2 million people. **Choice architecture** had a moderate effect (d = 0.45). Defaults were the strongest single technique (d = 0.62)."
     },
     {
       "id": "check-2",
@@ -522,7 +522,7 @@
         "s3"
       ],
       "heading": "Rules of thumb from the research",
-      "body": "Set your criteria before you see the options, so a flashy one can't reset them. Notice the reference point: is this framed as a gain or a loss? Ask what the default is, and whether you'd pick it if nothing were pre-selected.",
+      "body": "Set your **criteria first**, so a flashy option can't reset them. Ask: is this framed as a gain or a loss? And what's the default, and would I pick it if nothing were pre-selected?",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -559,7 +559,7 @@
         "s4"
       ],
       "heading": "Why it matters",
-      "body": "Governments and companies design choices for millions of people: pension plans, organ donation forms, subscription pages. Knowing how people actually decide helps you design better choices for others, and notice when one is being designed for you.",
+      "body": "Governments and companies design choices for millions: pensions, donor forms, subscription pages. Knowing how people really decide helps you **design better choices**, and spot one designed for you.",
       "visual": {
         "kind": "symbol",
         "name": "arrow.triangle.branch",

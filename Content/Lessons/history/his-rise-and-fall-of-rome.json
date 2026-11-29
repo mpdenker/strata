@@ -6,7 +6,7 @@
   "title": "Rise and Fall of Rome",
   "goal": "Trace Rome from city to republic to empire, see what held it together, and weigh why the West ended.",
   "minutes": 14,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "sections": [
     {
       "id": "hook",
@@ -16,7 +16,7 @@
         "s3"
       ],
       "headline": "An empire that outlived its own capital.",
-      "body": "Rome grew from a small city into the power that ruled the Mediterranean. Its western half dissolved in the fifth century CE. Its eastern half, governed from a newer capital, kept going into the fifteenth century.",
+      "body": "Rome grew from a small city to rule the Mediterranean. Its **western half** dissolved in the fifth century CE. Its **eastern half**, ruled from a newer capital, lasted into the fifteenth.",
       "visual": {
         "kind": "symbol",
         "name": "building.columns.fill",
@@ -123,7 +123,7 @@
         "s1"
       ],
       "heading": "How the Republic was run",
-      "body": "Instead of a king, elected officials governed. Two **consuls** were the highest officials. The **Senate** was by far the most powerful institution and decided how public money was spent. Three **assemblies** elected officials every year, and the Plebeian Assembly chose ten **tribunes** each year who could block decisions by saying \"I forbid.\"",
+      "body": "No king. Two **consuls** led. The **Senate** was the most powerful body and controlled public money. **Assemblies** elected officials yearly, and the Plebeian Assembly chose ten **tribunes** who could block decisions by saying \"I forbid.\"",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -180,7 +180,7 @@
         "s1"
       ],
       "heading": "From city to sea",
-      "body": "Rome fought three wars against Carthage, starting with a struggle over Sicily, and destroyed the city in 146 BCE. By the second century BCE, Rome had emerged as the most powerful state in all the lands bordering the Mediterranean Sea.",
+      "body": "Rome fought three wars against **Carthage**, starting over Sicily, and destroyed the city in 146 BCE. By the second century BCE, it was the strongest state around the Mediterranean.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2.0,
@@ -393,7 +393,7 @@
         "s3"
       ],
       "heading": "What held it together",
-      "body": "Well-built **roads** linked Rome to its colonies so armies could arrive quickly. **Written law**, starting with the Twelve Tables, made the rules visible to every citizen. **Citizenship** spread outward until the Edict of Caracalla extended it across the empire in 212.",
+      "body": "**Roads** let armies move fast. **Written law**, starting with the Twelve Tables, made rules visible to every citizen. **Citizenship** spread until the Edict of Caracalla extended it empire-wide in 212.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -432,7 +432,7 @@
         "s3"
       ],
       "heading": "The Crisis of the Third Century",
-      "body": "From 235 to 284, a span of only 49 years, upward of 26 different claimants fought over the throne. The empire also slid into financial crisis. Each crown below is one claimant.",
+      "body": "From 235 to 284, just 49 years, **upward of 26 claimants** fought over the throne, while the empire slid into financial crisis. Each crown below is one claimant.",
       "visual": {
         "kind": "iconArray",
         "total": 26,
@@ -484,7 +484,7 @@
         "s3"
       ],
       "heading": "One empire, two halves",
-      "body": "Theodosius I was the last emperor to rule a united empire. After him, Arcadius ruled the eastern half from Constantinople, while Honorius controlled the western half from Ravenna in northern Italy.",
+      "body": "**Theodosius I** was the last to rule a united empire. After him, Arcadius ruled the East from Constantinople, and Honorius the West from Ravenna.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -539,7 +539,7 @@
         "note": "Historians weigh these pressures differently, and have long debated what the \"fall of Rome\" actually means."
       },
       "heading": "Why the West struggled",
-      "body": "The West had a longer and more chaotic frontier, and setbacks there caused political and social disruption. It was also less urbanized than the East, which meant less social cohesion. And Germanic peoples were on the move, many of them pushed by the arrival of the Huns.",
+      "body": "The West had a **longer, more chaotic frontier**. It was less urbanized, with less social cohesion. And Germanic peoples were on the move, many pushed by the arrival of the **Huns**.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -679,7 +679,7 @@
       ],
       "symbol": "calendar.badge.exclamationmark",
       "statement": "476 is a bookmark, not a cliff.",
-      "body": "There was no exact date when the Roman Empire fell. The eastern half didn't collapse until the fifteenth century, and in some places Roman culture lasted longer than Roman political authority."
+      "body": "There's **no exact date** Rome fell. The eastern half lasted until the fifteenth century, and Roman culture sometimes outlived Roman rule."
     },
     {
       "id": "east",
@@ -689,7 +689,7 @@
         "s3"
       ],
       "heading": "Rome continued, in the East",
-      "body": "The Roman Empire morphed into the Byzantine Empire, with a culture looking both to its Roman past and its Christian present. Under Justinian I, Eastern Roman emperor from 527 to 565, the Roman state was still very much at work.",
+      "body": "Rome morphed into the **Byzantine Empire**, looking to its Roman past and Christian present. Under Justinian I (527–565), the Roman state was still very much at work.",
       "visual": {
         "kind": "symbol",
         "name": "sunrise.fill",
@@ -704,7 +704,7 @@
         "s1"
       ],
       "heading": "Why it matters",
-      "body": "Rome's language lives on: French, Portuguese, Italian and Spanish are \"Romance\" languages, descended from Latin. Its habit of writing laws down for every citizen to read began with the Twelve Tables. And its long story remains a classic case study in how large states hold together and come apart.",
+      "body": "Latin lives on in French, Portuguese, Italian and Spanish, the **Romance languages**. Written law for every citizen began with the Twelve Tables. And Rome remains the classic case of how big states **hold together and come apart**.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",

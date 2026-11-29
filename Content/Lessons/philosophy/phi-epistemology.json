@@ -6,7 +6,7 @@
   "title": "What Can We Know? (Epistemology)",
   "goal": "Explore what knowledge is, the Gettier problem, skepticism, and how rationalists and empiricists say we know things.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "The clock says 3:00. It is 3:00. Do you know the time?",
-      "body": "You glance at a clock you trust, and it reads three o'clock. You're right: it is three. But the clock stopped exactly twelve hours ago. Your belief is true, and you had good reason for it. Yet it seems wrong to say you *knew* the time. Bertrand Russell described a case just like this.",
+      "body": "You glance at a clock you trust: three o'clock. And it is three. But the clock **stopped exactly twelve hours ago**. Your belief is true and well-founded. Did you *know* the time? Bertrand Russell described a case just like this.",
       "visual": {
         "kind": "symbol",
         "name": "clock",
@@ -27,7 +27,7 @@
       "id": "epistemology",
       "type": "textVisual",
       "heading": "Epistemology: the theory of knowledge",
-      "body": "Epistemology asks what knowledge is, how we get it, and how far it reaches. Can you know the sun will rise tomorrow? That you're not dreaming? That a news story is true? These questions matter more than ever in an age of endless information.",
+      "body": "**Epistemology** asks what knowledge is, how we get it, and how far it reaches. Can you know the sun will rise tomorrow? That you're not dreaming? That a news story is true?",
       "visual": {
         "kind": "symbol",
         "name": "brain",
@@ -43,7 +43,7 @@
       ],
       "symbol": "checkmark.circle",
       "statement": "The classic definition: knowledge is justified true belief.",
-      "body": "To know something, you must **believe** it, it must be **true**, and you must have good **justification** for it. The idea that knowledge needs more than true belief is often traced to Plato's *Theaetetus*; the three-part analysis was spelled out mostly in the 20th century."
+      "body": "To know something, you must **believe** it, it must be **true**, and you need good **justification**. The idea traces to Plato's *Theaetetus*; the three-part analysis was spelled out mostly in the 20th century."
     },
     {
       "id": "venn",
@@ -137,7 +137,7 @@
         "s1"
       ],
       "heading": "Gettier's three-page bombshell",
-      "body": "In 1963, Edmund Gettier published a three-page paper in the journal *Analysis*. He presented two cases where someone has a justified, true belief that still isn't knowledge, because the true belief is inferred from a justified but false one. Like the stopped clock, the belief is right by luck.",
+      "body": "In 1963, Edmund Gettier published a three-page paper with two cases of **justified, true belief that isn't knowledge**: the true belief comes from a justified but false one. Like the stopped clock, it's **right by luck**.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -314,7 +314,7 @@
         "s4"
       ],
       "heading": "Hume's problem of induction",
-      "body": "Every piece of bread you've eaten has nourished you. Do you *know* the next one will? David Hume (in 1739, and again in 1748) argued that reasoning from past experience to the future assumes nature will keep behaving the same way, and that assumption can't itself be proved without going in a circle.",
+      "body": "Every slice of bread has nourished you. Do you *know* the next one will? David Hume (1739, 1748) argued that predicting from the past assumes **nature stays the same**, and that can't be proved without going in a circle.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -365,7 +365,7 @@
         "s4"
       ],
       "heading": "Kant's two-by-two",
-      "body": "Immanuel Kant sorted judgments two ways. **Analytic** ones are true by meaning alone (\"all bachelors are unmarried\"); **synthetic** ones add information. **A priori** knowledge doesn't depend on experience; **a posteriori** knowledge does. Kant's bold claim, partly a reply to Hume, was that some knowledge is synthetic *and* a priori.",
+      "body": "Kant sorted judgments two ways. **Analytic**: true by meaning (\"all bachelors are unmarried\"); **synthetic**: adds information. **A priori**: independent of experience; **a posteriori**: not. His bold claim: some knowledge is synthetic *and* a priori.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.3,
@@ -489,7 +489,7 @@
       "id": "vat",
       "type": "textVisual",
       "heading": "Modern skepticism: a brain in a vat",
-      "body": "Imagine a scientist keeps a brain alive in a vat and feeds it electrical signals that perfectly mimic a normal life. That brain would have exactly your experiences. Can you prove you're not it? If not, can you claim to know you have hands? It's Descartes' dream argument, updated for the computer age.",
+      "body": "A scientist keeps a brain alive in a vat, feeding it signals that perfectly mimic a normal life. It would have exactly your experiences. **Can you prove you're not it?** It's Descartes' dream argument for the computer age.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -681,7 +681,7 @@
       "id": "why",
       "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Science, journalism and law are all systems for turning belief into knowledge. With convincing fake images, confident chatbots and endless feeds, asking \"how do I know that?\" has never been more practical.",
+      "body": "Science, journalism and law are systems for turning belief into knowledge. With fake images, confident chatbots and endless feeds, **\"how do I know that?\"** has never been more practical.",
       "visual": {
         "kind": "symbol",
         "name": "magnifyingglass",

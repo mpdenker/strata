@@ -6,13 +6,13 @@
   "title": "How the Internet Works",
   "goal": "Follow a web request from your phone to a server and back: packets, addresses, DNS, TCP and HTTPS.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "sections": [
     {
       "id": "hook",
       "type": "hook",
       "headline": "What happens after you tap a link?",
-      "body": "In well under a second, your phone looks up a server it may never have contacted, agrees on secret keys with it, and receives the page in many small pieces that it puts back in order. This lesson follows that trip.",
+      "body": "In well under a second, your phone looks up a server, agrees on secret keys with it, and gets the page in **many small pieces** that it puts back in order. Let's follow that trip.",
       "visual": {
         "kind": "symbol",
         "name": "network",
@@ -27,7 +27,7 @@
         "s1"
       ],
       "heading": "Not one network, but many",
-      "body": "The internet was designed around the idea of many independent networks, each built its own way, that agree to carry each other's traffic. Its designers called this **open architecture networking**. Your home Wi-Fi, your phone carrier and a cloud data center are separate networks joined by shared rules.",
+      "body": "The internet is **many independent networks** that agree to carry each other's traffic: **open architecture networking**. Your Wi-Fi, your carrier and a data center are separate networks joined by shared rules.",
       "visual": {
         "kind": "diagram",
         "layout": "cycle",
@@ -140,7 +140,7 @@
         "s3"
       ],
       "heading": "Packets, not phone lines",
-      "body": "Early internet pioneers bet on communicating with **packets** rather than dedicated circuits. A message is cut into separate blocks. Each one carries enough addressing information for the network to forward it on its own, router by router. Pieces can take different paths and get reassembled at the end.",
+      "body": "A message is cut into **packets**. Each carries enough address information to be forwarded on its own, router by router. Pieces can take different paths and are **reassembled at the end**.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.8,
@@ -349,7 +349,7 @@
         "s3"
       ],
       "heading": "A stack of jobs",
-      "body": "Networking software is built in layers, each using the services of the layer below. At the bottom, link technologies like Ethernet and Wi-Fi carry data across one network. IP joins many networks into a single internetwork. On top of IP, TCP provides a reliable byte stream and UDP a simpler, unreliable datagram service. Applications like the Web's HTTP sit on top. (The layering isn't strict: an application can skip a layer.)",
+      "body": "Networking is built in **layers**. Ethernet and Wi-Fi carry data across one network. **IP** joins networks together. On top, **TCP** gives a reliable stream and **UDP** a simpler one. Apps like HTTP sit on top. (The layering isn't strict.)",
       "visual": {
         "kind": "layers",
         "direction": "up",
@@ -517,7 +517,7 @@
         "s3"
       ],
       "heading": "How networks find each other",
-      "body": "Large networks are **autonomous systems**. Using BGP, they tell their neighbors which destinations they can reach, and by which path of networks. BGP itself runs over TCP. No central map exists: the routes emerge from these announcements.",
+      "body": "Large networks are **autonomous systems**. With **BGP**, they tell neighbors which destinations they can reach, and by which path. BGP runs over TCP. There's no central map: routes emerge from the announcements.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -571,7 +571,7 @@
         "s3"
       ],
       "heading": "HTTPS: the padlock",
-      "body": "HTTPS is ordinary web traffic sent over **TLS**, which provides confidentiality (no one else can read it), integrity (no one can change it unnoticed) and authentication (it's really that site). Usually only the website proves who it is, with a certificate. You don't have to.",
+      "body": "HTTPS is web traffic over **TLS**: no one else can read it, change it unnoticed, or fake the site. Usually only the website proves who it is, with a **certificate**. You don't have to.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -611,7 +611,7 @@
         "s4"
       ],
       "heading": "The internet is under the sea",
-      "body": "Between continents, data mostly travels through cables on the seafloor. TeleGeography tracks more than 600 active and planned submarine cables, with over 1.5 million kilometers in service as of early 2026. Satellites carry very little: just 0.37% of all US international capacity, according to the FCC.",
+      "body": "Between continents, data rides **seafloor cables**: more than 600 active and planned, over 1.5 million kilometers in service as of early 2026. Satellites carry just 0.37% of US international capacity.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.8,
@@ -829,7 +829,7 @@
       "id": "why",
       "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Knowing the layers helps you reason about everyday problems. A name that won't load may be a DNS problem. The padlock means TLS is protecting what you send. A choppy video call is packets arriving late or not at all. And every message you send crosses networks owned by others.",
+      "body": "A name that won't load may be **DNS**. The padlock means **TLS**. A choppy call is packets arriving late or not at all. And every message crosses networks owned by others.",
       "visual": {
         "kind": "symbol",
         "name": "wrench.and.screwdriver",

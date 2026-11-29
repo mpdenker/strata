@@ -140,6 +140,14 @@ p { margin: 0; }
 .hook-body { font-size: 1.2rem; }
 .sec-heading { font-size: 1.5rem; }
 .body { font-size: 1.06rem; line-height: 1.55; }
+/* Body text in beats: one sentence per line, key terms marked like a highlighter */
+.beats { display: flex; flex-direction: column; gap: .55em; }
+.body strong, .hook-body strong { font-weight: 700; background: linear-gradient(transparent 58%, color-mix(in srgb, var(--topic) 26%, transparent) 58%);
+                                  border-radius: 2px; padding: 0 1px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+@media (prefers-reduced-motion: no-preference) {
+  .reel-card .beat { opacity: 0; transform: translateY(8px); transition: opacity .45s ease, transform .45s ease; transition-delay: calc(.25s + var(--i) * .35s); }
+  .reel-card.landed .beat { opacity: 1; transform: none; }
+}
 .note { display: flex; gap: 6px; align-items: flex-start; color: var(--ink-muted); font-size: .8rem; }
 .note .ic { margin-top: .15em; }
 .contested { display: flex; gap: 10px; padding: 12px; border: 1.5px dashed var(--topic); border-radius: 12px; }

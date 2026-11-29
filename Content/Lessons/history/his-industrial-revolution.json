@@ -6,7 +6,7 @@
   "title": "The Industrial Revolution",
   "goal": "Explain how steam, factories and railways changed work and life, why Britain went first, and the mixed results.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -96,7 +96,7 @@
         "note": "Historians disagree about why Europe, and Britain first, pulled ahead of the rest of the world (the \"Great Divergence\"), and about how much each factor mattered, including the role of profits from slavery and colonies."
       },
       "heading": "Why Britain first?",
-      "body": "Several advantages lined up. Britain had been through an agricultural revolution beginning in the mid-1600s. Profits from colonies, including sugar plantations worked by enslaved people, provided capital to invest. Colonies also supplied raw materials and markets, and Britain had abundant coal.",
+      "body": "Several advantages lined up in Britain: an **agricultural revolution** from the mid-1600s, capital from colonies, including sugar plantations worked by enslaved people, raw materials and markets, and abundant **coal**.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -226,7 +226,7 @@
         "s1"
       ],
       "heading": "The factory",
-      "body": "Before, much spinning and weaving happened in homes. Factories gathered workers in one place around machines that set the pace. The work was largely unskilled. Nineteenth-century workers commonly labored ten to twelve hours a day, six days a week.",
+      "body": "Spinning and weaving moved from homes into **factories**, where machines set the pace. The work was largely unskilled. Workers commonly labored ten to twelve hours a day, six days a week.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -324,7 +324,7 @@
         "s1"
       ],
       "heading": "Life in the industrial city",
-      "body": "By the middle of the 1800s, more British people lived in cities and towns than in the countryside. Crowded cities struggled with waste and disease. Coal smoke filled the air: about a third of child deaths in nineteenth-century England were attributed to respiratory illness.",
+      "body": "By the mid-1800s, more Britons lived in towns than in the countryside. Crowded cities struggled with waste and disease. Coal smoke filled the air: about **a third of child deaths** were blamed on respiratory illness.",
       "visual": {
         "kind": "iconArray",
         "total": 30,
@@ -420,7 +420,7 @@
         "s1"
       ],
       "heading": "Industry spreads",
-      "body": "Britain was followed by the United States, France and Belgium, and in the first half of the 1800s by Germany. Canada began industrializing in the 1850s; Russia linked Moscow and St. Petersburg by rail by 1851; Japan, after 1868, modernized fast, finishing its first rail line by 1872; Italy industrialized from the 1890s.",
+      "body": "The United States, France and Belgium followed Britain, then Germany in the first half of the 1800s. Canada from the 1850s. Russia linked Moscow and St. Petersburg by rail by 1851. Japan, after 1868, had its first line by 1872. Italy from the 1890s.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -573,7 +573,7 @@
         "s1"
       ],
       "heading": "The second wave",
-      "body": "From the mid-1800s into the early 1900s, a Second Industrial Revolution ran on new technologies: cheap steel from the Bessemer process (1850s), electricity (the first hydroelectric plant opened in 1882; Charles Parsons' steam turbine followed in 1884), synthetic chemicals such as aniline dyes, and the gasoline automobile, patented by Karl Benz in 1886.",
+      "body": "From the mid-1800s into the early 1900s, a **Second Industrial Revolution** ran on new tech: cheap Bessemer steel (1850s), electricity (first hydroelectric plant 1882; Parsons' steam turbine 1884), synthetic dyes, and Karl Benz's gasoline car (1886).",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -617,7 +617,7 @@
         "s1"
       ],
       "heading": "The environmental bill",
-      "body": "Coal smoke plagued industrial cities as they grew, and factories released new pollutants. From the 1860s, governments began to respond: Britain's Alkali Act of 1863 targeted hydrogen chloride emissions, and American cities such as Chicago, Pittsburgh and Cincinnati passed ordinances to limit smoke.",
+      "body": "Coal smoke plagued growing cities, and factories added new pollutants. From the 1860s, governments responded: Britain's **Alkali Act** of 1863, and smoke ordinances in Chicago, Pittsburgh and Cincinnati.",
       "visual": {
         "kind": "symbol",
         "name": "smoke",
@@ -702,7 +702,7 @@
         "s3"
       ],
       "heading": "Why it matters",
-      "body": "The world you live in, with its cities, jobs, cheap goods, long lives and smoke-filled skies, starts here. So do today's big questions: how to share the gains of new technology, and how to pay its environmental bill.",
+      "body": "Cities, jobs, cheap goods, long lives and smoky skies start here. So do today's questions: **how to share the gains** of new technology, and how to pay its environmental bill.",
       "visual": {
         "kind": "symbol",
         "name": "gearshape",

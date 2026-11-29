@@ -298,3 +298,16 @@ test('reset clears progress but keeps settings', () => {
 function clockAt(today) {
   return { now: () => Date.UTC(2026, 10, 24, 12), today, offset: () => 0, firstDay: () => 1 };
 }
+
+// MARK: - Sentence beats
+
+test('body text splits into sentences, but not at abbreviations, initials, decimals or inside bold', async () => {
+  const { sentences } = await import('../js/text.js');
+  eq(sentences('One thing. Two things! Three?'), ['One thing.', 'Two things!', 'Three?']);
+  eq(sentences('Rates rose, e.g. in 1980. Then they fell.'), ['Rates rose, e.g. in 1980.', 'Then they fell.']);
+  eq(sentences('Built c. 1750 by J. S. Mill. Done.'), ['Built c. 1750 by J. S. Mill.', 'Done.']);
+  eq(sentences('Prices grew 3.5 percent. In the U.S. it was higher. Yes.'), ['Prices grew 3.5 percent.', 'In the U.S. it was higher.', 'Yes.']);
+  eq(sentences('He said “stop.” Then left.'), ['He said “stop.”', 'Then left.']);
+  eq(sentences('A **big idea. Still bold** here. Next.'), ['A **big idea. Still bold** here.', 'Next.']);
+  eq(sentences('no split. lowercase next'), ['no split. lowercase next']);
+});

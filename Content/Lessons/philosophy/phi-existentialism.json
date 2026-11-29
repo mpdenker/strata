@@ -6,13 +6,13 @@
   "title": "Existentialism",
   "goal": "Understand existentialism's core ideas: existence before essence, radical freedom, bad faith, authenticity, the absurd.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
       "type": "hook",
       "headline": "No one hands you a meaning. Now what?",
-      "body": "No rulebook came with your life telling you what it's for. Your family, school and culture offer suggestions, but you decide which to accept. For existentialists, that isn't a tragedy to escape. It's the basic fact of being human, and the starting point for living well.",
+      "body": "No rulebook came with your life. Family and culture offer suggestions, but **you decide which to accept**. For existentialists, that's not a tragedy. It's the starting point for living well.",
       "visual": {
         "kind": "symbol",
         "name": "questionmark.circle",
@@ -68,7 +68,7 @@
       ],
       "symbol": "person",
       "statement": "Existence precedes essence.",
-      "body": "Jean-Paul Sartre called this \"the first principle of existentialism.\" Humans first exist, and only afterwards define what they are, through their choices and actions. There's no fixed human nature or purpose handed to you in advance."
+      "body": "Jean-Paul Sartre called this \"the first principle of existentialism.\" Humans first **exist**, and only afterwards define what they are, through choices and actions. No nature or purpose is handed to you in advance."
     },
     {
       "id": "tool-vs-human",
@@ -116,7 +116,7 @@
         "s1"
       ],
       "heading": "Condemned to be free",
-      "body": "If no fixed nature decides for you, then you are responsible for what you make of yourself. Sartre put it bluntly: we are \"condemned to be free,\" because \"there are no excuses behind us nor justifications before us.\" Even refusing to choose is a choice.",
+      "body": "So you're **responsible** for what you make of yourself. Sartre: we are \"condemned to be free,\" because \"there are no excuses behind us nor justifications before us.\" Even refusing to choose is a choice.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -167,7 +167,7 @@
         "s1"
       ],
       "heading": "Anxiety: the vertigo of choice",
-      "body": "Facing a dizzying array of options with nothing outside you to settle them produces a particular feeling: anxiety (or anguish). Existentialists treat it not as a malfunction but as a sign that you're aware of your own freedom.",
+      "body": "A dizzying array of options, and nothing outside you to settle them: that produces **anxiety** (or anguish). Existentialists see it not as a malfunction but as **awareness of your freedom**.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -319,7 +319,7 @@
         "s2"
       ],
       "heading": "Bad faith: the waiter who plays a waiter",
-      "body": "**Bad faith** is lying to yourself about your freedom: pretending you *are* a fixed role so you don't have to own your choices. Sartre's most famous example is a café waiter whose movements are a little too precise and eager, as if he were nothing but \"a waiter.\" He is acting out a role, as though he had no choice.",
+      "body": "**Bad faith** is lying to yourself about your freedom, pretending you *are* a fixed role. Sartre's example: a café waiter whose movements are a little too precise, as if he were nothing but \"a waiter.\" He acts as though he had no choice.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -398,7 +398,7 @@
         "s1"
       ],
       "heading": "Authenticity: owning your choices",
-      "body": "The opposite of bad faith is **authenticity**: living in honest awareness of your freedom and taking ownership of what you do. It doesn't prescribe one right way to live. An authentic life is one willing to break with tradition and social convention when your own commitments demand it.",
+      "body": "The opposite is **authenticity**: owning your freedom and what you do. It doesn't prescribe one way to live. An authentic life will **break with convention** when your own commitments demand it.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -438,7 +438,7 @@
         "s1"
       ],
       "heading": "Nietzsche: after the death of God",
-      "body": "In *The Gay Science* (§125), Friedrich Nietzsche's madman announces that God is dead: the shared religious framework that once gave Europe its values had collapsed. Without it, Nietzsche warned, we risk wandering \"as if through an endless nothing.\" His answer was that people must create their own meanings and values.",
+      "body": "In *The Gay Science* (§125), Nietzsche's madman announces that **God is dead**: Europe's shared source of values had collapsed. Without it, we risk wandering \"as if through an endless nothing.\" His answer: **create your own values**.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -493,7 +493,7 @@
         "note": "Camus is often grouped with the existentialists, but he denied being one, and wrote The Myth of Sisyphus explicitly against existentialists such as Kierkegaard, Jaspers and Heidegger."
       },
       "heading": "Camus and the absurd",
-      "body": "Albert Camus called the clash between our hunger for meaning and a silent universe **the absurd**. His image is Sisyphus, condemned by the gods to push a rock up a hill forever, only to watch it roll back down. Camus' surprising conclusion: we can face the absurd without despair, and even find joy in the struggle itself.",
+      "body": "Albert Camus called the clash between our hunger for meaning and a silent universe **the absurd**. His image: Sisyphus, pushing a rock uphill forever as it rolls back down. Camus' conclusion: we can face it without despair, even **find joy in the struggle**.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -581,7 +581,7 @@
         "s1"
       ],
       "heading": "Beauvoir: becoming a woman",
-      "body": "Simone de Beauvoir applied existentialist ideas to sex and gender in *The Second Sex* (1949). Her famous claim is that a woman \"is not born, but rather becomes a woman\": what society calls femininity isn't a fixed essence but a situation people are shaped into, and one that can be challenged.",
+      "body": "In *The Second Sex* (1949), Simone de Beauvoir applied these ideas to gender. A woman \"is not born, but rather becomes a woman\": femininity isn't a fixed essence but a **situation people are shaped into**, and it can be challenged.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -699,7 +699,7 @@
         "s3"
       ],
       "heading": "Criticisms",
-      "body": "Critics have charged existentialism with promoting nihilism: if no values are given, why not anything? Its defenders argue it shouldn't be dismissed that way, since it demands taking full responsibility. Marxist critics attacked Sartre's focus on the individual; and Camus wrote The Myth of Sisyphus explicitly against existentialists like Kierkegaard and Heidegger.",
+      "body": "Critics charged existentialism with **nihilism**: if no values are given, why not anything? Defenders answer that it demands full responsibility. Marxists attacked Sartre's individualism, and Camus wrote against existentialists like Kierkegaard and Heidegger.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -736,7 +736,7 @@
       "id": "why",
       "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Whenever you hear \"that's just how I am\" or \"I had no choice,\" existentialism invites a second look. It won't tell you what to do with your life, but it insists that the choosing is yours.",
+      "body": "Whenever you hear \"that's just how I am\" or \"I had no choice,\" existentialism invites a second look. It won't tell you what to do, but it insists **the choosing is yours**.",
       "visual": {
         "kind": "symbol",
         "name": "figure.walk",

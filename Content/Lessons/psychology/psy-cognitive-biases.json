@@ -6,7 +6,7 @@
   "title": "Cognitive Biases",
   "goal": "See why the mind's fast shortcuts produce predictable errors, and learn to spot five classic ones.",
   "minutes": 13,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook", "type": "hook", "sourceRefs": ["s1"],
@@ -18,7 +18,7 @@
     {
       "id": "heuristic", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "A shortcut for hard questions",
-      "body": "A **heuristic** is a mental shortcut: a quick rule that turns a hard judgment into an easy one. Tversky and Kahneman described three in a famous 1974 paper. In general, they wrote, these heuristics are \"quite useful, but sometimes they lead to severe and systematic errors.\"",
+      "body": "A **heuristic** is a mental shortcut that turns a hard judgment into an easy one. Tversky and Kahneman described three in 1974. They're \"quite useful, but sometimes they lead to severe and systematic errors.\"",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "q", "label": "Hard question", "symbol": "questionmark.circle", "style": "outline", "step": 1 },
@@ -35,7 +35,7 @@
     {
       "id": "anchor-reveal", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Anchoring: the first number sticks",
-      "body": "The real answer is 40,320. In the original study, high school students had five seconds. One group saw 8 × 7 × 6…, the other saw 1 × 2 × 3…. People multiply the first few numbers, then adjust from there, but they adjust too little.",
+      "body": "The real answer is 40,320. Students had five seconds: one group saw 8 × 7 × 6…, the other 1 × 2 × 3…. People multiply the first few numbers, then **adjust too little**.",
       "visual": { "kind": "bigNumber", "value": 40320, "label": "the actual product", "countUp": true, "dataKind": "sourced",
                   "accessibilityLabel": "The correct answer: forty thousand, three hundred and twenty." }
     },
@@ -51,7 +51,7 @@
     {
       "id": "wheel", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Even a random anchor works",
-      "body": "In another study, a wheel of fortune was spun in front of people to produce a number. Then they estimated the percentage of African countries in the United Nations. The median answer was 25% for people who got 10, and 45% for people who got 65. Paying them for accuracy didn't remove the effect.",
+      "body": "A wheel of fortune gave people a random number. Then they guessed the share of African countries in the UN. Those who got 10 said 25%; those who got 65 said 45%. Paying for accuracy didn't help.",
       "visual": { "kind": "shapes", "aspectRatio": 1.6, "items": [
         { "shape": "circle", "x": 0.22, "y": 0.5, "r": 0.15, "fill": "topicSoft", "stroke": "ink", "step": 1 },
         { "shape": "symbol", "x": 0.22, "y": 0.5, "name": "arrow.up", "size": 0.08, "fill": "ink", "step": 1 },
@@ -84,7 +84,7 @@
     {
       "id": "availability", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Availability: easy to recall feels common",
-      "body": "Are there more English words that *start* with r, or that have r *third*? Words starting with r (road) are easier to search for than words with r third (car), so most people say \"first.\" But r and k actually appear more often in the third position.",
+      "body": "Do more English words *start* with r, or have r *third*? Words starting with r (road) are easier to call up than r-third words (car), so most say \"first.\" But r is more common third.",
       "visual": { "kind": "shapes", "aspectRatio": 1.8, "items": [
         { "shape": "rect", "x": 0.05, "y": 0.15, "w": 0.4, "h": 0.6, "fill": "topicSoft", "stroke": "topic", "step": 1 },
         { "shape": "text", "x": 0.25, "y": 0.35, "text": "**r** _ _", "textSize": "title", "step": 1 },
@@ -98,7 +98,7 @@
     },
     {
       "id": "availability-life", "type": "textVisual", "sourceRefs": ["s1"],
-      "body": "The same shortcut shapes how risky the world feels. Seeing a house burn raises the sense that fires are likely more than reading about one does. And people feel traffic accidents are more likely for a while after passing an overturned car.",
+      "body": "The same shortcut shapes how risky the world feels. Seeing a house burn makes fires feel likelier than reading about one. Passing an overturned car makes crashes feel likelier for a while.",
       "visual": { "kind": "diagram", "layout": "column",
         "nodes": [
           { "id": "v", "label": "A vivid or recent event", "symbol": "flame", "style": "outline", "step": 1 },
@@ -110,7 +110,7 @@
     {
       "id": "steve", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Representativeness: judging by resemblance",
-      "body": "\"Steve is very shy and withdrawn, invariably helpful… A meek and tidy soul.\" Is Steve more likely a librarian or a farmer? People rank the jobs by how much Steve *resembles* each stereotype. But there are many more farmers than librarians, and that base rate should weigh in. Resemblance ignores it.",
+      "body": "\"Steve is very shy and withdrawn, invariably helpful… A meek and tidy soul.\" Librarian or farmer? People judge by **resemblance**. But farmers far outnumber librarians, and that **base rate** should count.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "d", "label": "Shy, tidy, helpful", "symbol": "person.text.rectangle", "style": "outline", "step": 1 },
@@ -122,7 +122,7 @@
     {
       "id": "base-rates", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Base rates get dropped",
-      "body": "In one experiment, people read sketches said to be drawn from 70 engineers and 30 lawyers, or the reverse. With no sketch, they used those odds correctly. Given a deliberately useless sketch, they called it 50–50 either way. A description, even an empty one, pushed the base rate aside.",
+      "body": "People read sketches said to come from 70 engineers and 30 lawyers, or the reverse. With no sketch, they used those odds. Given a useless sketch, they said 50–50. Even an empty description pushed the **base rate** aside.",
       "visual": { "kind": "iconArray", "total": 100, "columns": 10, "symbol": "person.fill",
         "groups": [ { "count": 70, "color": "topic", "label": "engineers" }, { "count": 30, "color": "ink", "label": "lawyers" } ],
         "accessibilityLabel": "One hundred figures: seventy engineers and thirty lawyers." }
@@ -134,7 +134,7 @@
       "series": [ { "name": "Students", "points": [
         { "x": "Larger hospital", "y": 21 }, { "x": "Smaller hospital", "y": 21 }, { "x": "About the same", "y": 53 } ] } ],
       "dataNote": "Answers from undergraduates, reported by Tversky & Kahneman (1974).",
-      "caption": "Two hospitals: about 45 births a day in one, 15 in the other. Which records more days when over 60% of babies are boys? Most students said \"about the same.\" The right answer is the smaller one: small samples stray further from 50%."
+      "caption": "One hospital has about 45 births a day, another 15. Which logs more days with over 60% boys? Most said \"about the same.\" It's the smaller one: **small samples** stray further from 50%."
     },
     {
       "id": "check-reps", "type": "check",
@@ -152,7 +152,7 @@
     {
       "id": "framing-setup", "type": "textVisual", "sourceRefs": ["s2"],
       "heading": "Framing: same choice, different words",
-      "body": "In a 1981 study, people imagined a disease outbreak expected to kill 600 people, and two programs to fight it. One program has a certain outcome. The other is a gamble with the *same* expected result. Only the wording changed between groups.",
+      "body": "In a 1981 study, a disease outbreak was expected to kill 600 people. Two programs: one certain, one a gamble with the *same* expected result. Only the **wording** changed between groups.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "a", "label": "Sure thing", "symbol": "equal.circle", "style": "filled", "step": 2 },
@@ -178,12 +178,12 @@
         { "x": -100, "y": -150 }, { "x": -75, "y": -125 }, { "x": -50, "y": -94 }, { "x": -25, "y": -54 }, { "x": 0, "y": 0 },
         { "x": 25, "y": 27 }, { "x": 50, "y": 47 }, { "x": 75, "y": 62 }, { "x": 100, "y": 75 } ] } ],
       "dataNote": "Shape only, numbers made up: steeper for losses, flattening for big gains, as the 1981 paper describes.",
-      "caption": "Prospect theory says we judge outcomes as gains or losses from where we stand. Losing a sum usually hurts more than winning it pleases. And going from $10 to $20 feels bigger than going from $110 to $120."
+      "caption": "We judge outcomes as **gains or losses** from where we stand. Losing a sum hurts more than winning it pleases. And $10 to $20 feels bigger than $110 to $120."
     },
     {
       "id": "model-not-law", "type": "keyIdea", "sourceRefs": ["s2"], "symbol": "ruler",
       "statement": "A model, not a law of nature.",
-      "body": "Tversky and Kahneman called prospect theory an \"approximate, incomplete, and simplified\" description, and noted that some people's choices don't fit it. Biases describe common tendencies, not certainties about any one person."
+      "body": "Tversky and Kahneman called prospect theory an \"approximate, incomplete, and simplified\" description. Biases are **common tendencies**, not certainties about any one person."
     },
     {
       "id": "real-example", "type": "steps", "style": "numbered",
@@ -206,7 +206,7 @@
     {
       "id": "why", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Why it matters",
-      "body": "Tversky and Kahneman opened their paper with the judgments these shortcuts touch: the outcome of an election, the guilt of a defendant, the future value of the dollar. Voting, juries, money, health: whenever you estimate under uncertainty, these shortcuts are working for you, and sometimes against you.",
+      "body": "These shortcuts touch elections, trials and the value of money. Whenever you **estimate under uncertainty**, they're working for you, and sometimes against you.",
       "visual": { "kind": "symbol", "name": "scale.3d", "caption": "Judgment under uncertainty",
                   "accessibilityLabel": "A balance scale, standing for judgment." }
     },

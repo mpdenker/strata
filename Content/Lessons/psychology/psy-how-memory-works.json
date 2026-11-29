@@ -6,7 +6,7 @@
   "title": "How Memory Works",
   "goal": "Follow a memory from encoding to storage to retrieval, see why we forget and misremember, and study smarter.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "You've held this coin a thousand times.",
-      "body": "Could you pick the real one out of a lineup of near-copies? When researchers tried this with U.S. coins, most Americans couldn't. Seeing something often is not the same as remembering it.",
+      "body": "Could you pick the real coin out of a lineup of near-copies? When researchers tried this, most Americans couldn't. **Seeing something often isn't remembering it.**",
       "visual": {
         "kind": "symbol",
         "name": "dollarsign.circle",
@@ -30,7 +30,7 @@
         "s1"
       ],
       "heading": "Three jobs: in, keep, out",
-      "body": "Memory is a set of processes used to **encode**, **store** and **retrieve** information. Encoding gets information in. Storage keeps it over time. Retrieval brings it back when you need it. A failure at any of the three looks the same from the inside: \"I forgot.\"",
+      "body": "Memory has three jobs: **encode** (get it in), **store** (keep it) and **retrieve** (bring it back). A failure at any one feels the same from the inside: \"I forgot.\"",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -81,7 +81,7 @@
         "s1"
       ],
       "heading": "A model with three stores",
-      "body": "In 1968, Richard Atkinson and Richard Shiffrin proposed that information passes through three stores. **Sensory memory** holds what you just saw or heard for up to a couple of seconds. What you pay attention to moves to **short-term memory**, which lasts about 15 to 30 seconds. Rehearsed or meaningful information can reach **long-term memory**. It's a simplified model, but a useful map.",
+      "body": "In 1968, Atkinson and Shiffrin proposed three stores. **Sensory memory** lasts a couple of seconds. What you notice moves to **short-term memory**, about 15 to 30 seconds. Rehearsed or meaningful information reaches **long-term memory**.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -140,7 +140,7 @@
         "note": "Estimates of short-term capacity differ. George Miller's famous \"seven plus or minus two\" has given way, in more recent research, to a smaller figure of about four, and the number depends on how items are counted."
       },
       "heading": "How much fits at once?",
-      "body": "In the 1950s George Miller found that people can hold between 5 and 9 items, his \"magic number\" seven plus or minus two. More recent research puts working-memory capacity at about **4 plus or minus 1** (Cowan, 2010). Either way, it's small.",
+      "body": "In the 1950s, George Miller found people hold 5 to 9 items: seven plus or minus two. Newer research says about **4 plus or minus 1** (Cowan, 2010). Either way, it's small.",
       "visual": {
         "kind": "iconArray",
         "total": 9,
@@ -173,7 +173,7 @@
         "s1"
       ],
       "heading": "Chunking: cheating the limit",
-      "body": "Ten loose digits are too many to hold. Group them into three familiar chunks, like a phone number, and they fit easily. You're still holding about three things, just bigger ones.",
+      "body": "Ten loose digits are too many to hold. Group them into three familiar **chunks**, like a phone number, and they fit. You're still holding about three things, just bigger ones.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.7,
@@ -313,7 +313,7 @@
         "s1"
       ],
       "heading": "Where memories get filed",
-      "body": "The **hippocampus**, deep in the temporal lobe, plays a part in **consolidation**: turning new experiences into lasting memories. The patient known as H.M. had both hippocampi removed in surgery. Afterwards he could no longer form new long-term memories, a condition called **anterograde amnesia**.",
+      "body": "The **hippocampus** helps with **consolidation**: turning experiences into lasting memories. The patient H.M. had both hippocampi removed. Afterwards he couldn't form new long-term memories: **anterograde amnesia**.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.5,
@@ -570,7 +570,7 @@
         "s1"
       ],
       "heading": "Three ways to get it back",
-      "body": "**Recall** is pulling information out with no cues, like a fill-in-the-blank test. **Recognition** is identifying something when you see it again, like a multiple-choice test. **Relearning** is learning something a second time, which goes faster than the first. Recognition is usually easier than recall.",
+      "body": "**Recall**: pulling it out with no cues, like fill-in-the-blank. **Recognition**: knowing it when you see it, like multiple choice. **Relearning**: learning it again, faster than the first time. Recognition is usually easiest.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -661,7 +661,7 @@
         "s1"
       ],
       "heading": "Memory rebuilds, it doesn't replay",
-      "body": "In 1974, Elizabeth Loftus and John Palmer showed students film of a car crash, then asked how fast the cars were going when they \"smashed\" or \"contacted\" each other. \"Smashed\" produced faster estimates. Later, the \"smashed\" group was more than twice as likely to remember broken glass. None was shown.",
+      "body": "In 1974, Loftus and Palmer showed students a car crash, then asked how fast the cars \"smashed\" or \"contacted\" each other. \"Smashed\" got faster estimates, and more than twice the false memories of **broken glass**. None was shown.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -715,7 +715,7 @@
       ],
       "symbol": "checkmark.circle",
       "statement": "Testing yourself beats rereading.",
-      "body": "Pulling information out of memory strengthens it more than looking at it again. Roediger and Karpicke (2006) had students either restudy a prose passage or take a recall test on it. A week later, the tested group remembered **56%** of it and the restudy group **42%**."
+      "body": "**Pulling information out** strengthens it more than rereading. Roediger and Karpicke (2006) had students restudy a passage or take a recall test. A week later, the tested group remembered **56%**, the restudy group **42%**."
     },
     {
       "id": "testing-chart",
@@ -881,7 +881,7 @@
         "s1"
       ],
       "heading": "Why it matters",
-      "body": "How you study decides what you'll still know next month. Eyewitness memories can be reshaped by a single leading question, which matters in courtrooms. And knowing that memory is reconstructive is a good reason for humility when you're sure you remember something exactly.",
+      "body": "How you study decides what you'll know next month. One leading question can reshape an eyewitness memory. And since memory is **reconstructive**, being sure isn't the same as being right.",
       "visual": {
         "kind": "symbol",
         "name": "brain.head.profile",

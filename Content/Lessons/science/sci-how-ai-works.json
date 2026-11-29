@@ -6,11 +6,11 @@
   "title": "How AI & Language Models Work",
   "goal": "Understand neural networks, how language models generate text one token at a time, and their limits.",
   "minutes": 13,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
       "headline": "\"It's just autocomplete.\" True, and misleading.",
-      "body": "A large language model is, at its core, a word predictor: given some text, it estimates what comes next. That simple job, scaled up across enormous amounts of text and computing power, produces systems that can explain, translate and write code. What it leaves out is how much the prediction has to capture to work well.",
+      "body": "At its core, a large language model is a **word predictor**: given text, it estimates what comes next. Scaled up across enormous text and computing power, that simple job yields systems that explain, translate and write code.",
       "visual": { "kind": "symbol", "name": "text.bubble", "caption": "Predict the next word. Repeat.",
         "accessibilityLabel": "A speech bubble, standing for generated text." } },
 
@@ -36,7 +36,7 @@
 
     { "id": "network", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "A neural network",
-      "body": "A neural network is layers of simple units. Each unit takes numbers in, multiplies each by a **weight**, adds them up and passes the result through a simple function. Stack enough layers and the network can represent remarkably complicated patterns. Learning means finding good weights.",
+      "body": "A neural network is **layers of simple units**. Each multiplies its inputs by **weights**, adds them up and passes the result on. Stack enough layers and it can represent complex patterns. Learning means finding good weights.",
       "visual": { "kind": "diagram", "layout": "free", "aspectRatio": 1.6,
         "nodes": [
           { "id": "i1", "label": "in", "x": 0.1, "y": 0.2, "style": "outline", "step": 1 },
@@ -81,7 +81,7 @@
 
     { "id": "tokens", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Text becomes tokens",
-      "body": "Models don't read letters or whole words. A **tokenizer**, often using an algorithm called byte-pair encoding, breaks text into common chunks called tokens: whole short words, and pieces of longer or rarer ones. The exact split below is an illustration; each model has its own vocabulary.",
+      "body": "Models don't read letters or words. A **tokenizer** (often byte-pair encoding) breaks text into common chunks called **tokens**: short words and pieces of longer ones. Each model has its own vocabulary; this split is an illustration.",
       "visual": { "kind": "shapes", "aspectRatio": 2.6,
         "items": [
           { "shape": "text", "x": 0.5, "y": 0.18, "text": "Unbelievably good tea", "textSize": "headline", "w": 0.9, "step": 1 },
@@ -108,7 +108,7 @@
 
     { "id": "embeddings", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Meaning as location",
-      "body": "Each token is turned into an **embedding**: a long list of numbers, a point in a space with hundreds of dimensions. These are learned so that words used in similar contexts end up near each other. Words with similar meanings cluster together, as in this simplified two-dimensional sketch.",
+      "body": "Each token becomes an **embedding**: a long list of numbers, a point in a space of hundreds of dimensions. Words used in similar contexts end up **near each other**, as in this simplified sketch.",
       "visual": { "kind": "shapes", "aspectRatio": 1.6,
         "items": [
           { "shape": "circle", "x": 0.2, "y": 0.25, "r": 0.02, "fill": "topic", "stroke": "none", "step": 1 },
@@ -127,7 +127,7 @@
 
     { "id": "attention", "type": "textVisual", "sourceRefs": ["s1", "s2"],
       "heading": "Attention: which words matter here?",
-      "body": "In \"The chicken didn't cross the road because it was too tired,\" what does *it* mean? **Attention** is the Transformer's mechanism for weighing and combining information from other tokens. While processing *it*, the model gives high weight to *chicken* (and some to *road*), building a representation of *it* that carries the right meaning.",
+      "body": "In \"The chicken didn't cross the road because it was too tired,\" what's *it*? **Attention** lets the model weigh other tokens. For *it*, it weights *chicken* heavily (and *road* a little), so *it* carries the right meaning.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "c", "label": "chicken", "detail": "high weight", "style": "filled", "step": 2 },
@@ -145,12 +145,12 @@
 
     { "id": "limits", "type": "keyIdea", "sourceRefs": ["s1"], "symbol": "exclamationmark.triangle",
       "statement": "Fluent isn't the same as true.",
-      "body": "A model's training goal is to predict likely text, which isn't the same as being correct or helpful. Models can produce false statements with complete confidence, often called **hallucinations**, including dangerously wrong answers to medical questions. Post-training reduces these problems; it doesn't eliminate them." },
+      "body": "A model is trained to predict **likely** text, not correct text. It can state falsehoods with total confidence, called **hallucinations**, even on medical questions. Post-training reduces this; it doesn't eliminate it." },
 
     { "id": "understanding", "type": "keyIdea", "sourceRefs": ["s3"], "symbol": "exclamationmark.bubble",
       "contested": { "note": "Researchers disagree about whether large language models understand language or only model statistical patterns in it, and even about what understanding would mean for a machine." },
       "statement": "Do these models understand? It's an open question.",
-      "body": "In 1950, Alan Turing opened his famous paper with \"Can machines think?\" and proposed replacing it with a test of behavior. Today's models pass many behavioral tests, yet the old question remains genuinely contested." },
+      "body": "In 1950, Alan Turing asked \"Can machines think?\" and proposed a **test of behavior** instead. Today's models pass many such tests, yet the old question remains genuinely contested." },
 
     { "id": "check-2", "type": "check", "questions": [
       { "id": "c2q1", "kind": "multipleChoice", "sourceRefs": ["s1"],
@@ -172,7 +172,7 @@
 
     { "id": "why", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Why it matters",
-      "body": "Knowing how these tools work tells you how to use them: give clear context, ask for sources, and verify anything that matters. A system built to produce plausible text is a powerful assistant and an unreliable authority.",
+      "body": "So: give clear context, ask for sources, and **verify anything that matters**. A system built for plausible text is a powerful assistant and an unreliable authority.",
       "visual": { "kind": "symbol", "name": "cpu", "caption": "Use it well, check it always",
         "accessibilityLabel": "A computer chip, standing for AI." } },
 

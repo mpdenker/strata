@@ -1,6 +1,6 @@
 // The ten section types (SPEC.md §6.3). Each section is one "layer" of a scroll lesson, followed by
 // its worked-example note, Contested note and source footnote.
-import { md, esc, plain, seededShuffle } from '../text.js';
+import { md, esc, plain, seededShuffle, sentences } from '../text.js';
 import { icon } from '../icons.js';
 import { displayChoices, correctChoice, globalID } from '../content.js';
 import { renderVisual, diagram, keep } from './visuals.js';
@@ -33,14 +33,19 @@ function footnote(refs, lesson) {
 }
 
 const heading = text => (text ? `<h2 class="sec-heading">${md(text)}</h2>` : '');
-const bodyText = text => `<p class="body">${md(text)}</p>`;
+/** Body text as short lines, one sentence each, so a card reads in beats instead of a block. */
+const bodyText = (text, cls = 'body') => {
+  const parts = sentences(text);
+  if (parts.length < 2) return `<p class="${cls}">${md(text)}</p>`;
+  return `<div class="${cls} beats">${parts.map((t, i) => `<p class="beat" style="--i:${i}">${md(t)}</p>`).join('')}</div>`;
+};
 const stage = (id, total, inner, extra = '') =>
   `<div class="staged" data-stage="${esc(id)}" data-total="${total}" ${extra}>${inner}</div>`;
 
 function hook(s) {
   return `<h2 class="hook-headline">${md(s.headline)}</h2>
     ${s.visual ? renderVisual(s.visual, `${s.id}.visual`) : ''}
-    <p class="hook-body">${md(s.body)}</p>`;
+    ${bodyText(s.body, 'hook-body')}`;
 }
 
 function textVisual(s) {

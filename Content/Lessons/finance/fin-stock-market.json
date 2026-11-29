@@ -6,7 +6,7 @@
   "title": "How the Stock Market Works",
   "goal": "Learn what a share is, how markets match buyers and sellers, what moves prices, and why diversification matters.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "You can own a sliver of a company you use every day.",
-      "body": "Buy one share of a big company and you own a tiny piece of it: its factories, its brand, its future profits. Millions of people do this every day. Here's how that works, and what makes the price of that sliver go up and down.",
+      "body": "Buy one share and you own **a tiny piece of a company**: its factories, brand and future profits. Here's how that works, and what moves the price.",
       "visual": {
         "kind": "symbol",
         "name": "chart.line.uptrend.xyaxis",
@@ -31,7 +31,7 @@
         "s2"
       ],
       "heading": "What a share is",
-      "body": "A share of **common stock** represents partial ownership of a corporation. Many companies pay shareholders a **dividend**, a regular payment (typically quarterly) out of profits. If the company grows more valuable, so does your share.",
+      "body": "A share of **common stock** is partial ownership. Many companies pay a **dividend**, often quarterly, from profits. If the company grows more valuable, so does your share.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -192,7 +192,7 @@
         "s2"
       ],
       "heading": "Matching buyers and sellers",
-      "body": "At any moment, there's a highest price someone will pay (the **bid**) and a lowest price someone will sell for (the **ask**). The gap is the **spread**. Dealers, or market makers, stand ready to trade at those prices and earn the spread. Brokers bring buyers and sellers together for a commission. Electronic networks now match buy and sell orders automatically.",
+      "body": "The **bid** is the highest price someone will pay; the **ask**, the lowest someone will sell for. The gap is the **spread**. Market makers trade at those prices and earn it. Today, electronic networks match most orders.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -246,7 +246,7 @@
       ],
       "computed": "1 billion shares × $50 = $50 billion.",
       "heading": "What's the whole company worth?",
-      "body": "**Market capitalization** is the stock market's value for a whole company: the number of shares times the current share price. A company with 1 billion shares trading at $50 has a market cap of $50 billion.",
+      "body": "**Market capitalization** = shares × share price. 1 billion shares at $50 is a $50 billion company.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -319,7 +319,7 @@
         "s1"
       ],
       "heading": "What moves the price",
-      "body": "Valuation models treat a stock as worth the present value of its expected future cash flows, such as future dividends. So prices move when expectations move: a strong earnings report, a new product, a lawsuit, a recession forecast. The price reflects what investors collectively expect, not just what the company did yesterday.",
+      "body": "A stock is worth the present value of its **expected future cash flows**. So prices move when **expectations** move: earnings, a new product, a lawsuit, a recession forecast.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -463,7 +463,7 @@
       ],
       "symbol": "chart.pie",
       "statement": "Diversify: don't let one company sink you.",
-      "body": "Holding a variety of assets eliminates **firm-specific risk**: one company's bad luck or bad decisions. It can't remove **systematic risk**, the risk that hits the entire market at once, like a recession."
+      "body": "Holding many assets removes **firm-specific risk**: one company's bad luck. It can't remove **systematic risk**, which hits the whole market, like a recession."
     },
     {
       "id": "funds",
@@ -472,7 +472,7 @@
         "s2"
       ],
       "heading": "Buying the whole basket",
-      "body": "Funds let you diversify in one purchase. An exchange-traded fund (ETF) holds a broad basket of stocks, such as those in a market index like the S&P 500, and trades like a single stock. ETFs typically have very low expense ratios, the annual fee for running the fund.",
+      "body": "An **ETF** holds a broad basket, like the S&P 500, and trades like one stock. It's diversification in one purchase, usually with a very low **expense ratio** (annual fee).",
       "visual": {
         "kind": "iconArray",
         "total": 50,
@@ -499,7 +499,7 @@
         "note": "How efficient markets really are is one of finance's long-running debates: some economists see prices as hard to beat, others point to bubbles and crashes as signs prices can stray from fundamentals."
       },
       "statement": "Can anyone beat the market?",
-      "body": "The **efficient market hypothesis** says prices already reflect available information. In its weak form, studying past price charts (technical analysis) can't beat the market; stronger forms add public, then all information. If markets are efficient, low-cost broad funds are hard to beat."
+      "body": "The **efficient market hypothesis**: prices already reflect available information. In its weak form, past price charts can't beat the market. If markets are efficient, **low-cost broad funds** are hard to beat."
     },
     {
       "id": "check-2",
@@ -577,7 +577,7 @@
         "s2"
       ],
       "heading": "The real risks",
-      "body": "Prices can fall fast: on Black Monday in 1987, the Dow dropped 508 points in a single day. Fees quietly eat returns year after year. And it's tempting to react emotionally: buying after big rises, selling in a panic after falls.",
+      "body": "Prices can fall fast: on Black Monday in 1987, the Dow dropped 508 points in a day. **Fees** quietly eat returns. And emotions push you to buy high and panic-sell low.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -614,7 +614,7 @@
         "s3"
       ],
       "heading": "Why it matters",
-      "body": "Retirement accounts, pensions and college savings are often invested in stocks, so understanding how markets work is part of understanding your own future. The SEC's job since 1934 has been to protect investors and keep markets fair. This lesson is general education, not financial advice.",
+      "body": "Retirement accounts and pensions are often invested in stocks. The SEC has protected investors since 1934. **Understanding markets is part of understanding your future.** General education, not financial advice.",
       "visual": {
         "kind": "symbol",
         "name": "building.columns",

@@ -6,17 +6,17 @@
   "title": "What Philosophy Is & the Socratic Method",
   "goal": "Learn what philosophy studies, and use Socratic questioning and basic logic to test ideas.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "sections": [
     { "id": "hook", "type": "hook",
       "headline": "What is justice? Give an answer. Now defend it.",
-      "body": "\"Justice is giving people what they deserve.\" Fine, but who decides what they deserve? \"Justice is following the law.\" What about unjust laws? Every quick answer opens a harder question. That uncomfortable feeling is where philosophy starts.",
+      "body": "\"Justice is giving people what they deserve.\" Who decides what they deserve? \"Justice is following the law.\" What about unjust laws? **Every quick answer opens a harder question.** That's where philosophy starts.",
       "visual": { "kind": "symbol", "name": "questionmark.circle", "caption": "One question leads to the next",
         "accessibilityLabel": "A question mark." } },
 
     { "id": "branches", "type": "textVisual",
       "heading": "The big questions",
-      "body": "Philosophy asks fundamental questions that don't have settled answers. It's usually divided into branches: **metaphysics** (what exists?), **epistemology** (what can we know?), **ethics** (how should we live?), **logic** (what makes reasoning good?), **aesthetics** (what is beauty?) and **political philosophy** (what makes power legitimate?).",
+      "body": "Philosophy's branches: **metaphysics** (what exists?), **epistemology** (what can we know?), **ethics** (how should we live?), **logic** (what's good reasoning?), **aesthetics** (what is beauty?) and **political philosophy** (what makes power legitimate?).",
       "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "m", "label": "Metaphysics", "detail": "what exists?", "symbol": "atom", "style": "filled", "step": 1 },
@@ -38,7 +38,7 @@
 
     { "id": "socrates", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Socrates (469–399 BCE)",
-      "body": "Socrates of Athens is one of the most influential philosophers in history, despite having written nothing. We know him through others: the comic playwright Aristophanes, the soldier and writer Xenophon, and above all his student Plato, whose dialogues show Socrates questioning everyone he met.",
+      "body": "Socrates of Athens **wrote nothing**, yet he's one of history's most influential philosophers. We know him through others: the playwright Aristophanes, the writer Xenophon, and above all his student **Plato**.",
       "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "a", "label": "Aristophanes", "detail": "comedy", "symbol": "theatermasks", "style": "outline", "step": 1 },
@@ -73,7 +73,7 @@
 
     { "id": "euthyphro", "type": "textVisual", "sourceRefs": ["s2"],
       "heading": "The Euthyphro dilemma",
-      "body": "In Plato's *Euthyphro*, Socrates asks \"whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.\" Put more generally: is something good because a higher authority approves of it, or does the authority approve because it's already good? Either answer has awkward consequences.",
+      "body": "In Plato's *Euthyphro*, Socrates asks \"whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.\" Is something good because an authority approves, or approved because it's good? **Either answer is awkward.**",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "a", "label": "Good because approved", "detail": "then goodness seems arbitrary", "symbol": "crown", "style": "outline", "step": 1 },
@@ -84,7 +84,7 @@
 
     { "id": "arguments", "type": "textVisual",
       "heading": "What an argument is",
-      "body": "In philosophy, an **argument** isn't a fight. It's a set of reasons, called **premises**, offered in support of a **conclusion**. To test an argument, ask two separate questions: do the premises really lead to the conclusion? And are the premises actually true?",
+      "body": "In philosophy, an **argument** isn't a fight. It's **premises** offered for a **conclusion**. Test it twice: do the premises really lead there? And are they actually true?",
       "visual": { "kind": "diagram", "layout": "column",
         "nodes": [
           { "id": "p1", "label": "Premise", "symbol": "doc.text", "style": "outline", "step": 1 },
@@ -110,7 +110,7 @@
 
     { "id": "fallacies", "type": "textVisual", "sourceRefs": ["s3"],
       "heading": "Three common fallacies",
-      "body": "**Straw man**: attributing an easily refuted position to your opponent, then knocking it down. **Ad hominem**: an irrelevant attack on the person arguing, as if it undermined the argument. **False dilemma**: unfairly presenting too few choices, often just two.",
+      "body": "**Straw man**: attacking an easy-to-refute version of someone's view. **Ad hominem**: attacking the person instead of the argument. **False dilemma**: offering too few choices, often just two.",
       "visual": { "kind": "diagram", "layout": "column",
         "nodes": [
           { "id": "s", "label": "Straw man", "detail": "\"So you want no rules at all?\"", "symbol": "person", "style": "outline", "step": 1 },
@@ -120,7 +120,7 @@
 
     { "id": "wisdom", "type": "textVisual", "sourceRefs": ["s1", "s2"],
       "heading": "Socratic wisdom, and its price",
-      "body": "According to Plato's *Apology*, the oracle of Apollo at Delphi said no one was wiser than Socrates. Puzzled, he questioned people reputed to be wise and found they thought they knew things they didn't. He, at least, did not think he knew what he didn't know. In 399 BCE, Athens tried him for impiety and corrupting the young, convicted him and executed him.",
+      "body": "In Plato's *Apology*, the oracle at Delphi said no one was wiser than Socrates. He questioned people reputed to be wise and found they thought they knew what they didn't. **He at least didn't.** In 399 BCE, Athens convicted him of impiety and corrupting the young, and executed him.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "o", "label": "The oracle", "detail": "no one is wiser", "symbol": "sun.max", "style": "outline", "step": 1 },
@@ -150,7 +150,7 @@
 
     { "id": "why", "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Every field depends on the skills philosophy trains: spotting hidden assumptions, telling a valid argument from a persuasive one, and admitting what you don't know. Socrates' habit of questioning is a tool you can take into any classroom, job or conversation.",
+      "body": "Spotting hidden assumptions, telling a valid argument from a persuasive one, admitting what you don't know: every field needs these. **Socratic questioning** works in any classroom, job or conversation.",
       "visual": { "kind": "symbol", "name": "building.columns", "caption": "Clearer thinking, everywhere",
         "accessibilityLabel": "A building with columns, standing for philosophy." } },
 

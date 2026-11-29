@@ -6,13 +6,13 @@
   "title": "Free Will vs Determinism",
   "goal": "Map the free-will debate (determinism, libertarianism, compatibilism) and what neuroscience does and doesn't show.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
       "type": "hook",
       "headline": "Did you choose to open this lesson?",
-      "body": "It feels like you chose. But the choice came from your interests, mood, a notification, your past: **things you didn't choose**. Trace them back and you reach causes from before you were born. So where was the choosing?",
+      "body": "It feels like it. But your choice came from your interests, your mood, a notification, your past: things you didn't choose. Trace those back far enough and you reach causes from before you were born. So where, exactly, was the choosing?",
       "visual": {
         "kind": "symbol",
         "name": "arrow.triangle.branch",
@@ -27,7 +27,7 @@
         "s3"
       ],
       "heading": "What's at stake",
-      "body": "We praise, blame, feel gratitude and punish crimes. All of it assumes people are **responsible**. If no one really chooses, it's not obvious blame, or even gratitude, still makes sense.",
+      "body": "We praise and blame people, feel gratitude and resentment, and punish crimes. All of this assumes people are responsible for what they do. If no one ever really chooses, it's not obvious that blame, or even gratitude, still makes sense.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -72,7 +72,7 @@
       ],
       "symbol": "arrow.right.circle",
       "statement": "Determinism: everything that happens is fixed by what came before plus the laws of nature.",
-      "body": "If **determinism** is true, the state of the world at any moment allows **only one future**. Your choices are events too, so they'd be fixed. Whether our world works this way is an open question in physics."
+      "body": "If determinism is true, then given the exact state of the world at any moment, only one future is possible. Your choices are events too, so they'd be fixed as well. Whether our world actually works this way is itself an open question in physics."
     },
     {
       "id": "laplace",
@@ -94,7 +94,7 @@
         "s1"
       ],
       "heading": "The map of positions",
-      "body": "Is free will compatible with determinism? **Incompatibilists** say no. Some conclude we lack free will; **libertarians** say we're free, so determinism must be false. **Compatibilists** say both can be true.",
+      "body": "The first question is whether free will is compatible with determinism. **Incompatibilists** say no: if determinism is true, we're not free. They split in two: those who conclude we lack free will, and **libertarians**, who say we're free, so determinism must be false. **Compatibilists** say free will and determinism can both be true.",
       "visual": {
         "kind": "diagram",
         "layout": "free",
@@ -179,7 +179,7 @@
         "s3"
       ],
       "heading": "No free will: rethink blame",
-      "body": "Some philosophers conclude we lack the free will needed for deep moral responsibility. Not that **anything goes**: they argue blame and punishment should be rethought around what **protects people and changes behavior**.",
+      "body": "Some philosophers conclude that we lack the kind of free will needed for deep moral responsibility. They don't conclude that anything goes. Instead, they argue, practices built on desert, like blame and punishment, need rethinking around what actually protects people and changes behavior.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -219,7 +219,7 @@
         "s3"
       ],
       "heading": "Libertarian free will",
-      "body": "Libertarians (not the political party) hold that free choices **aren't fixed in advance**: the same past could have led to a different choice. The challenge is explaining how that works in a physical brain.",
+      "body": "Libertarians (no relation to the political party) hold that our free choices are not fixed in advance. When you decide, you are a genuine starting point: the same past could have led to a different choice. The challenge is explaining how that works in a physical brain.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -268,7 +268,7 @@
         "s1"
       ],
       "heading": "Compatibilism: free means acting on your own reasons",
-      "body": "Hobbes and Hume: being free means **acting on your own desires without being forced**, not escaping causation. Harry Frankfurt (1969) built cases where someone couldn't have done otherwise, yet still seems responsible.",
+      "body": "Classic compatibilists like Thomas Hobbes and David Hume argued that being free means acting on your own desires without being forced, not escaping causation. Harry Frankfurt (1969) went further: he built cases where someone couldn't have done otherwise, yet still seems responsible, challenging the idea that freedom requires alternatives.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -338,7 +338,7 @@
         "s3"
       ],
       "heading": "Does randomness help?",
-      "body": "Physics suggests some events may be truly random. Does that rescue free will? Not obviously: a choice from a random jolt isn't more yours, **it's just luck**. Epicurus debated this in ancient times, with atoms that randomly \"swerve.\"",
+      "body": "Modern physics suggests some events may be genuinely random. Does that rescue free will? Not obviously. A choice produced by a random jolt in your brain isn't more yours than one fixed in advance; it's just luck. Philosophers have debated this since ancient times, when Epicurus proposed that atoms randomly \"swerve.\"",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -410,7 +410,7 @@
         "s3"
       ],
       "heading": "Responsibility without metaphysics",
-      "body": "P. F. Strawson's 1962 essay \"Freedom and Resentment\" changed the question. **Reactive attitudes**, like resentment, gratitude and pride, are a deep part of relationships. Maybe responsibility rests on those, not on settling determinism.",
+      "body": "P. F. Strawson's 1962 essay \"Freedom and Resentment\" changed the question. Our **reactive attitudes**, like resentment, indignation, gratitude and pride, are a deep part of human relationships. Maybe responsibility is grounded in those practices, not in settling whether determinism is true.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -563,7 +563,7 @@
       "id": "why",
       "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Courts set punishments, schools set discipline, and you decide how hard to be on yourself after a mistake. Thinking it through makes those judgments **more deliberate, and often more humane**.",
+      "body": "Courts decide punishments, schools decide discipline, and you decide how hard to be on yourself after a mistake. Each depends on some view of responsibility. Thinking it through makes those judgments more deliberate, and often more humane.",
       "visual": {
         "kind": "symbol",
         "name": "scale.3d",

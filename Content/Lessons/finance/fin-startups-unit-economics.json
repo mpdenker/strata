@@ -6,14 +6,14 @@
   "title": "Startups & Unit Economics",
   "goal": "See how startups differ from small businesses, and judge a business with unit economics, burn and runway.",
   "minutes": 13,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
       "type": "hook",
       "computed": "If winning a customer costs $50 and that customer brings in $30 of profit before leaving, each sale loses $20.",
       "headline": "Selling more can make you lose more money.",
-      "body": "Each new customer costs $50 to win but brings in $30 of profit. Every sale loses $20. **Double your sales, double your losses.** It all comes down to one customer.",
+      "body": "Imagine each new customer costs $50 in advertising to win, but brings in only $30 of profit before they leave. Every sale loses $20. Double your sales, and you double your losses. Whether a business works comes down to the economics of a single customer.",
       "visual": {
         "kind": "symbol",
         "name": "chart.line.downtrend.xyaxis",
@@ -101,7 +101,7 @@
       ],
       "computed": "Founders 100% → sell 20% → 80%; then sell 25% of the company → 80% × 0.75 = 60%.",
       "heading": "Equity and dilution",
-      "body": "Investors usually take **equity**: part ownership for money. Each round **dilutes** the founders. Give away 20%, then 25% of the bigger company, and founders drop from 100% to 60%.",
+      "body": "Investors usually take **equity**: part ownership in exchange for money. Each new round shrinks, or *dilutes*, the founders' share. Give away 20%, then 25% of the larger company in the next round, and the founders go from 100% to 60%. Once you give up equity, it can be hard or expensive to get it back.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2.2,
@@ -230,7 +230,7 @@
       "type": "keyIdea",
       "symbol": "person",
       "statement": "Unit economics: do you make money on each customer?",
-      "body": "Ask about **one customer** first: what it costs to win them, what they bring in, how long they stay. **If one isn't profitable, a million won't be either.**"
+      "body": "Before asking whether the whole company is profitable, ask about one customer: what it costs to win them, what they bring in, and how long they stay. If one customer isn't profitable, a million won't be either."
     },
     {
       "id": "contribution",
@@ -240,7 +240,7 @@
       ],
       "computed": "$12 − $4 = $8.",
       "heading": "Contribution margin",
-      "body": "**Contribution margin**: price minus the variable cost of one item. Sell at $12, make for $4, and $8 goes toward fixed costs like rent and salaries, then profit.",
+      "body": "The **contribution margin** is the profit from a single item sold: price minus the variable costs of making and delivering it. A product that sells for $12 and costs $4 to make contributes $8 toward fixed costs like rent and salaries, and then profit. (Some sources express it as a percentage of the price instead.)",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -272,7 +272,7 @@
       "type": "textVisual",
       "computed": "$20,000 ÷ 400 customers = $50 per customer.",
       "heading": "Customer acquisition cost (CAC)",
-      "body": "**Customer acquisition cost (CAC)**: sales and marketing spend ÷ new customers. Spend $20,000 in a month, gain 400 customers: CAC is $50.",
+      "body": "How much does it cost to win one new customer? Add up sales and marketing spending for a period and divide by the new customers it brought in. Spend $20,000 on ads in a month, gain 400 customers: CAC is $50.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -303,7 +303,7 @@
       "type": "textVisual",
       "computed": "With 5% monthly churn, customers stay 1 ÷ 0.05 = 20 months on average; $6 × 20 = $120.",
       "heading": "Lifetime value (LTV)",
-      "body": "Each customer contributes $6 a month, and 5% cancel monthly (**churn**). So the average customer stays 20 months, and their **lifetime value** is about $120.",
+      "body": "How much profit does a customer bring in before they leave? If each customer contributes $6 a month and 5% of customers cancel each month (the **churn** rate), the average customer stays 20 months, so their lifetime value is about $120.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -387,7 +387,7 @@
       "type": "textVisual",
       "computed": "$50 CAC ÷ $6 per month ≈ 8.3 months.",
       "heading": "Payback period",
-      "body": "**Payback**: CAC ÷ monthly contribution. $50 at $6 a month takes a bit over 8 months. Until then each new customer costs cash, so **fast growth can burn cash** even with good unit economics.",
+      "body": "How long until a customer has paid back what it cost to win them? Divide CAC by monthly contribution. A $50 CAC with $6 a month of contribution takes a bit over 8 months. Until then, every new customer is a cash outflow, which is why fast-growing companies can burn cash even when their unit economics are good.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -421,7 +421,7 @@
       ],
       "computed": "$550,000 ÷ $50,000 per month = 11 months.",
       "heading": "Burn rate and runway",
-      "body": "**Burn rate**: how fast cash out exceeds cash in. **Runway**: cash ÷ monthly burn. $550,000 at $50,000 a month gives 11 months to reach profit or raise more.",
+      "body": "The **burn rate** is how fast cash going out exceeds cash coming in. **Runway** is how long the money lasts: cash in the bank divided by monthly burn. With $550,000 and a burn of $50,000 a month, the runway is 11 months, the deadline to reach profit or raise more.",
       "visual": {
         "kind": "formula",
         "parts": [
@@ -673,7 +673,7 @@
         "s1"
       ],
       "heading": "Why it matters",
-      "body": "Found, join or invest: these numbers show whether growth **builds something or burns money**. Most new businesses don't reach ten years. General education, not financial advice.",
+      "body": "Whether you found a company, join one, or invest in one, these few numbers tell you whether growth is building something or just burning money. Most new businesses don't reach ten years; understanding the economics of a single customer is one of the best ways to be among the ones that do. This lesson is general education, not financial advice.",
       "visual": {
         "kind": "symbol",
         "name": "rocket",

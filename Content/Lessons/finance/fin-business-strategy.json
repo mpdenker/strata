@@ -6,7 +6,7 @@
   "title": "Business Strategy & Competitive Advantage",
   "goal": "Understand what strategy is, use Porter's five forces, and recognize sources of lasting advantage.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s3"
       ],
       "headline": "Why do some companies stay profitable for decades while most don't?",
-      "body": "Part of the answer is the **industry**: some are easier places to make money. Part is the **company**: how it chooses to compete. Strategy studies both.",
+      "body": "Part of the answer is the industry: some are simply easier places to make money than others. Part of it is the company: how it chooses to compete. Strategy is the study of both.",
       "visual": {
         "kind": "symbol",
         "name": "scope",
@@ -31,7 +31,7 @@
       ],
       "symbol": "sparkles",
       "statement": "Strategy is about being different, and choosing what not to do.",
-      "body": "Michael Porter: strategy means **deliberately doing things differently** from rivals, to deliver a unique mix of value. That takes **trade-offs**: serving some customers well means not serving everyone."
+      "body": "Michael Porter argued that competitive strategy means deliberately choosing to perform activities differently than rivals do, to deliver a unique mix of value. That requires trade-offs: serving some customers well means not trying to serve everyone."
     },
     {
       "id": "oe-vs-strategy",
@@ -83,7 +83,7 @@
         "s1"
       ],
       "heading": "Porter's five forces (1979)",
-      "body": "Five forces shape every industry. **Rivalry** sits in the middle; around it, new entrants, substitutes, and the power of buyers and suppliers. **The stronger the forces, the harder it is to earn high profits.**",
+      "body": "Every industry has a structure driven by five competitive forces. The stronger they are, the harder it is for anyone in the industry to earn high profits. Rivalry among existing competitors sits in the middle; around it, the threat of new entrants, the threat of substitutes, and the bargaining power of buyers and of suppliers.",
       "visual": {
         "kind": "diagram",
         "layout": "free",
@@ -282,7 +282,7 @@
         "s3"
       ],
       "heading": "Moats: what keeps rivals out",
-      "body": "Lasting advantages come from barriers. **Economies of scale**: lower costs per unit. **Brand loyalty**: customers stick with what they trust. **Switching costs**: changing is painful. **Patents** guard inventions, and **network effects** make a product better as more people use it.",
+      "body": "Lasting advantages often come from barriers that protect a business. **Economies of scale**: big players have lower costs per unit. **Brand loyalty**: customers stick with what they trust. **Switching costs**: changing suppliers is painful. Legal protections like **patents** guard inventions, and **network effects** make a product more valuable as more people use it.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -380,7 +380,7 @@
         "s1"
       ],
       "heading": "Inside the company: VRIO",
-      "body": "Does a resource give an edge? Four questions. **Value**: do customers care? **Rarity**: do few rivals have it? **Imitation**: is it hard to copy? **Organization**: is the company set up to use it?",
+      "body": "To judge whether a company's own resources and capabilities give it an edge, managers ask four questions. **Value**: is it worth something to customers? **Rarity**: do few rivals have it? **Imitation**: is it hard to copy? **Organization**: is the company set up to use it?",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -447,7 +447,7 @@
         "note": "How well the theory predicts which newcomers will win is debated. Twenty years on, its own authors revisited what it does, and doesn't, explain."
       },
       "heading": "Disruptive innovation",
-      "body": "Clayton Christensen's 1990s theory: a newcomer starts with a **simpler, cheaper offering** for customers leaders overlook, then improves until the mainstream switches. It's been promoted as a way to predict winners.",
+      "body": "Clayton Christensen's theory, introduced in the 1990s, explains how a newcomer can topple successful incumbents: it starts with a simpler, cheaper offering for customers the leaders overlook, then improves until the mainstream switches. It has been promoted as a tool for predicting which entrants will succeed.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -499,7 +499,7 @@
         "s2"
       ],
       "heading": "Real example: Southwest Airlines",
-      "body": "Porter's favorite example: Southwest chose short-haul, low-cost, point-to-point flights and shaped **every activity** around that. The pieces reinforce each other, so the whole system is **hard to copy piece by piece**.",
+      "body": "Porter's best-known example: Southwest offered short-haul, low-cost, point-to-point service. Instead of copying the big hub airlines, it chose a narrow position and shaped every activity around it. The activities fit together and reinforce each other, so the whole system is hard to imitate piece by piece.",
       "visual": {
         "kind": "diagram",
         "layout": "cycle",
@@ -665,7 +665,7 @@
         "s3"
       ],
       "heading": "Why it matters",
-      "body": "These tools help you pick an employer, judge an investment or test a startup idea. They won't give answers, but they'll make you **ask the right questions**. General education, not financial advice.",
+      "body": "These tools help you pick an employer with a future, evaluate an investment, or test a startup idea before you spend years on it. They won't give you the answer, but they'll make sure you ask the right questions. This lesson is general education, not financial advice.",
       "visual": {
         "kind": "symbol",
         "name": "lightbulb",

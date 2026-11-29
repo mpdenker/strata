@@ -6,7 +6,7 @@
   "title": "Emotions & Stress",
   "goal": "Learn what emotions are made of, how the stress response works in brain and body, and which coping methods help.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s1"
       ],
       "headline": "Your heart is pounding. Is it fear, or excitement?",
-      "body": "Before an exam, a race or a first date, your body does much the same thing: racing heart, sweaty palms, quick breath. What you *feel* depends partly on **how you read those signals**.",
+      "body": "Before an exam, a race or a first date, your body does much the same thing: faster heartbeat, sweaty palms, quick breathing. What you *feel* depends partly on how you read those signals.",
       "visual": {
         "kind": "symbol",
         "name": "heart",
@@ -30,7 +30,7 @@
         "s1"
       ],
       "heading": "What an emotion is made of",
-      "body": "An emotion has several parts: **physiological responses** (heart rate, breathing), **cognitive appraisal** (what it means), **expression** (face, voice) and **subjective experience** (how it feels). Which comes first is still argued over.",
+      "body": "An emotion isn't one thing. Psychologists describe several parts: **physiological responses** (heart rate, breathing), **cognitive appraisal** (what you think the situation means), **expression** (face, voice, posture) and **subjective experience** (how it feels to you). Which part comes first is still argued over.",
       "visual": {
         "kind": "diagram",
         "layout": "cycle",
@@ -116,7 +116,7 @@
         "s1"
       ],
       "heading": "The two-factor experiment",
-      "body": "In 1962, Schachter and Singer injected men with epinephrine (adrenaline). Only some were told to expect a racing heart. Each then waited with an actor acting euphoric or angry. The **uninformed** men tended to read their arousal as the mood around them.",
+      "body": "In 1962, Stanley Schachter and Jerome Singer injected men with epinephrine (adrenaline). Some were told to expect a racing heart; others weren't. Each then waited with an actor behaving either euphoric or angry. Men who weren't expecting the arousal tended to read it as the emotion around them. Men who knew to expect it didn't.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -174,7 +174,7 @@
         "note": "Textbooks often present a set of universal facial expressions. A major 2019 review argued that facial movements are not reliable or specific enough signals of emotion across contexts, people and cultures to read emotions from faces."
       },
       "heading": "Are emotional faces universal?",
-      "body": "Research linked to Paul Ekman holds that some emotions have **universal facial expressions**: happiness, surprise, sadness, fright, disgust, contempt and anger. Cultures differ in **display rules**: when it's okay to show them.",
+      "body": "A long research tradition, associated with Paul Ekman, holds that a set of emotions has universal facial expressions: happiness, surprise, sadness, fright, disgust, contempt and anger. Cultures still differ in **display rules**: when it's acceptable to show them.",
       "visual": {
         "kind": "iconArray",
         "total": 7,
@@ -197,7 +197,7 @@
         "s1"
       ],
       "heading": "The brain's alarm",
-      "body": "The **amygdala**, deep in each temporal lobe, helps process emotion. Joseph LeDoux showed its central role in **fear**, including learning to fear a signal that predicts danger.",
+      "body": "The **amygdala**, a small structure deep in each temporal lobe, helps process emotional information. Joseph LeDoux's research showed its central role in fear, including learning to fear a signal that predicts danger.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.5,
@@ -444,7 +444,7 @@
         "s2"
       ],
       "heading": "Stress: two systems, two speeds",
-      "body": "Under threat, the body responds on two tracks. The **sympathetic nervous system** acts in seconds with adrenaline: fight or flight. The slower **HPA axis** ends in cortisol, which sustains the response.",
+      "body": "Facing a threat, the body responds on two tracks. The **sympathetic nervous system** acts in seconds, releasing adrenaline from the adrenal glands: fight or flight. The **HPA axis** works much more slowly, ending in the release of cortisol, which helps the body sustain its response.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -602,7 +602,7 @@
         }
       ],
       "dataNote": "Shape only, numbers made up. It follows the curve shown in OpenStax: performance peaks at a moderate level of stress.",
-      "caption": "Too little arousal and you're flat; too much and you fall apart. Peak performance tends to sit **in the middle**. A rough picture, not a precise law."
+      "caption": "Too little arousal and you're flat; too much and you fall apart. The best performance tends to come somewhere in the middle. Treat it as a rough picture, not a precise law."
     },
     {
       "id": "acute-chronic",
@@ -661,7 +661,7 @@
       ],
       "symbol": "brain",
       "statement": "Stress starts with an appraisal.",
-      "body": "Richard Lazarus described two judgments. **Primary appraisal**: how threatening is this? **Secondary appraisal**: what can I do about it? The same exam can be a threat to one student and a challenge to another."
+      "body": "Richard Lazarus described two judgments. **Primary appraisal**: how much harm or threat does this pose? **Secondary appraisal**: what can I do about it, and will it work? The same exam can be a threat to one student and a challenge to another."
     },
     {
       "id": "coping-types",
@@ -822,7 +822,7 @@
         "s2"
       ],
       "heading": "Why it matters",
-      "body": "Heart disease causes about one in three U.S. deaths, and **prolonged stress** contributes. Knowing how stress works helps you tell useful pressure from harmful strain.",
+      "body": "Heart disease causes about one in three deaths in the United States, and prolonged stress is one of its contributors. Knowing how stress works helps you tell useful pressure from harmful strain, and pick a coping method that fits.",
       "visual": {
         "kind": "symbol",
         "name": "heart.text.square",

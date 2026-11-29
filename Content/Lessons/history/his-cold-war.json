@@ -6,11 +6,11 @@
   "title": "The Cold War",
   "goal": "Follow the U.S.–Soviet rivalry from 1945 to 1991: ideology, nuclear deterrence, proxy wars, the space race and the end.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
       "headline": "A 45-year war the two main rivals never fought directly.",
-      "body": "From the late 1940s until 1991, the United States and the Soviet Union competed everywhere, even in space. Each could destroy the other many times over. Yet they **never fought each other directly**. Others did the fighting.",
+      "body": "From the late 1940s until 1991, the United States and the Soviet Union competed for influence everywhere: in Europe, Asia, Africa, Latin America, even in space. They built enough nuclear weapons to destroy each other many times over. Yet they never went to war with each other directly. Others did the fighting.",
       "visual": { "kind": "symbol", "name": "globe", "caption": "A rivalry that spanned the planet",
         "accessibilityLabel": "A globe, standing for a worldwide rivalry." } },
 
@@ -41,7 +41,7 @@
 
     { "id": "iron-curtain", "type": "textVisual", "sourceRefs": ["s4", "s1"],
       "heading": "A divided Europe",
-      "body": "In March 1946, in Fulton, Missouri, Winston Churchill said Europe had been split from the Baltic to the Adriatic. To the east, Soviet-backed communist governments. To the west, American aid and **NATO**. Germany and Berlin were divided.",
+      "body": "In March 1946, Winston Churchill told an audience in Fulton, Missouri, that Europe had been split from the Baltic Sea to the Adriatic. East of the line, Soviet-backed communist governments took power. West of it, countries rebuilt with American aid and joined NATO. Germany itself, and its old capital Berlin, were divided.",
       "visual": { "kind": "shapes", "aspectRatio": 1.2,
         "items": [
           { "shape": "rect", "x": 0.05, "y": 0.05, "w": 0.9, "h": 0.9, "corner": 0.03, "fill": "paper", "stroke": "muted", "step": 1 },
@@ -55,7 +55,7 @@
 
     { "id": "containment", "type": "textVisual", "sourceRefs": ["s2"],
       "heading": "Containment",
-      "body": "In 1947, George Kennan urged \"long-term, patient but firm and vigilant containment of Russian expansive tendencies.\" **Containment** became U.S. strategy: the Truman Doctrine (1947), the Marshall Plan to rebuild Western Europe (1948, eventually over $12 billion) and NATO (1949).",
+      "body": "In 1947 the American diplomat George Kennan argued, in an anonymous article, for \"long-term, patient but firm and vigilant containment of Russian expansive tendencies.\" Containment became U.S. strategy: the Truman Doctrine (aid to Greece and Turkey, 1947), the Marshall Plan to rebuild Western Europe (approved in 1948, eventually over $12 billion), and the NATO alliance (1949).",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "t", "label": "Truman Doctrine", "detail": "1947", "symbol": "doc.text", "style": "filled", "step": 1 },
@@ -75,7 +75,7 @@
 
     { "id": "mad", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Mutually assured destruction",
-      "body": "Both sides built huge nuclear arsenals. Whoever struck first would still be destroyed in return. This **mutually assured destruction** (MAD) gave both a powerful reason never to start a direct war.",
+      "body": "Both superpowers stockpiled massive nuclear arsenals. If either struck first, the other could still strike back and destroy it. This balance of terror, known as **mutually assured destruction** (MAD), gave both sides a powerful reason never to start a direct war.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "a", "label": "Side A strikes", "symbol": "bolt", "style": "outline", "step": 1 },
@@ -105,7 +105,7 @@
 
     { "id": "proxy-wars", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Proxy wars",
-      "body": "Where interests collided, each side backed opponents. **Korea**: invaded 25 June 1950, armistice 27 July 1953. **Vietnam**: from 1959. **Afghanistan**: Soviet invasion in December 1979, ten years of fighting, the last proxy war.",
+      "body": "Where the superpowers' interests collided, wars broke out with each side backing opponents. Korea: invaded on 25 June 1950, armistice on 27 July 1953. Vietnam: the Second Indochina War, from 1959. Afghanistan: Soviet troops invaded in December 1979 and fought there for ten years, the Cold War's final proxy war.",
       "visual": { "kind": "diagram", "layout": "column",
         "nodes": [
           { "id": "k", "label": "Korea", "detail": "1950–1953", "symbol": "flag", "style": "filled", "step": 1 },
@@ -127,7 +127,7 @@
 
     { "id": "detente", "type": "textVisual", "sourceRefs": ["s2"],
       "heading": "Détente and arms control",
-      "body": "After the scare of 1962, both sides tried to manage the rivalry. In the early 1970s, **détente**, an easing of tensions, led to the first major arms deals. On 26 May 1972 in Moscow they signed **SALT I**, limiting missile defenses and freezing some offensive missiles.",
+      "body": "After the scare of 1962, both sides looked for ways to manage the rivalry. In the early 1970s, a policy of détente, an easing of tensions, led to the first major arms agreements. On 26 May 1972 in Moscow, the two sides signed SALT I, limiting missile defenses and freezing numbers of some offensive missiles.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "u", "label": "United States", "symbol": "flag", "style": "outline", "step": 1 },
@@ -139,7 +139,7 @@
     { "id": "end", "type": "textVisual", "sourceRefs": ["s1", "s2"],
       "contested": { "note": "Historians weigh the causes of the Cold War's end differently: Soviet economic weakness, Gorbachev's choices, popular revolutions in Eastern Europe, and Western pressure each have their advocates." },
       "heading": "Why it ended",
-      "body": "Mikhail Gorbachev took power in 1985 with **perestroika** (restructuring) and **glasnost** (openness). The Soviet economy couldn't keep up. In 1989 the borders opened, and on 9 November the **Berlin Wall fell**. In December 1991 the Soviet Union dissolved.",
+      "body": "Mikhail Gorbachev came to power in 1985 and launched perestroika (restructuring) and glasnost (openness). The Soviet economy suffered shortages and couldn't keep up the arms race. In 1989, Hungary and East Germany opened their borders, and on 9 November the Berlin Wall fell. In December 1991 the Soviet Union was dissolved.",
       "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "e", "label": "Economic strain", "symbol": "chart.line.downtrend.xyaxis", "style": "filled", "step": 1 },
@@ -167,7 +167,7 @@
 
     { "id": "why", "type": "textVisual", "sourceRefs": ["s3"],
       "heading": "Why it matters",
-      "body": "NATO, nuclear arsenals and today's great-power rivalries descend from the Cold War. In 2020 the United States still held about 3,750 warheads and Russia about 4,310. **How it stayed cold** is worth knowing in any era.",
+      "body": "NATO, nuclear arsenals and today's great-power rivalries are the Cold War's direct descendants. In 2020 the United States still held about 3,750 warheads and Russia about 4,310. Understanding how the Cold War stayed cold, and how close it came not to, is useful knowledge for any era.",
       "visual": { "kind": "symbol", "name": "shield", "caption": "Alliances, arsenals, rivalries",
         "accessibilityLabel": "A shield, standing for defense and deterrence." } },
 

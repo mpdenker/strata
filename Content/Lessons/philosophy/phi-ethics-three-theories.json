@@ -6,7 +6,7 @@
   "title": "Ethics: Utilitarianism, Kant & Virtue",
   "goal": "Compare the three major ethical theories by applying each to the same dilemmas, and see where they clash.",
   "minutes": 13,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s4"
       ],
       "headline": "A runaway trolley will kill five people. You can pull a lever.",
-      "body": "Pull the lever, and the trolley kills one person instead of five. Would you? Now the only way to stop it is to **push a bystander** onto the track. Would you push? Many answer differently, though the numbers match. Why?",
+      "body": "Pull it, and the trolley switches to a side track where it will kill one person instead. Would you pull? Now change one detail: the only way to stop it is to push a bystander onto the track. Would you push? Many people answer the two differently, though the numbers are the same. Why?",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2,
@@ -124,7 +124,7 @@
       "id": "what-ethics-asks",
       "type": "textVisual",
       "heading": "What ethics asks",
-      "body": "Ethics asks **what should I do?** and **how should I live?** Our three theories disagree on what makes an action right: its **results**, its **principle**, or the **character** it expresses.",
+      "body": "Ethics asks two big questions: **what should I do?** and **how should I live?** The three theories in this lesson give different answers about what makes an action right: its results, its principle, or the character it expresses.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -161,7 +161,7 @@
       "id": "levels",
       "type": "textVisual",
       "heading": "Three levels of ethics",
-      "body": "**Metaethics**: what is morality, and are there moral facts? **Normative ethics**: what makes actions right or wrong (our three theories live here). **Applied ethics**: concrete issues in medicine, business and technology.",
+      "body": "**Metaethics** asks what morality is: are there moral facts at all? **Normative ethics** asks what makes actions right or wrong, which is where our three theories live. **Applied ethics** tackles concrete issues like medicine, business and technology.",
       "visual": {
         "kind": "layers",
         "direction": "down",
@@ -192,7 +192,7 @@
         "s1"
       ],
       "heading": "Utilitarianism: the greatest happiness",
-      "body": "Jeremy Bentham and John Stuart Mill: an action is right because of its **results**, the happiness it produces for everyone affected, **counted equally**. Including your own.",
+      "body": "Jeremy Bentham and John Stuart Mill argued that what makes an action right is its results, specifically the happiness it produces for everyone affected, counted equally. No one's happiness counts more than anyone else's, including your own.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -343,7 +343,7 @@
         "s2"
       ],
       "heading": "Kant: act on principles anyone could follow",
-      "body": "Kant: an act is right because of its **principle**, not its results. His **categorical imperative**: act only on a principle you could will to be a universal law. And treat humanity never merely as a means, but always also as an end.",
+      "body": "Immanuel Kant argued that results don't make an act right; its principle does. His **categorical imperative** says: act only in such a way that you could also will your principle to become a universal law. A second formulation: treat humanity, in yourself and others, never merely as a means, but always also as an end.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -406,7 +406,7 @@
         "s3"
       ],
       "heading": "Virtue ethics: be a good person",
-      "body": "Aristotle asked \"what kind of person should I be?\" **Virtues** are good character traits, each a mean between two extremes. Courage sits between cowardice and rashness. Finding the mean takes **practical wisdom** (*phronesis*).",
+      "body": "Aristotle asked not \"what rule?\" but \"what kind of person should I be?\" Virtues are good character traits, and each lies at a mean between two extremes. The courageous person stands between the coward, who flees every danger, and the rash person, who rushes into any. Finding the mean takes **practical wisdom** (*phronesis*).",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2.4,
@@ -563,7 +563,7 @@
         "s2"
       ],
       "heading": "Back to the trolley",
-      "body": "A simple utilitarian count says one death beats five: switch the track, maybe even push. A Kantian sees a difference: pushing **uses someone merely as a means**. Philosophers following Philippa Foot (1967) and Judith Jarvis Thomson build variations because intuitions split.",
+      "body": "A simple utilitarian count says one death is better than five, so switch the track, and perhaps even push the bystander. A Kantian sees a difference: pushing someone uses them merely as a means to stop the trolley. Philosophers have built many variations on these cases, following Philippa Foot (1967) and Judith Jarvis Thomson, precisely because intuitions split.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -593,7 +593,7 @@
       "type": "keyIdea",
       "symbol": "exclamationmark.triangle",
       "statement": "Each theory has a famous problem.",
-      "body": "**Utilitarianism**: harvesting one patient's organs to save five seems monstrous. **Kant**: a ban on lying seems to forbid lying even to a murderer seeking your friend. **Virtue ethics**: \"do what a virtuous person would do\" can leave you unsure what to do."
+      "body": "**Utilitarianism**: if harvesting one healthy patient's organs would save five, the numbers seem to say do it, which almost everyone finds monstrous. **Kant**: an absolute ban on lying seems to forbid lying even to a murderer asking where your friend is hiding. **Virtue ethics**: \"do what a virtuous person would do\" can leave you unsure what, concretely, to do."
     },
     {
       "id": "no-consensus",
@@ -603,7 +603,7 @@
         "note": "There is no consensus among professional philosophers about which normative theory is correct; each of the three has substantial support, and many philosophers combine elements of them."
       },
       "statement": "No winner, after two thousand years.",
-      "body": "Each theory captures something the others miss: **results matter, people aren't tools, and character shapes what we see**. Many philosophers today borrow from more than one."
+      "body": "These theories have been refined for centuries, and each captures something the others miss: results matter, people aren't tools, and character shapes what we see as right. Many philosophers today borrow from more than one."
     },
     {
       "id": "check-2",
@@ -680,7 +680,7 @@
       "id": "why",
       "type": "textVisual",
       "heading": "Why it matters",
-      "body": "Self-driving cars, medical triage and your own hard choices involve these trade-offs. The theories won't hand you answers, but they show what to look at: **the results, the principle, and who you're becoming**.",
+      "body": "Self-driving cars, medical triage, business decisions and your own hard choices all involve trade-offs these theories were built to think about. Knowing all three won't hand you answers, but it shows you what to look at: the results, the principle, and the kind of person you're becoming.",
       "visual": {
         "kind": "symbol",
         "name": "scale.3d",

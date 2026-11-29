@@ -6,7 +6,7 @@
   "title": "Farming & the First Civilizations",
   "goal": "Understand how farming began independently in several regions and how it led to cities, writing and states.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -17,7 +17,7 @@
       ],
       "computed": "Farming began about 12,000 years ago; Homo sapiens appeared about 300,000 years ago. 1 − 12,000 ÷ 300,000 = 0.96.",
       "headline": "For almost all of human history, nobody farmed.",
-      "body": "Our species is about 300,000 years old. Farming began only about 12,000 years ago. For roughly **96% of our time**, every human lived by gathering, hunting and fishing.",
+      "body": "Our species has existed for about 300,000 years. Farming began only about 12,000 years ago. For roughly 96% of our time on Earth, every human lived by gathering, hunting and fishing.",
       "visual": {
         "kind": "bigNumber",
         "value": 96,
@@ -36,7 +36,7 @@
         "s1"
       ],
       "heading": "Life before farming",
-      "body": "Paleolithic people lived in small, mobile groups of about 15 to 40. They followed the seasons and the food, carrying little. By one estimate, they needed only about **twenty hours a week** to get enough food.",
+      "body": "Paleolithic people lived in small, mobile groups, typically somewhere between about 15 and 40 people. They moved with the seasons and the food, carrying little. By one estimate, foragers needed only about twenty hours a week to get enough food.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.8,
@@ -190,7 +190,7 @@
         "s1"
       ],
       "heading": "Not invented once, but many times",
-      "body": "Farming arose **independently** in several places, each with its own crops: wheat in the Near East, rice and millet in China, maize in Mexico, potatoes in the Andes, sorghum in Africa, taro in New Guinea.",
+      "body": "Farming wasn't one discovery that spread from a single place. It arose independently, at different times, in several parts of the world, each with its own crops: wheat in the Near East, rice and millet in China, maize in Mexico, potatoes in the Andes, sorghum in Africa, taro in New Guinea.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.5,
@@ -502,7 +502,7 @@
         "note": "Its excavator, Klaus Schmidt, saw it as a temple that came before farming: religion first, agriculture later. Others, such as Lee Clare, have suggested its builders may even have been resisting agriculture. Neither view is settled."
       },
       "heading": "Göbekli Tepe: monuments before farms",
-      "body": "In southern Turkey, people raised rings of massive carved pillars about 11,600 years ago, **before anyone there farmed**. It seems to have been a gathering place for hunter-gatherers, upending the idea that farming came first.",
+      "body": "In southern Turkey, people raised rings of massive carved stone pillars about 11,600 years ago, before anyone there farmed. The site appears to have been a gathering place for hunter-gatherers from the surrounding region. It upends the old assumption that farming had to come before monumental building.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -617,7 +617,7 @@
         "s1"
       ],
       "heading": "Uruk: one of the first cities",
-      "body": "In the 3000s BCE, the first great cities rose in southern Mesopotamia, between the Tigris and Euphrates. By the millennium's end, at least 124 villages surrounded **Uruk**, whose population may have reached 50,000.",
+      "body": "In the 3000s BCE, the world's first great cities arose in southern Mesopotamia, between the Tigris and Euphrates rivers. By the end of that millennium, at least 124 villages surrounded one huge city, Uruk, whose population may have reached 50,000.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.6,
@@ -779,7 +779,7 @@
         "note": "Scholars disagree about how writing began. One influential theory traces cuneiform to clay tokens used for accounting; another argues writing was a deliberate attempt to record the Sumerian language. Most now think tokens mattered, but not in a simple straight line."
       },
       "heading": "Writing appears",
-      "body": "By around 3000 BCE, Mesopotamian **cuneiform**, wedge marks pressed into clay, recorded contracts, taxes and payrolls. Egyptian hieroglyphs matured around the same time. Writing arose **independently** in several places.",
+      "body": "By around 3000 BCE, Mesopotamian **cuneiform** had become a true writing system: wedge-shaped marks pressed into clay. Tablets recorded contracts, receipts, taxes and payrolls. Egyptian hieroglyphs had become a sophisticated script by about the same time. Writing developed independently in several parts of the world.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -965,7 +965,7 @@
         "s1"
       ],
       "heading": "What they left us",
-      "body": "Cities, taxing governments, written laws, specialized jobs and social classes all started here. So did some problems: **inequality** and **epidemic disease**.",
+      "body": "Nearly everything we mean by \"civilization\" started here: cities, governments that tax, written records and laws, specialized jobs, and social classes. So did some of its problems: inequality and the spread of epidemic disease.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -1009,7 +1009,7 @@
         "s1"
       ],
       "heading": "Why it matters",
-      "body": "Farming is the biggest change in how humans live. Almost everything you eat was first domesticated in a few early centers. Its trade-off, **more people but more inequality**, is still with us.",
+      "body": "The switch to farming is the biggest change in how humans live. Almost every food you eat comes from plants and animals first domesticated in those few early centers, and the trade-offs it brought, more people but more inequality, are still with us.",
       "visual": {
         "kind": "symbol",
         "name": "leaf",

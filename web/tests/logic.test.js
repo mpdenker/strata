@@ -311,3 +311,14 @@ test('body text splits into sentences, but not at abbreviations, initials, decim
   eq(sentences('A **big idea. Still bold** here. Next.'), ['A **big idea. Still bold** here.', 'Next.']);
   eq(sentences('no split. lowercase next'), ['no split. lowercase next']);
 });
+
+test('long text groups into slide chunks of whole sentences; short text stays whole; nothing is lost', async () => {
+  const { chunkSentences } = await import('../js/text.js');
+  const s = n => Array.from({ length: n }, (_, i) => `w${i}`).join(' ') + '.';
+  eq(chunkSentences([s(10), s(10)]).length, 1, '20 words: one chunk');
+  const parts = [s(12), s(12), s(12), s(12), s(12)];
+  const chunks = chunkSentences(parts, { first: 22, rest: 32 });
+  eq(chunks.map(c => c.length), [1, 2, 2]);
+  eq(chunks.flat(), parts, 'every sentence kept, in order');
+  eq(chunkSentences([s(25), s(5)], { first: 22 }).length, 1, 'a tiny last chunk folds back');
+});

@@ -6,7 +6,7 @@
   "title": "How the Brain Works",
   "goal": "Tour the brain from single neurons and synapses up to regions and networks, and clear away a common myth.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s3"
       ],
       "headline": "About 86 billion cells, talking at once.",
-      "body": "The brain was long said to hold 100 billion neurons, though no one had counted. When researchers did, it came to about **86 billion**. Every thought is a pattern of signals between them.",
+      "body": "For years the human brain was said to hold 100 billion neurons, though no one had counted. When researchers finally did, the total came to about 86 billion. Every thought you have is a pattern of signals passing between them.",
       "visual": {
         "kind": "bigNumber",
         "value": 86,
@@ -34,7 +34,7 @@
         "s1"
       ],
       "heading": "Meet the neuron",
-      "body": "Signals arrive on branching **dendrites**. The **cell body** holds the nucleus. A long **axon**, often wrapped in fatty **myelin** for speed, carries the signal to **terminal buttons** that pass it on.",
+      "body": "A neuron receives signals on its branching **dendrites**. The **cell body** (soma) holds the nucleus. A long **axon** carries the signal away, often wrapped in fatty **myelin** that speeds it up, to **terminal buttons** that pass it on to the next cell.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2.2,
@@ -230,7 +230,7 @@
         "s1"
       ],
       "heading": "Not just neurons",
-      "body": "Two basic cell types: **neurons** carry signals, **glial cells** support them. Glia hold neurons in place, feed them, form the myelin and clean up debris.",
+      "body": "The nervous system has two basic cell types: neurons, which carry signals, and **glial cells**, which support them. Glia hold neurons in place, supply nutrients, form the insulating myelin, and clean up debris.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -317,7 +317,7 @@
         "s1"
       ],
       "heading": "Crossing the gap",
-      "body": "Neurons don't touch. At a **synapse**, the signal releases **neurotransmitters** into a tiny gap. They bind to the next neuron's receptors. Leftovers are cleared, partly by being reabsorbed: **reuptake**.",
+      "body": "Neurons don't touch. At a **synapse**, the signal reaching the terminal releases chemical **neurotransmitters** into a tiny gap, the synaptic cleft. They bind to receptors on the next neuron. Leftover neurotransmitter is cleared, partly by being reabsorbed: **reuptake**.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -438,7 +438,7 @@
         "s1"
       ],
       "heading": "A map of the brain",
-      "body": "**Frontal**: movement, planning, reasoning. **Parietal**: touch and body position. **Temporal**: hearing, language, memory. **Occipital**: vision. The **cerebellum** handles balance; the **brainstem** keeps you breathing.",
+      "body": "The cerebral cortex has four lobes. The **frontal** lobe handles movement, planning and reasoning. The **parietal** lobe processes touch and body position. The **temporal** lobe handles hearing and parts of language and memory. The **occipital** lobe processes vision. Below them, the **cerebellum** coordinates balance and movement, and the **brainstem** keeps you breathing and your heart beating.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.5,
@@ -704,7 +704,7 @@
         "s1"
       ],
       "heading": "Two halves, one bridge",
-      "body": "The **corpus callosum**, about 200 million axons, links the hemispheres. In some epilepsy patients it was cut. Show such a \"split-brain\" patient a picture in the left visual field, and they can't name it: speech is usually left-brain. Yet their **left hand can draw it**.",
+      "body": "The brain's two hemispheres are linked by the **corpus callosum**, a band of about 200 million axons. In some patients with severe epilepsy, it was cut. Show such a \"split-brain\" patient a picture only in the left visual field, which goes to the right hemisphere, and they can't name it, because speech is usually controlled by the left. Yet their left hand can draw it.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -760,7 +760,7 @@
       ],
       "symbol": "exclamationmark.bubble",
       "statement": "There are no \"left-brained\" or \"right-brained\" people.",
-      "body": "Some functions lean to one side, like speech to the left. But \"logical left-brainers\" and \"creative right-brainers\" are a **myth**. Nearly everything uses both hemispheres together."
+      "body": "Some functions lean to one side, like speech to the left. But the idea that people are logical left-brainers or creative right-brainers is a persistent myth. Nearly everything you do uses both hemispheres working together."
     },
     {
       "id": "plasticity",
@@ -770,7 +770,7 @@
         "s1"
       ],
       "heading": "The brain changes with use",
-      "body": "**Neuroplasticity**: the brain changes with use. A 2000 scan of 16 London taxi drivers found the back of their hippocampi larger than in non-drivers, and **larger the longer they'd driven**.",
+      "body": "**Neuroplasticity** is the nervous system's ability to change and adapt. London taxi drivers must learn to navigate the whole city from memory. A 2000 brain-scan study of 16 drivers found the back (posterior) part of their hippocampi larger than in non-drivers, and the longer they'd driven, the larger it was.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -951,7 +951,7 @@
         "s1"
       ],
       "heading": "Why it matters",
-      "body": "Drugs for depression, epilepsy and pain work at the **synapse**. Plasticity is why practice changes you and why stroke recovery is possible.",
+      "body": "Drugs for depression, epilepsy and pain work at the synapse. Plasticity is why practice changes you and why recovery after a stroke is possible. And today's artificial neural networks borrow, loosely, from the idea of many simple units connected together.",
       "visual": {
         "kind": "symbol",
         "name": "brain",

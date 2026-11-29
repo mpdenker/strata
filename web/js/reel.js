@@ -42,7 +42,11 @@ export function mountReel(reel, { onActive, onSeen, onLike } = {}) {
     }
   }, { root: reel, threshold: [0, 0.25, 0.5, 0.6, 0.75, 0.9, 1] });
 
-  const observe = list => list.forEach(c => { fit(c, reel); io.observe(c); });
+  const observe = list => list.forEach(c => { fit(c, reel); io.observe(c); c.querySelectorAll('.slides').forEach(syncSlides); });
+
+  // Sideways slides inside a card: keep the dots and the "Swipe" hint in step.
+  const onSlideScroll = e => { if (e.target.classList?.contains('slides')) syncSlides(e.target); };
+  reel.addEventListener('scroll', onSlideScroll, true);
   observe(cards());
 
   function go(i, { instant = false } = {}) {
@@ -57,6 +61,12 @@ export function mountReel(reel, { onActive, onSeen, onLike } = {}) {
     if (e.target.closest?.('input, select, textarea') || e.metaKey || e.ctrlKey || e.altKey) return;
     const down = ['ArrowDown', 'PageDown', 'j', ' '].includes(e.key);
     const up = ['ArrowUp', 'PageUp', 'k'].includes(e.key) || (e.key === ' ' && e.shiftKey);
+    const side = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (side) {
+      const slides = cards()[current]?.querySelector('.slides');
+      if (slides) { e.preventDefault(); goSlide(slides, slideIndex(slides) + side); }
+      return;
+    }
     if (!down && !up) return;
     const card = cards()[current];
     // Inside a card taller than the screen, let the key scroll that card first.
@@ -94,8 +104,29 @@ export function mountReel(reel, { onActive, onSeen, onLike } = {}) {
       cancels.forEach(c => c());
       removeEventListener('keydown', onKey);
       reel.removeEventListener('pointerup', onTap);
+      reel.removeEventListener('scroll', onSlideScroll, true);
     },
   };
+}
+
+const slideIndex = slides => {
+  const x = slides.scrollLeft;
+  let best = 0;
+  [...slides.children].forEach((c, i) => { if (Math.abs(c.offsetLeft - slides.firstElementChild.offsetLeft - x) < Math.abs(slides.children[best].offsetLeft - slides.firstElementChild.offsetLeft - x)) best = i; });
+  return best;
+};
+
+function goSlide(slides, i) {
+  const target = slides.children[Math.max(0, Math.min(slides.children.length - 1, i))];
+  slides.scrollTo({ left: target.offsetLeft - slides.firstElementChild.offsetLeft, behavior: reduceMotion() ? 'instant' : 'smooth' });
+}
+
+function syncSlides(slides) {
+  const i = slideIndex(slides);
+  slides.children[i]?.classList.add('shown');
+  const dots = slides.nextElementSibling;
+  dots?.querySelectorAll('i').forEach((d, j) => d.classList.toggle('on', j === i));
+  if (i > 0) dots?.classList.add('swiped');
 }
 
 /**

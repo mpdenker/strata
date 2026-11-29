@@ -70,7 +70,8 @@ You asked for it to feel like scrolling a social feed, as a replacement for that
 - **Tabs**: For you · Learn (the old Home: continue card, due card, topic shelves) · Review · You. You adds **Saved** (cards you bookmarked, each opening the lesson at that card) and "cards today".
 - **Fitting a screen**: most sections fit one phone screen. Cards slightly taller than the screen get tighter spacing and then smaller visuals; longer ones (a few timelines, comparisons and source lists) scroll within the card before the next one snaps in. At accessibility text sizes nothing is shrunk.
 - **Motion**: each card's visual builds when the card lands. Reduce Motion shows every visual complete and turns off the card entrance, heart and counter animations.
-- **Text in beats**: body text shows one sentence per line, fading in one after another as the card lands, with **bold** terms marked like a highlighter. Bodies are kept to two or three short sentences (about 30 words).
+- **Text in beats**: body text shows one sentence per line, fading in one after another as the card lands, with **bold** terms marked like a highlighter.
+- **Slides**: when a card's text runs past about 30 words (22 next to a visual), the first sentences stay with the visual and the rest continue on slides you swipe sideways, carousel style, in large type with dots and a "Swipe" hint. Whole sentences only; nothing is cut. ← → move between slides on a keyboard.
 - **Keyboard**: ↓/↑, J/K, Space and Page keys move one card.
 - Likes, saves and seen cards are stored on the device only (`localStorage` key `strata.feed.v1`); Reset progress deletes them too. Sharing uses the system share sheet (or copies the link); the app itself sends nothing.
 

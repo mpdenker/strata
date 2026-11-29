@@ -1,6 +1,6 @@
 // The ten section types (SPEC.md §6.3). Each section is one "layer" of a scroll lesson, followed by
 // its worked-example note, Contested note and source footnote.
-import { md, esc, plain, seededShuffle, sentences } from '../text.js';
+import { md, esc, plain, seededShuffle, sentences, chunkSentences } from '../text.js';
 import { icon } from '../icons.js';
 import { displayChoices, correctChoice, globalID } from '../content.js';
 import { renderVisual, diagram, keep } from './visuals.js';
@@ -19,10 +19,22 @@ export function renderSection(s, lesson, answers = {}) {
     check: () => check(s, lesson, answers),
     recap: () => recap(s),
   }[s.type]();
+  const more = takeSlides();
   const computed = s.computed ? `<p class="note">${icon('function')}<span>Worked example: ${esc(s.computed)}</span></p>` : '';
   const contested = s.contested ? `<aside class="contested">${icon('contested')}<div><div class="eyebrow">Contested</div><p>${md(s.contested.note)}</p></div></aside>` : '';
-  return `<section class="layer t-${s.type}" id="sec-${esc(s.id)}" data-sid="${esc(s.id)}">
-    ${body}${computed}${contested}${footnote(s.sourceRefs, lesson)}</section>`;
+  const notes = computed + contested + footnote(s.sourceRefs, lesson);
+  if (!more.length) {
+    return `<section class="layer t-${s.type}" id="sec-${esc(s.id)}" data-sid="${esc(s.id)}">${body}${notes}</section>`;
+  }
+  // Long text continues on slides you swipe sideways, like a carousel post.
+  const label = plain(s.heading ?? s.headline ?? (s.type === 'keyIdea' ? 'Key idea' : ''));
+  const n = more.length + 1;
+  const slides = more.map((chunk, i) => `<div class="slide text-slide" role="group" aria-label="Part ${i + 2} of ${n}">
+      ${label ? `<div class="slide-label">${esc(label)}</div>` : ''}${beatsHTML(chunk, 'body big')}</div>`).join('');
+  return `<section class="layer t-${s.type} has-slides" id="sec-${esc(s.id)}" data-sid="${esc(s.id)}">
+    <div class="slides" tabindex="-1"><div class="slide shown" role="group" aria-label="Part 1 of ${n}">${body}</div>${slides}</div>
+    <div class="slide-dots" aria-hidden="true">${'<i></i>'.repeat(n)}<span class="slide-hint">Swipe ${icon('arrowRight')}</span></div>
+    ${notes}</section>`;
 }
 
 function footnote(refs, lesson) {
@@ -34,10 +46,22 @@ function footnote(refs, lesson) {
 
 const heading = text => (text ? `<h2 class="sec-heading">${md(text)}</h2>` : '');
 /** Body text as short lines, one sentence each, so a card reads in beats instead of a block. */
-const bodyText = (text, cls = 'body') => {
-  const parts = sentences(text);
-  if (parts.length < 2) return `<p class="${cls}">${md(text)}</p>`;
-  return `<div class="${cls} beats">${parts.map((t, i) => `<p class="beat" style="--i:${i}">${md(t)}</p>`).join('')}</div>`;
+const beatsHTML = (parts, cls) => parts.length < 2
+  ? `<p class="${cls}">${md(parts[0] ?? '')}</p>`
+  : `<div class="${cls} beats">${parts.map((t, i) => `<p class="beat" style="--i:${i}">${md(t)}</p>`).join('')}</div>`;
+
+// Text past the first chunk waits here until renderSection turns it into slides.
+let pending = [];
+const takeSlides = () => { const out = pending; pending = []; return out; };
+
+/**
+ * Body text, one sentence per line. Long text keeps its first chunk here (shorter when it shares the
+ * screen with a visual) and moves the rest onto slides; nothing is cut.
+ */
+const bodyText = (text, cls = 'body', { withVisual = false } = {}) => {
+  const chunks = chunkSentences(sentences(text), { first: withVisual ? 22 : 30, rest: 32 });
+  pending.push(...chunks.slice(1));
+  return beatsHTML(chunks[0] ?? [], cls);
 };
 const stage = (id, total, inner, extra = '') =>
   `<div class="staged" data-stage="${esc(id)}" data-total="${total}" ${extra}>${inner}</div>`;
@@ -45,12 +69,13 @@ const stage = (id, total, inner, extra = '') =>
 function hook(s) {
   return `<h2 class="hook-headline">${md(s.headline)}</h2>
     ${s.visual ? renderVisual(s.visual, `${s.id}.visual`) : ''}
-    ${bodyText(s.body, 'hook-body')}`;
+    ${bodyText(s.body, 'hook-body', { withVisual: !!s.visual })}`;
 }
 
 function textVisual(s) {
   const v = renderVisual(s.visual, `${s.id}.visual`);
-  return heading(s.heading) + (s.layout === 'textFirst' ? bodyText(s.body) + v : v + bodyText(s.body));
+  const t = bodyText(s.body, 'body', { withVisual: true });
+  return heading(s.heading) + (s.layout === 'textFirst' ? t + v : v + t);
 }
 
 function keyIdea(s) {
@@ -128,7 +153,7 @@ function chartSection(s) {
     `<span class="data-tag">${icon(tag[1])}${tag[0]}</span>` +
     `<figure class="visual chart-figure">${table}` +
     stage(`${s.id}.chart`, 1, `<div class="canvas"><div class="chart" data-chart="${keep(s)}"></div></div>`, 'aria-hidden="true"') +
-    `</figure>${bodyText(s.caption)}<p class="note">${icon(s.dataKind === 'computed' ? 'function' : 'info')}<span>${esc(s.dataNote)}</span></p>`;
+    `</figure>${bodyText(s.caption, 'body', { withVisual: true })}<p class="note">${icon(s.dataKind === 'computed' ? 'function' : 'info')}<span>${esc(s.dataNote)}</span></p>`;
 }
 
 function quote(s) {

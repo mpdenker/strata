@@ -6,7 +6,7 @@
   "title": "The Scientific Method",
   "goal": "See how science builds reliable knowledge: hypotheses, controlled tests, peer review, and why replication matters.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s4"
       ],
       "headline": "Vienna, 1847: two maternity clinics, very different odds.",
-      "body": "In one clinic, run by doctors and students, mothers died of childbed fever far more often than in the other, run by midwives. Patients were assigned on alternate days. A young doctor, **Ignaz Semmelweis**, set out to find out why.",
+      "body": "In one clinic, staffed by doctors and medical students, mothers were dying of childbed fever far more often than in the other, staffed by midwives. Patients were assigned on alternate days. Something about the first clinic was killing them. A young doctor, Ignaz Semmelweis, set out to find out what.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -47,7 +47,7 @@
         "s2"
       ],
       "heading": "What makes something science?",
-      "body": "Science builds explanations that can be **checked against evidence**. That's what separates it from taste or faith: you could, in principle, find out it's wrong.",
+      "body": "Science builds explanations of the natural world that can be checked against evidence. That's what separates a scientific claim from a matter of taste or faith: you could, in principle, find out it's wrong.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -139,7 +139,7 @@
       ],
       "symbol": "arrow.triangle.2.circlepath",
       "statement": "There's no single, fixed scientific method.",
-      "body": "Textbooks show these steps as a straight line. Real research loops back, skips steps and reorders them. What stays constant is **testing ideas against evidence**."
+      "body": "Textbooks often show the steps above as a straight line. Philosophers and historians of science have questioned whether there is any fixed toolkit at all. Real research loops back, skips steps and runs them in different orders. What stays constant is testing ideas against evidence."
     },
     {
       "id": "falsifiability",
@@ -149,7 +149,7 @@
       ],
       "symbol": "xmark.circle",
       "statement": "A good hypothesis sticks its neck out.",
-      "body": "Karl Popper argued a scientific theory must be **falsifiable**: some observation could prove it wrong. \"Something will happen someday\" can never fail. \"This drug lowers blood pressure within a week\" can."
+      "body": "The philosopher Karl Popper argued that what makes a theory scientific is **falsifiability**: it rules something out, so an observation could prove it wrong. \"Something will happen someday\" can never fail. \"This drug lowers blood pressure within a week\" can."
     },
     {
       "id": "correlation",
@@ -200,7 +200,7 @@
         "s1"
       ],
       "heading": "Anatomy of an experiment",
-      "body": "You change the **independent variable** (a study method) and measure the **dependent variable** (scores). The **experimental group** gets the method; the **control group** doesn't. All else equal, a gap points to the method.",
+      "body": "The researcher manipulates the **independent variable** (say, a new study method) and measures the **dependent variable** (test scores). The **experimental group** gets the new method; the **control group** doesn't. If everything else is equal, a difference between groups points to the method.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -254,7 +254,7 @@
         "s1"
       ],
       "heading": "Keeping the test fair",
-      "body": "**Random assignment** makes the groups start out alike. A **placebo** controls for the power of expectations. In a **double-blind** study, neither participants nor researchers know who got what.",
+      "body": "**Random assignment** gives every participant an equal chance of landing in either group, so the groups start out alike. A **placebo**, a fake treatment, controls for the fact that expectations alone can change people's experience. In a **double-blind** study, neither the participants nor the researchers know who got what.",
       "visual": {
         "kind": "iconArray",
         "total": 20,
@@ -320,7 +320,7 @@
         "s1"
       ],
       "heading": "Could it be a fluke?",
-      "body": "Groups differ a little by chance. A result is **statistically significant** if a gap that big would arise by chance less than 5% of the time. Significant doesn't mean large or important, and some flukes still slip through.",
+      "body": "Even with no real effect, two groups will differ a little by chance. Statistics estimate how likely a difference this big would be from chance alone. By convention, psychologists call a result **statistically significant** if that chance is under 5%. Significant doesn't mean large or important, and with enough flukes, some \"significant\" findings will be wrong.",
       "visual": {
         "kind": "iconArray",
         "total": 20,
@@ -417,7 +417,7 @@
         "note": "Researchers still debate what a failed replication means (a false original, a weaker real effect, or a difference in how the study was run) and how much reforms like preregistration and open data will help."
       },
       "statement": "The replication crisis: science checking itself.",
-      "body": "Results like these set off a reckoning across psychology and beyond. **A single study is a clue, not a conclusion.** Confidence should grow as independent teams get the same result."
+      "body": "Results like these set off a reckoning across psychology and other fields. A single study is a clue, not a conclusion. Confidence should grow as independent teams get the same result."
     },
     {
       "id": "timeline",
@@ -531,7 +531,7 @@
         "s3"
       ],
       "heading": "Why it matters",
-      "body": "Medicines, policy and headlines rest on studies. Ask: **was there a control group? Was it randomized? Has it been replicated?**",
+      "body": "Medicines, public policy and the headlines you read all rest on studies. Asking the right questions (Was there a control group? Was it randomized? Has it been replicated?) is the fastest way to separate solid findings from flukes.",
       "visual": {
         "kind": "symbol",
         "name": "magnifyingglass",

@@ -6,11 +6,11 @@
   "title": "The Scientific Revolution & Enlightenment",
   "goal": "See how observation and reasoning overturned old views of nature, and how confidence in reason spread into politics.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     { "id": "hook", "type": "hook", "sourceRefs": ["s3"],
       "headline": "The Earth stands still. Everyone can see it.",
-      "body": "For centuries, the accepted picture put a **motionless Earth at the center**, with everything circling it. It matched what anyone could see. Then a few astronomers argued it was wrong.",
+      "body": "For centuries, the accepted picture put a motionless Earth at the center of the universe, with the Sun, Moon, planets and stars circling it. It matched what anyone could see. Then a handful of astronomers argued that it was wrong.",
       "visual": { "kind": "symbol", "name": "globe.europe.africa", "caption": "The center of everything?",
         "accessibilityLabel": "A globe, standing for the Earth." } },
 
@@ -40,7 +40,7 @@
 
     { "id": "galileo-saw", "type": "textVisual", "sourceRefs": ["s2"],
       "heading": "What Galileo saw",
-      "body": "In 1609 Galileo built a better telescope. He found **four moons circling Jupiter**: not everything orbits Earth. In 1610 he saw that **Venus shows phases**, which fits a Venus circling the Sun.",
+      "body": "In 1609 Galileo built an improved telescope and turned it to the sky. He found four moons circling Jupiter: proof that not everything orbits the Earth. Later in 1610 he saw that Venus shows phases, like the Moon, a pattern that fits a Venus circling the Sun.",
       "visual": { "kind": "shapes", "aspectRatio": 2,
         "items": [
           { "shape": "circle", "x": 0.22, "y": 0.5, "r": 0.09, "fill": "topicSoft", "stroke": "ink", "step": 1 },
@@ -58,7 +58,7 @@
 
     { "id": "newton", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Newton ties it together",
-      "body": "Isaac Newton's laws explained, with one set of rules, both **falling apples and orbiting planets**. Nature, it seemed, ran on laws that reason could discover.",
+      "body": "Isaac Newton's laws of motion and gravity explained, with one set of mathematical rules, both why things fall on Earth and how planets move around the Sun. Nature, it now seemed, ran on laws that human reason could discover.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "a", "label": "A falling apple", "symbol": "arrow.down.circle", "style": "outline", "step": 1 },
@@ -89,7 +89,7 @@
     { "id": "galileo-affair", "type": "textVisual", "sourceRefs": ["s2"],
       "contested": { "note": "The Galileo affair is often told as a simple clash of science and religion. Historians stress that patronage, Galileo's personal relationship with Pope Urban VIII and the tense politics of the time shaped what happened." },
       "heading": "The Galileo affair",
-      "body": "Galileo's *Dialogue* (1632) argued for the Sun-centered system. In 1633 he was convicted of \"vehement suspicion of heresy\" and spent the rest of his life under **house arrest** at Arcetri. The presiding Pope had once been his friend.",
+      "body": "Galileo's *Dialogue*, printed in 1632, argued for the Sun-centered system. In 1633 he was convicted of \"vehement suspicion of heresy.\" His prison sentence was commuted to house arrest for the rest of his life, at his villa in Arcetri. The Pope who presided had once been his friend and supporter.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "d", "label": "Dialogue", "detail": "1632", "symbol": "book", "style": "outline", "step": 1 },
@@ -100,11 +100,11 @@
 
     { "id": "enlightenment", "type": "keyIdea", "sourceRefs": ["s1"], "symbol": "lightbulb",
       "statement": "The Enlightenment: turn reason on society itself.",
-      "body": "If reason could find nature's laws, could it also **judge kings, churches and laws**? That critical spirit spread across Europe as the Enlightenment." },
+      "body": "If reason could uncover the laws of nature, could it also judge kings, churches and laws? A new critical spirit and a lively exchange of ideas spread across Europe. It became known as the Enlightenment." },
 
     { "id": "thinkers", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Four big ideas",
-      "body": "**Locke**: natural rights to life, liberty and property. **Montesquieu**: separate legislative, executive and judicial power. **Rousseau**: government rests on a social contract. **Voltaire**: toleration and free speech.",
+      "body": "John Locke: people have natural rights to life, liberty and property. Montesquieu: separate a government's legislative, executive and judicial powers so no one holds them all. Jean-Jacques Rousseau: legitimate government rests on a social contract. Voltaire: religious toleration and freedom of speech.",
       "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "l", "label": "Natural rights", "detail": "Locke", "symbol": "person", "style": "filled", "step": 1 },
@@ -119,7 +119,7 @@
 
     { "id": "revolutions", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Ideas become revolutions",
-      "body": "1776: American independence, in the language of **natural rights**. 1789: France's Declaration of the Rights of Man and of the Citizen. Haiti's revolution, begun in 1791, won independence on 1 January 1804.",
+      "body": "In 1776, the American colonies declared independence in the language of natural rights. In 1789, France's revolutionary National Assembly issued the Declaration of the Rights of Man and of the Citizen. In Haiti, a revolution that began in 1791 ended with independence on 1 January 1804.",
       "visual": { "kind": "diagram", "layout": "column",
         "nodes": [
           { "id": "a", "label": "United States", "detail": "1776: Declaration of Independence", "symbol": "flag", "style": "filled", "step": 1 },
@@ -130,7 +130,7 @@
 
     { "id": "blind-spots", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Rights for whom?",
-      "body": "The language was universal; **the practice wasn't**. Rousseau called women subordinate, and some used social contract theory to defend slavery. In 1791 Olympe de Gouges answered with a Declaration of the Rights of Woman, and enslaved Haitians claimed the rights themselves.",
+      "body": "The language was universal; the practice wasn't. Rousseau described women as subordinate to men, and some Enlightenment lawyers used social contract theory to defend slavery. Others pushed back: in 1791 Olympe de Gouges wrote a Declaration of the Rights of Woman and of the Female Citizen, and enslaved Haitians claimed the rights for themselves.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "u", "label": "\"All men are created equal\"", "symbol": "text.bubble", "style": "outline", "step": 1 },
@@ -158,7 +158,7 @@
 
     { "id": "why", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Why it matters",
-      "body": "Two habits come from this era: **trust evidence over authority**, and expect governments to justify themselves. Both are still argued over, and unfinished.",
+      "body": "Two habits we now take for granted come from this era: trust evidence over authority, and expect governments to justify themselves to the governed. Both are still argued over, and both are still unfinished.",
       "visual": { "kind": "symbol", "name": "lightbulb", "caption": "Evidence over authority",
         "accessibilityLabel": "A light bulb, standing for new ideas." } },
 

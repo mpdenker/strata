@@ -551,9 +551,30 @@ select, input[type="time"] { font: inherit; color: var(--ink); background: var(-
   .celebrate .check { animation: glow 1s ease; }
   @keyframes glow { 30% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--correct) 35%, transparent); } }
 }
+/* Slides: long text continues sideways, carousel style. Nothing is cut. */
+.slides { display: flex; gap: 24px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; outline: none; }
+.slides::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; display: flex; flex-direction: column; gap: 14px; }
+.text-slide { justify-content: center; padding: 8px 2px; }
+.slide-label { font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--topic-ink); }
+.body.big { font-family: var(--serif); font-size: 1.42rem; line-height: 1.38; font-weight: 500; }
+.body.big.beats { gap: .7em; }
+.slide-dots { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 20px; position: relative; }
+.slide-dots i { width: 7px; height: 7px; border-radius: 4px; background: var(--rule); transition: width .25s, background .25s; }
+.slide-dots i.on { width: 20px; background: var(--topic); }
+.slide-hint { position: absolute; right: 0; display: inline-flex; align-items: center; gap: 4px; font-size: .75rem; font-weight: 700; color: var(--topic-ink); transition: opacity .3s; }
+.slide-dots.swiped .slide-hint { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .slide-hint .ic { animation: nudge-x 1.6s ease-in-out infinite; }
+  @keyframes nudge-x { 50% { transform: translateX(4px); } }
+  .reel-card.landed .slide:not(.shown) .beat { opacity: 0; transform: translateY(8px); }
+  .reel-card.landed .text-slide.shown .beat { transition-delay: calc(.1s + var(--i) * .3s); }
+}
+
 /* Set by reel.js fit() on cards slightly taller than the screen */
 .snug .card-body, .snug .card-body > .layer { gap: 10px; }
 .snug .body { font-size: 1rem; line-height: 1.45; }
+.snug .body.big { font-size: 1.3rem; line-height: 1.38; }
 .snug .hook-headline { font-size: 1.95rem; }
 .snug .hook-body { font-size: 1.08rem; }
 .snug .sec-heading { font-size: 1.3rem; }

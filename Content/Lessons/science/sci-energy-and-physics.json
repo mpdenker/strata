@@ -6,11 +6,11 @@
   "title": "Energy & the Laws of Physics",
   "goal": "Grasp what energy is, why it's conserved, Newton's laws and the laws of thermodynamics through everyday examples.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
       "headline": "Why does a dropped ball never bounce higher than where it started?",
-      "body": "Each bounce is a little lower, never higher. The lost energy isn't gone: some becomes sound, some warms the ball and floor. **Energy changes form**, and never appears from nowhere.",
+      "body": "Each bounce is a little lower than the last, never higher. The ball isn't losing energy into nothing: some turns into sound and some into warming the ball and the floor. Energy changes form, and it never appears from nowhere.",
       "visual": { "kind": "shapes", "aspectRatio": 1.8,
         "items": [
           { "shape": "line", "points": [[0.05, 0.9], [0.95, 0.9]], "stroke": "ink", "step": 1 },
@@ -22,7 +22,7 @@
 
     { "id": "what-is-energy", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Energy: the ability to do work",
-      "body": "Motion, height, heat, chemical bonds, electric charge: all **energy**, all measured in **joules**. Lifting a 100-gram apple one meter takes about one joule (0.1 kg × 9.8 m/s² × 1 m).",
+      "body": "Energy comes in many forms: motion, height, heat, chemical bonds, electric charge. Physicists measure all of them in **joules**: one joule is one kilogram·meter² per second². Lifting a 100-gram apple one meter takes about one joule (0.1 kg × 9.8 m/s² × 1 m).",
       "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "k", "label": "Motion", "detail": "kinetic", "symbol": "figure.walk", "style": "filled", "step": 1 },
@@ -55,7 +55,7 @@
 
     { "id": "conservation", "type": "keyIdea", "sourceRefs": ["s1"], "symbol": "arrow.triangle.2.circlepath",
       "statement": "Energy is never created or destroyed. It only changes form.",
-      "body": "With only forces like gravity, **mechanical energy** (kinetic plus potential) stays constant. Friction turns some into thermal energy. But the grand total, counting every form, **never changes**." },
+      "body": "If only forces like gravity act, mechanical energy (kinetic plus potential) stays constant. Add friction or air resistance and some of it becomes thermal energy, but the grand total, counting every form, still doesn't change." },
 
     { "id": "newton", "type": "steps", "style": "numbered", "sourceRefs": ["s1"],
       "heading": "Newton's three laws of motion (1687)",
@@ -72,7 +72,7 @@
     { "id": "f-ma", "type": "textVisual", "sourceRefs": ["s1"],
       "computed": "a = F ÷ m: 30 N ÷ 15 kg = 2 m/s²; 30 N ÷ 30 kg = 1 m/s².",
       "heading": "F = ma, at the supermarket",
-      "body": "Push an empty 15 kg cart with 30 newtons and it gains 2 m/s every second. Load it to 30 kg and the same push gives 1 m/s². **Twice the mass, half the acceleration.**",
+      "body": "Push an empty 15 kg cart with a net force of 30 newtons and it speeds up at 2 meters per second, every second. Load it to 30 kg and the same push gives only 1 m/s². Twice the mass, half the acceleration.",
       "visual": { "kind": "formula",
         "parts": [
           { "text": "F", "label": "net force (newtons)", "color": "topic" },
@@ -102,7 +102,7 @@
 
     { "id": "second-law", "type": "textVisual", "sourceRefs": ["s1", "s3"],
       "heading": "The second law: why some things only go one way",
-      "body": "Heat never flows on its own from cold to hot. Put another way, **entropy** (disorder) never decreases for a closed system. So no engine turns heat into work at 100% efficiency, and **perpetual motion can't work**.",
+      "body": "Heat never flows on its own from a colder object to a hotter one. Equivalently, **entropy**, a measure of disorder, never decreases for a closed system or for the universe as a whole. One consequence: no heat engine can turn heat into work with 100% efficiency. Perpetual-motion machines can't work.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "h", "label": "Hot", "symbol": "flame", "style": "filled", "step": 1 },
@@ -120,7 +120,7 @@
 
     { "id": "zeroth-third", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "The bookend laws",
-      "body": "**Zeroth law**: two objects each in thermal equilibrium with a third share a temperature. It's why thermometers work. **Third law**: absolute zero can't be reached in a finite number of steps.",
+      "body": "The **zeroth law**: if two objects are each in thermal equilibrium with a third, they're in equilibrium with each other, so they share a temperature. It's why thermometers work. The **third law**: absolute zero can't be reached in any finite number of cooling steps.",
       "visual": { "kind": "diagram", "layout": "row",
         "nodes": [
           { "id": "a", "label": "A", "symbol": "thermometer.medium", "style": "filled", "step": 1 },
@@ -131,7 +131,7 @@
 
     { "id": "emc2", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Mass is energy too",
-      "body": "In 1905, Einstein showed that **mass is a form of energy**: rest energy equals mass times the speed of light squared. Since c² is enormous, one gram equals 9.00 × 10¹³ joules, about twice the Hiroshima bomb.",
+      "body": "In 1905, Albert Einstein showed that mass itself is a form of energy. The rest energy of an object is its mass times the speed of light squared. Because c² is enormous, a single gram of mass is equivalent to 9.00 × 10¹³ joules, about twice the energy released by the Hiroshima atomic bomb.",
       "visual": { "kind": "formula",
         "parts": [
           { "text": "E", "label": "energy", "color": "topic" },
@@ -159,7 +159,7 @@
 
     { "id": "why", "type": "textVisual", "sourceRefs": ["s3"],
       "heading": "Why it matters",
-      "body": "Every engine, power plant and battery is bound by these laws. More than half the energy in fossil fuels burned for electricity ends up as **waste heat**.",
+      "body": "Every engine, power plant and battery is limited by these laws. More than half the energy in fossil fuels burned for electricity ends up as waste heat. Understanding energy is the starting point for thinking clearly about climate, transport and the phone in your pocket.",
       "visual": { "kind": "symbol", "name": "bolt", "caption": "Engines, climate, batteries",
         "accessibilityLabel": "A lightning bolt, standing for energy." } },
 

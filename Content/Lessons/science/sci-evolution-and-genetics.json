@@ -6,7 +6,7 @@
   "title": "Evolution & Genetics",
   "goal": "Understand natural selection, how DNA carries inherited information, and how the two fit together.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -15,7 +15,7 @@
         "s4"
       ],
       "headline": "Evolution is happening in hospitals right now.",
-      "body": "Antibiotics kill most of the bacteria they target. But any that happen to resist **survive, multiply and spread**. Soon the infection may stop responding. That's natural selection, fast enough to watch.",
+      "body": "When antibiotics are used, most of the bacteria they target die. But any that happen to resist the drug survive, multiply and spread. Within a short time, an infection that once responded to treatment may no longer do so. That's natural selection, fast enough to watch.",
       "visual": {
         "kind": "symbol",
         "name": "allergens",
@@ -217,7 +217,7 @@
         "s1"
       ],
       "heading": "Mendel's peas and the Punnett square",
-      "body": "Gregor Mendel found that traits come in pairs of factors (**alleles**), one from each parent. Cross two pea plants each carrying yellow (Y, dominant) and green (y, recessive), and you get about **3 yellow : 1 green**.",
+      "body": "Gregor Mendel crossed pea plants and found that traits come in pairs of factors (alleles), one from each parent. Cross two plants that each carry one yellow (Y, dominant) and one green (y, recessive) allele, and the offspring come out about **3 yellow : 1 green**.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.2,
@@ -413,7 +413,7 @@
         "s1"
       ],
       "heading": "Mutations: the raw material",
-      "body": "A **mutation** is a change to DNA, and an important source of variation. Many are neutral. Some are harmful. A few happen to help, and **those are what selection builds on**.",
+      "body": "A **mutation** is a change to an organism's DNA, and mutations are an important source of variation. Many have no effect on fitness: they're neutral. Some are harmful. A few happen to help, and those are what selection can build on.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -480,7 +480,7 @@
         "s1"
       ],
       "heading": "Selection isn't the only force",
-      "body": "Populations also change through **genetic drift** (chance, strongest in small populations), **gene flow** (migration), **mutation**, and **nonrandom mating**, like peahens choosing showy peacocks.",
+      "body": "Populations also change through **genetic drift** (pure chance, which matters most in small populations), **gene flow** (alleles moving in and out as individuals migrate), **mutation**, and **nonrandom mating**, such as peahens choosing showy peacocks.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -528,7 +528,7 @@
         "s1"
       ],
       "heading": "Evidence: the same bones, reused",
-      "body": "Human, dog, bird and whale forelimbs share one plan: one upper bone, two lower bones, then wrist and digits. They do very different jobs. The shared plan makes sense if they came from a **common ancestor**.",
+      "body": "The bones in human, dog, bird and whale forelimbs share the same overall construction: one upper bone, two lower bones, then wrist and digit bones. They do very different jobs. The shared plan makes sense if they were inherited from a common ancestor.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2,
@@ -753,7 +753,7 @@
       ],
       "symbol": "scope",
       "statement": "Evolution has no goal, and individuals don't evolve.",
-      "body": "Evolution isn't striving toward faster, bigger or smarter. And it's **populations** that evolve, not individuals: each organism keeps the genes it was born with."
+      "body": "Evolution isn't striving to make species faster, bigger, more complex or smarter. And when we say an organism \"evolved,\" it's shorthand for: a *population* evolved in response to a changing environment. Each individual keeps the genes it was born with."
     },
     {
       "id": "check-2",
@@ -832,7 +832,7 @@
         "s1"
       ],
       "heading": "One family tree",
-      "body": "Darwin pictured life as a **branching tree**. Species split from common ancestors, branch again, and some branches end. Shared code, bones and genes are the family resemblance.",
+      "body": "Darwin pictured the history of life as a branching tree. Species split from common ancestors, branch again and again, and some branches end. The shared genetic code, shared bones and shared genes we've seen are the family resemblance.",
       "visual": {
         "kind": "diagram",
         "layout": "free",
@@ -945,7 +945,7 @@
         "s4"
       ],
       "heading": "Why it matters",
-      "body": "Antibiotic resistance is evolution against medicine. Breeding is selection by people. And reading genomes, begun by the Human Genome Project in 1990, now helps **diagnose disease**.",
+      "body": "Antibiotic resistance is evolution working against medicine. Crop and animal breeding is selection by people. Reading genomes, a job the Human Genome Project began in 1990, now helps diagnose disease and protect endangered species.",
       "visual": {
         "kind": "symbol",
         "name": "leaf",

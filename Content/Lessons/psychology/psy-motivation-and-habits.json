@@ -6,7 +6,7 @@
   "title": "Motivation & Habits",
   "goal": "Understand what drives behavior, how habits form as context-cued routines, and what helps one stick.",
   "minutes": 12,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -34,7 +34,7 @@
         "s1"
       ],
       "heading": "Why do we do anything?",
-      "body": "**Drive theory**: being out of balance (hungry, thirsty) creates a need to fix. **Arousal theory**: we seek comfortable stimulation. **Self-efficacy**: we try what we believe we can do. Each explains some behavior well.",
+      "body": "Psychologists have offered several answers. **Drive theory**: being out of balance (hungry, thirsty) creates a need you act to fix. **Arousal theory**: we seek a comfortable level of stimulation. **Self-efficacy**: we try things we believe we can do. Each explains some behavior well and some poorly.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -127,7 +127,7 @@
         "note": "Maslow's hierarchy is widely taught but has been criticized for its subjective nature and for failing to account for how people actually behave in the real world."
       },
       "heading": "Maslow's famous pyramid",
-      "body": "Abraham Maslow (1943) proposed that needs come in **layers**, from physiological needs up to **self-actualization**. Lower needs, he argued, must be met before higher ones motivate us much.",
+      "body": "Abraham Maslow proposed in 1943 that needs come in layers, from physiological needs at the base up to self-actualization: becoming the most complete version of yourself. Lower needs, he argued, must be met before higher ones motivate us much.",
       "visual": {
         "kind": "layers",
         "direction": "up",
@@ -171,7 +171,7 @@
         "note": "Researchers have disagreed about how general this effect is: some studies find that praise and other rewards can increase intrinsic motivation instead."
       },
       "heading": "When rewards backfire",
-      "body": "The **overjustification effect**: paying people for something they already enjoy can reduce their intrinsic motivation. Expected, tangible rewards do it most. Surprise rewards or praise do much less harm.",
+      "body": "The **overjustification effect**: paying people for something they already enjoy can reduce their intrinsic motivation. The effect is strongest for tangible rewards that are expected. A surprise reward, or verbal praise, tends to do much less harm.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 1.8,
@@ -322,7 +322,7 @@
         "s1"
       ],
       "heading": "Why unpredictable rewards are so sticky",
-      "body": "Rewarded behavior becomes more likely, and the **schedule** matters. A **variable ratio** pays out after an unpredictable number of tries, like a slot machine. It drives the most responding: the next pull could be the one.",
+      "body": "In operant conditioning, behavior followed by reinforcement becomes more likely. How rewards are scheduled matters. A **variable ratio** schedule rewards after an unpredictable number of responses, like a slot machine. It produces the most responding and is the hardest to extinguish: the next pull could always be the one.",
       "visual": {
         "kind": "diagram",
         "layout": "grid",
@@ -410,7 +410,7 @@
         }
       ],
       "dataNote": "Shape only: automaticity rises quickly, then levels off. The day numbers come from the study; the curve's heights are made up.",
-      "caption": "In Phillippa Lally's study, 96 volunteers repeated a new daily behavior for 84 days. Reaching **peak automaticity** took 66 days on average, from 18 days to a predicted 254."
+      "caption": "In a study by Phillippa Lally and colleagues, 96 volunteers set out to repeat a new daily behavior for 84 days. Reaching peak automaticity took 66 days on average, ranging from 18 days to a predicted 254."
     },
     {
       "id": "context",
@@ -420,7 +420,7 @@
       ],
       "symbol": "house",
       "statement": "Habits run on context, not willpower.",
-      "body": "While doing a habit, people were usually thinking about something else: **the setting was steering**. So the practical lever is the context you set up, not how hard you try."
+      "body": "In the diary studies, when people were doing a habit, their thoughts were usually about something else: the setting was steering the action. Non-habitual actions needed their attention. So the practical lever is the context you set up, not how hard you try."
     },
     {
       "id": "ego-depletion",
@@ -433,7 +433,7 @@
         "note": "A large preregistered replication found almost no effect. Researchers still debate whether a smaller depletion effect exists under other conditions or tasks."
       },
       "statement": "Willpower as a fuel tank? The evidence is shaky.",
-      "body": "A popular idea, \"ego depletion,\" says self-control runs out with use. In 2016, 23 labs ran the same test with 2,141 people. The effect was **tiny** (d = 0.04), and its range included zero."
+      "body": "A popular idea, \"ego depletion,\" says self-control runs out with use. In 2016, 23 labs ran the same preregistered test with 2,141 participants. The average effect was tiny (d = 0.04), with a confidence range that included zero."
     },
     {
       "id": "check-2",
@@ -517,7 +517,7 @@
         "s4"
       ],
       "heading": "One missed day isn't failure",
-      "body": "In Lally's study, **one missed day** barely affected progress. Missing many times did. That's why this app's streak has a weekly freeze.",
+      "body": "In Lally's study, a single missed day had little impact on later gains in automaticity. What hurt was missing many times. That's also why this app's streak includes a weekly freeze: one off day shouldn't erase your progress.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -570,7 +570,7 @@
         "s3"
       ],
       "heading": "Why it matters",
-      "body": "If a third to a half of what you do is habit, changing your life means changing your **routines and their triggers**. Motivation starts you; context and repetition keep you going.",
+      "body": "If a third to a half of your actions are habits, then changing your life is largely about changing your routines and the settings that trigger them. Motivation gets you started; context and repetition keep you going.",
       "visual": {
         "kind": "symbol",
         "name": "arrow.triangle.2.circlepath",

@@ -39,6 +39,26 @@ export function sentences(text) {
   return out.filter(Boolean);
 }
 
+/**
+ * Groups sentences into chunks for slides: whole sentences only, the first chunk up to `first` words,
+ * later ones up to `rest`. Text of `first` words or fewer stays in one chunk.
+ */
+export function chunkSentences(parts, { first = 30, rest = 32 } = {}) {
+  const words = t => t.split(/\s+/).filter(Boolean).length;
+  if (parts.reduce((n, t) => n + words(t), 0) <= Math.max(first, 30)) return parts.length ? [parts] : [];
+  const out = [];
+  let cur = [], n = 0;
+  for (const t of parts) {
+    const limit = out.length ? rest : first;
+    if (cur.length && n + words(t) > limit) { out.push(cur); cur = []; n = 0; }
+    cur.push(t); n += words(t);
+  }
+  if (cur.length) out.push(cur);
+  // Don't leave a lonely short last slide: fold it back if it's tiny.
+  if (out.length > 1 && words(out.at(-1).join(' ')) < 8) { const last = out.pop(); out.at(-1).push(...last); }
+  return out;
+}
+
 /** Markdown markers removed, for screen-reader labels. */
 export function plain(s) {
   return String(s ?? '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(.+?)\*/g, '$1');

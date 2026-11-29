@@ -6,7 +6,7 @@
   "title": "The World Wars",
   "goal": "Understand the causes, turning points and consequences of both world wars, and how the second grew out of the first.",
   "minutes": 13,
-  "contentVersion": 2,
+  "contentVersion": 1,
   "sections": [
     {
       "id": "hook",
@@ -16,7 +16,7 @@
       ],
       "computed": "From the start of the First World War in 1914 to Japan's surrender in 1945: 1945 − 1914 = 31 years.",
       "headline": "Two world wars in one lifetime.",
-      "body": "Someone born in 1900 could have fought in the first world war as a teenager and seen their children sent to the second. Both began in Europe and went global, and **the second grew out of how the first ended**.",
+      "body": "Someone born in 1900 could have been called up to fight in the first world war as a teenager and seen their own children sent to the second. Both started in Europe, both spread across the globe, and the second grew directly out of how the first ended.",
       "visual": {
         "kind": "bigNumber",
         "value": 31,
@@ -35,7 +35,7 @@
         "s1"
       ],
       "heading": "A continent primed for war",
-      "body": "By 1914, Europe's powers were locked in **rival alliances**, an arms race, a scramble for colonies, and rising **nationalism**. On 28 June 1914, Gavrilo Princip shot Archduke Franz Ferdinand in Sarajevo. Within weeks, the alliances pulled everyone in.",
+      "body": "By 1914, Europe's great powers were locked into rival alliances, racing to build bigger armies and navies, competing for colonies, and stirred by nationalism. On 28 June 1914, Gavrilo Princip shot Archduke Franz Ferdinand of Austria-Hungary and his wife Sophie in Sarajevo. Within weeks, the alliances pulled the great powers into war.",
       "visual": {
         "kind": "diagram",
         "layout": "column",
@@ -135,7 +135,7 @@
         "s1"
       ],
       "heading": "Stalemate in the trenches",
-      "body": "On the Western Front, both sides dug in, with trenches running nearly 500 miles. Attacks gained little ground at staggering cost. At Verdun in 1916, France suffered about 450,000 casualties and Germany about 300,000. The Somme cost tens of thousands of lives on day one.",
+      "body": "On the Western Front, both sides dug in. At its height the trench system ran nearly 500 miles. Attacks across the open ground between the lines cost staggering numbers of men for little territory. At Verdun in 1916, France suffered about 450,000 casualties and Germany about 300,000. The Somme cost tens of thousands of lives on its first day alone.",
       "visual": {
         "kind": "shapes",
         "aspectRatio": 2,
@@ -272,7 +272,7 @@
         "note": "How harsh Versailles really was has long been debated. The British economist John Maynard Keynes argued the reparations would mean economic ruin for Germany, and even the victors disagreed: British and French leaders wanted different things from the peace."
       },
       "heading": "A peace that didn't last",
-      "body": "The 1919 settlement made Germany accept blame: the **war guilt clause**. It lost about 13% of its European territory and roughly 6.5 million people, and owed reparations of over $30 billion in 1919 dollars. Many Germans saw it as a humiliation.",
+      "body": "The 1919 peace settlement made Germany accept blame for the war, the so-called war guilt clause. Germany lost about 13% of its prewar European territory and roughly 6.5 million people, and was ordered to pay reparations totaling over $30 billion in 1919 dollars. Many Germans saw it as a humiliation.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -444,7 +444,7 @@
         "s2"
       ],
       "heading": "The Holocaust",
-      "body": "Nazi Germany and its collaborators systematically persecuted and murdered **six million European Jews**. They also murdered millions of others: around 3.3 million Soviet prisoners of war, around 1.8 million non-Jewish Poles, at least 250,000 and possibly 500,000 Roma, and 250,000–300,000 disabled people in institutions.",
+      "body": "Nazi Germany and its collaborators carried out the systematic, state-sponsored persecution and murder of six million European Jews. The Nazis also murdered millions of others: around 3.3 million Soviet prisoners of war, around 1.8 million non-Jewish Poles, at least 250,000 and possibly 500,000 Roma, and 250,000–300,000 people with disabilities living in institutions.",
       "visual": {
         "kind": "iconArray",
         "total": 6,
@@ -468,7 +468,7 @@
       ],
       "symbol": "arrow.triangle.2.circlepath",
       "statement": "Two battles and a lot of factories turned the war.",
-      "body": "**Stalingrad**, where a German army surrendered on 31 January 1943, turned the war in Europe. **Midway**, June 1942, turned the Pacific. Behind both: production. Half the world's war output came from the United States, where unemployment fell from 15% in 1939 to 1% in 1943."
+      "body": "Stalingrad, where a German army surrendered on 31 January 1943, was the turning point in Europe. Midway, in June 1942, was the turning point in the Pacific. Behind both stood production: half the world's war production came from the United States, where unemployment fell from 15% in 1939 to 1% in 1943."
     },
     {
       "id": "deaths",
@@ -576,7 +576,7 @@
         "s1"
       ],
       "heading": "The world after 1945",
-      "body": "The victors founded the **United Nations** in 1945. Weakened European empires faced demands for self-determination. And the U.S.–Soviet alliance soon turned to rivalry.",
+      "body": "The victors founded the United Nations in 1945 to prevent another such war. Weakened European empires faced growing demands for self-determination from their colonies. And the wartime alliance between the United States and the Soviet Union soon gave way to rivalry.",
       "visual": {
         "kind": "diagram",
         "layout": "row",
@@ -663,7 +663,7 @@
         "s2"
       ],
       "heading": "Why it matters",
-      "body": "Today's borders, alliances and institutions were shaped by these wars. So was our understanding of **what happens when democracies fail**. Remembering the Holocaust is part of how societies try to prevent it.",
+      "body": "Today's borders, alliances and international institutions were largely shaped by these wars. So was our understanding of what happens when democracies fail and when a state turns on its own people. Remembering the Holocaust is part of how societies try to prevent it from happening again.",
       "visual": {
         "kind": "symbol",
         "name": "globe.europe.africa",

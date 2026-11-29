@@ -1,0 +1,1098 @@
+{
+  "schemaVersion": 1,
+  "id": "sci-how-the-brain-works",
+  "topic": "science",
+  "order": 1,
+  "title": "How the Brain Works",
+  "goal": "Tour the brain from single neurons and synapses up to regions and networks, and clear away a common myth.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s3"
+      ],
+      "headline": "About 86 billion cells, talking at once.",
+      "body": "For years the human brain was said to hold 100 billion neurons, though no one had counted. When researchers finally did, the total came to about 86 billion. Every thought you have is a pattern of signals passing between them.",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 86,
+        "suffix": " billion",
+        "label": "neurons in a human brain",
+        "countUp": true,
+        "dataKind": "sourced",
+        "dataNote": "Azevedo et al. (2009), as tabulated by Herculano-Houzel (2009).",
+        "accessibilityLabel": "Eighty-six billion neurons in a human brain."
+      }
+    },
+    {
+      "id": "neuron",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Meet the neuron",
+      "body": "A neuron receives signals on its branching **dendrites**. The **cell body** (soma) holds the nucleus. A long **axon** carries the signal away, often wrapped in fatty **myelin** that speeds it up, to **terminal buttons** that pass it on to the next cell.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 2.2,
+        "items": [
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.04,
+                0.2
+              ],
+              [
+                0.14,
+                0.42
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.03,
+                0.5
+              ],
+              [
+                0.13,
+                0.5
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.04,
+                0.8
+              ],
+              [
+                0.14,
+                0.58
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.19,
+            "y": 0.5,
+            "r": 0.06,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.25,
+                0.5
+              ],
+              [
+                0.86,
+                0.5
+              ]
+            ],
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.32,
+            "y": 0.43,
+            "w": 0.1,
+            "h": 0.14,
+            "corner": 0.05,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.46,
+            "y": 0.43,
+            "w": 0.1,
+            "h": 0.14,
+            "corner": 0.05,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.6,
+            "y": 0.43,
+            "w": 0.1,
+            "h": 0.14,
+            "corner": 0.05,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.86,
+                0.5
+              ],
+              [
+                0.95,
+                0.3
+              ]
+            ],
+            "stroke": "ink",
+            "step": 4
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.86,
+                0.5
+              ],
+              [
+                0.96,
+                0.5
+              ]
+            ],
+            "stroke": "ink",
+            "step": 4
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.86,
+                0.5
+              ],
+              [
+                0.95,
+                0.7
+              ]
+            ],
+            "stroke": "ink",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.08,
+            "y": 0.06,
+            "text": "dendrites",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.19,
+            "y": 0.8,
+            "text": "cell body",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.51,
+            "y": 0.78,
+            "text": "axon, wrapped in myelin",
+            "textSize": "caption",
+            "w": 0.5,
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.9,
+            "y": 0.9,
+            "text": "terminals",
+            "textSize": "caption",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A neuron drawn left to right: branching dendrites, a round cell body, a long axon with myelin segments, and branching terminals at the end."
+      }
+    },
+    {
+      "id": "glia",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Not just neurons",
+      "body": "The nervous system has two basic cell types: neurons, which carry signals, and **glial cells**, which support them. Glia hold neurons in place, supply nutrients, form the insulating myelin, and clean up debris.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "n",
+            "label": "Neurons",
+            "detail": "carry signals",
+            "symbol": "bolt",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "g",
+            "label": "Glia",
+            "detail": "support, insulate, clean up",
+            "symbol": "shield",
+            "style": "outline",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "g",
+            "to": "n",
+            "label": "support",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Two cell types: neurons, which carry signals, and glia, which support them."
+      }
+    },
+    {
+      "id": "action-potential",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "How a neuron fires",
+      "steps": [
+        {
+          "title": "At rest",
+          "body": "Inside is about −70 mV compared with outside.",
+          "symbol": "moon"
+        },
+        {
+          "title": "Threshold",
+          "body": "Enough input pushes it to about −55 mV.",
+          "symbol": "scope"
+        },
+        {
+          "title": "Sodium rushes in",
+          "body": "Na⁺ channels open; the inside swings positive, to about +30 mV.",
+          "symbol": "arrow.down.circle"
+        },
+        {
+          "title": "Potassium flows out",
+          "body": "K⁺ leaving brings the voltage back down.",
+          "symbol": "arrow.up.circle"
+        },
+        {
+          "title": "Reset",
+          "body": "The neuron returns to rest, ready to fire again.",
+          "symbol": "arrow.triangle.2.circlepath"
+        }
+      ]
+    },
+    {
+      "id": "all-or-none",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "bolt",
+      "statement": "A neuron fires fully, or not at all.",
+      "body": "Action potentials are all-or-none: once a neuron reaches threshold, it fires a full spike. A stronger stimulus doesn't make the spike any bigger."
+    },
+    {
+      "id": "synapse",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Crossing the gap",
+      "body": "Neurons don't touch. At a **synapse**, the signal reaching the terminal releases chemical **neurotransmitters** into a tiny gap, the synaptic cleft. They bind to receptors on the next neuron. Leftover neurotransmitter is cleared, partly by being reabsorbed: **reuptake**.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "t",
+            "label": "Terminal",
+            "detail": "signal arrives",
+            "symbol": "bolt",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "c",
+            "label": "Synaptic cleft",
+            "detail": "neurotransmitters cross",
+            "symbol": "sparkles",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "r",
+            "label": "Receptors",
+            "detail": "on the next neuron",
+            "symbol": "key",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "t",
+            "to": "c",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A signal arrives at the terminal, neurotransmitters cross the synaptic cleft, and they bind to receptors on the next neuron."
+      }
+    },
+    {
+      "id": "excite-inhibit",
+      "type": "comparison",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Go and stop signals",
+      "columns": [
+        {
+          "title": "Excitatory",
+          "symbol": "plus.forwardslash.minus"
+        },
+        {
+          "title": "Inhibitory",
+          "symbol": "nosign"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Effect",
+          "values": [
+            "Makes the next neuron more likely to fire",
+            "Makes the next neuron less likely to fire"
+          ]
+        },
+        {
+          "label": "Main example",
+          "values": [
+            "Glutamate",
+            "GABA (and glycine)"
+          ]
+        }
+      ],
+      "takeaway": "Every neuron is constantly adding up go and stop signals. Whether it fires depends on the balance."
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "What happens first when a neuron reaches threshold?",
+          "choices": [
+            "Sodium ions rush in",
+            "Potassium ions rush in",
+            "Neurotransmitters are reabsorbed",
+            "Myelin forms"
+          ],
+          "answer": 0,
+          "explanation": "Sodium channels open and Na⁺ flows in, making the inside positive. Potassium flowing out then brings it back down."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "A stronger stimulus produces a bigger action potential.",
+          "answer": false,
+          "explanation": "Action potentials are all-or-none: a neuron either fires a full spike or doesn't fire."
+        }
+      ]
+    },
+    {
+      "id": "lobes",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "A map of the brain",
+      "body": "The cerebral cortex has four lobes. The **frontal** lobe handles movement, planning and reasoning. The **parietal** lobe processes touch and body position. The **temporal** lobe handles hearing and parts of language and memory. The **occipital** lobe processes vision. Below them, the **cerebellum** coordinates balance and movement, and the **brainstem** keeps you breathing and your heart beating.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.5,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.48,
+                0.6
+              ],
+              [
+                0.58,
+                0.6
+              ],
+              [
+                0.57,
+                0.92
+              ],
+              [
+                0.5,
+                0.92
+              ]
+            ],
+            "fill": "muted",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.6,
+                0.6
+              ],
+              [
+                0.76,
+                0.58
+              ],
+              [
+                0.87,
+                0.64
+              ],
+              [
+                0.84,
+                0.77
+              ],
+              [
+                0.7,
+                0.8
+              ],
+              [
+                0.6,
+                0.72
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.1,
+                0.5
+              ],
+              [
+                0.12,
+                0.34
+              ],
+              [
+                0.2,
+                0.2
+              ],
+              [
+                0.33,
+                0.11
+              ],
+              [
+                0.45,
+                0.09
+              ],
+              [
+                0.45,
+                0.5
+              ],
+              [
+                0.3,
+                0.6
+              ],
+              [
+                0.17,
+                0.62
+              ]
+            ],
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.45,
+                0.09
+              ],
+              [
+                0.63,
+                0.1
+              ],
+              [
+                0.76,
+                0.17
+              ],
+              [
+                0.7,
+                0.4
+              ],
+              [
+                0.45,
+                0.42
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.76,
+                0.17
+              ],
+              [
+                0.86,
+                0.29
+              ],
+              [
+                0.9,
+                0.43
+              ],
+              [
+                0.87,
+                0.56
+              ],
+              [
+                0.79,
+                0.62
+              ],
+              [
+                0.7,
+                0.4
+              ]
+            ],
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.3,
+                0.6
+              ],
+              [
+                0.45,
+                0.5
+              ],
+              [
+                0.45,
+                0.42
+              ],
+              [
+                0.7,
+                0.4
+              ],
+              [
+                0.79,
+                0.62
+              ],
+              [
+                0.66,
+                0.66
+              ],
+              [
+                0.52,
+                0.67
+              ],
+              [
+                0.4,
+                0.7
+              ],
+              [
+                0.28,
+                0.68
+              ]
+            ],
+            "fill": "muted",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.28,
+            "y": 0.36,
+            "text": "frontal",
+            "textSize": "caption",
+            "fill": "paper",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.58,
+            "y": 0.25,
+            "text": "parietal",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.8,
+            "y": 0.4,
+            "text": "occipital",
+            "textSize": "caption",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.55,
+            "y": 0.55,
+            "text": "temporal",
+            "textSize": "caption",
+            "fill": "paper",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.86,
+            "y": 0.88,
+            "text": "cerebellum",
+            "textSize": "caption",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.36,
+            "y": 0.88,
+            "text": "brainstem",
+            "textSize": "caption",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A side view of the brain, front to the left, divided into the frontal, parietal, occipital and temporal lobes, with the cerebellum and brainstem below at the back."
+      }
+    },
+    {
+      "id": "hemispheres",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Two halves, one bridge",
+      "body": "The brain's two hemispheres are linked by the **corpus callosum**, a band of about 200 million axons. In some patients with severe epilepsy, it was cut. Show such a \"split-brain\" patient a picture only in the left visual field, which goes to the right hemisphere, and they can't name it, because speech is usually controlled by the left. Yet their left hand can draw it.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "l",
+            "label": "Left hemisphere",
+            "detail": "usually controls speech",
+            "symbol": "text.bubble",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "c",
+            "label": "Corpus callosum",
+            "detail": "about 200 million axons",
+            "symbol": "cable.connector",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "r",
+            "label": "Right hemisphere",
+            "detail": "sees the left visual field",
+            "symbol": "eye",
+            "style": "filled",
+            "step": 1
+          }
+        ],
+        "edges": [
+          {
+            "from": "l",
+            "to": "c",
+            "style": "line",
+            "step": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "style": "line",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "The left and right hemispheres joined by the corpus callosum in the middle."
+      }
+    },
+    {
+      "id": "myth",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2",
+        "s1"
+      ],
+      "symbol": "exclamationmark.bubble",
+      "statement": "There are no \"left-brained\" or \"right-brained\" people.",
+      "body": "Some functions lean to one side, like speech to the left. But the idea that people are logical left-brainers or creative right-brainers is a persistent myth. Nearly everything you do uses both hemispheres working together."
+    },
+    {
+      "id": "plasticity",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4",
+        "s1"
+      ],
+      "heading": "The brain changes with use",
+      "body": "**Neuroplasticity** is the nervous system's ability to change and adapt. London taxi drivers must learn to navigate the whole city from memory. A 2000 brain-scan study of 16 drivers found the back (posterior) part of their hippocampi larger than in non-drivers, and the longer they'd driven, the larger it was.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Years of navigating",
+            "symbol": "map",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Larger posterior hippocampus",
+            "symbol": "brain",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "label": "linked with",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Years of navigating London linked with a larger posterior hippocampus."
+      }
+    },
+    {
+      "id": "imaging",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "How we watch a living brain",
+      "columns": [
+        {
+          "title": "EEG",
+          "symbol": "waveform.path.ecg"
+        },
+        {
+          "title": "fMRI",
+          "symbol": "photo"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Measures",
+          "values": [
+            "Electrical activity, through electrodes on the scalp",
+            "Blood flow and oxygen levels in the brain"
+          ]
+        },
+        {
+          "label": "Good at",
+          "values": [
+            "Timing: accurate to within milliseconds",
+            "Location: detailed images of where activity is"
+          ]
+        }
+      ],
+      "takeaway": "Researchers often combine methods: one says when, the other says where."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "A split-brain patient sees a key only in the left visual field. What can they do?",
+          "choices": [
+            "Pick out the key with their left hand, but not name it",
+            "Name it, but not pick it out",
+            "Neither name it nor pick it out",
+            "Both name it and pick it out"
+          ],
+          "answer": 0,
+          "explanation": "The image reaches the right hemisphere, which controls the left hand. Speech is usually in the left hemisphere, which never got the image."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "You need to know exactly *when* the brain responds to a sound, to the millisecond. Which tool fits best?",
+          "choices": [
+            "EEG",
+            "fMRI",
+            "CT",
+            "A London taxi"
+          ],
+          "answer": 0,
+          "explanation": "EEG records electrical activity with millisecond timing. fMRI is better at showing where, but slower."
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Real example: catching a ball",
+      "steps": [
+        {
+          "title": "Eyes",
+          "body": "Light from the ball reaches your retinas.",
+          "symbol": "eye"
+        },
+        {
+          "title": "Occipital lobe",
+          "body": "Visual areas work out where it is and how it's moving.",
+          "symbol": "photo"
+        },
+        {
+          "title": "Frontal lobe",
+          "body": "You plan where your hand needs to be.",
+          "symbol": "scope"
+        },
+        {
+          "title": "Motor cortex",
+          "body": "Commands go out to the muscles in your arm.",
+          "symbol": "hand.raised"
+        },
+        {
+          "title": "Cerebellum",
+          "body": "Fine-tunes the movement as you go, so your hand closes at the right moment.",
+          "symbol": "checkmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "levels",
+      "type": "textVisual",
+      "heading": "From cells to behavior",
+      "body": "No single neuron knows anything. Neurons form circuits; circuits form regions; regions work together in networks; networks produce behavior. Understanding the brain means working at every level at once.",
+      "visual": {
+        "kind": "layers",
+        "direction": "up",
+        "layers": [
+          {
+            "label": "Neurons",
+            "detail": "fire or don't",
+            "symbol": "bolt"
+          },
+          {
+            "label": "Circuits",
+            "detail": "small connected groups",
+            "symbol": "point.3.connected.trianglepath.dotted"
+          },
+          {
+            "label": "Regions and networks",
+            "detail": "lobes working together",
+            "symbol": "brain"
+          },
+          {
+            "label": "Behavior",
+            "detail": "catching, speaking, remembering",
+            "symbol": "figure.walk"
+          }
+        ],
+        "accessibilityLabel": "Four stacked levels from bottom to top: neurons, circuits, regions and networks, behavior."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why it matters",
+      "body": "Drugs for depression, epilepsy and pain work at the synapse. Plasticity is why practice changes you and why recovery after a stroke is possible. And today's artificial neural networks borrow, loosely, from the idea of many simple units connected together.",
+      "visual": {
+        "kind": "symbol",
+        "name": "brain",
+        "caption": "Medicine, learning, AI",
+        "accessibilityLabel": "A brain."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Neurons fire all-or-none electrical signals and pass them across synapses with chemical neurotransmitters.",
+        "The four lobes, cerebellum and brainstem divide the work, and the two hemispheres cooperate through the corpus callosum.",
+        "The brain changes with use (plasticity), and different tools reveal when (EEG) or where (fMRI) it's active."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which part of a neuron receives incoming signals?",
+      "choices": [
+        "Dendrites",
+        "Axon",
+        "Terminal buttons",
+        "Myelin"
+      ],
+      "answer": 0,
+      "explanation": "Dendrites receive signals; the axon carries the signal away to the terminals."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Glutamate is the brain's main…",
+      "choices": [
+        "Excitatory neurotransmitter",
+        "Inhibitory neurotransmitter",
+        "Type of glial cell",
+        "Brain region for balance"
+      ],
+      "answer": 0,
+      "explanation": "Glutamate makes the next neuron more likely to fire. GABA is a main inhibitory one."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which lobe mainly processes vision?",
+      "choices": [
+        "Occipital",
+        "Frontal",
+        "Temporal",
+        "Parietal"
+      ],
+      "answer": 0,
+      "explanation": "The occipital lobe, at the back of the brain, is the main visual area."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Some people are logical \"left-brainers\" and others creative \"right-brainers.\"",
+      "answer": false,
+      "explanation": "That's a persistent myth. Some functions are lateralized, but both hemispheres work together in nearly everything."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "What did the London taxi driver study find?",
+      "choices": [
+        "Their posterior hippocampi were larger, more so with more years driving",
+        "Their brains were smaller overall",
+        "No differences from other people",
+        "Their cerebellums were larger"
+      ],
+      "answer": 0,
+      "explanation": "The back of the hippocampus, involved in spatial memory, was larger and grew with experience: evidence of plasticity."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Psychology 2e",
+      "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "§3.2 Cells of the Nervous System; §3.4 The Brain and Spinal Cord",
+      "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "textbook",
+      "title": "Anatomy and Physiology 2e",
+      "authors": "Betts, J. G., et al.",
+      "publisher": "OpenStax",
+      "year": "2022",
+      "locator": "§12.4 The Action Potential; §12.5 Communication Between Neurons; §13.2 The Central Nervous System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "journal",
+      "title": "The human brain in numbers: a linearly scaled-up primate brain",
+      "authors": "Herculano-Houzel, S.",
+      "publisher": "Frontiers in Human Neuroscience 3",
+      "year": "2009",
+      "locator": "Table 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2776484/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "journal",
+      "title": "Navigation-related structural change in the hippocampi of taxi drivers",
+      "authors": "Maguire, E. A., et al.",
+      "publisher": "PNAS 97(8)",
+      "year": "2000",
+      "locator": "pp. 4398–4403",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC18253/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Neuron parts, glia, synapse and reuptake, lobes, cerebellum, medulla, corpus callosum (~200 million axons), split-brain experiment, EEG/fMRI and neuroplasticity checked against OpenStax Psychology 2e §3.2, 3.4. Action potential values (−70, −55, +30 mV), all-or-none, glutamate/GABA and the left/right-brain myth checked against OpenStax A&P 2e §12.4, 12.5, 13.2. 86 billion checked against Herculano-Houzel (2009) Table 2. Taxi drivers (n = 16, posterior hippocampus, correlation with experience) checked against Maguire et al. (2000). Dropped: the 10% myth and the 20% energy figure (not in these four sources)."
+  }
+}

@@ -1,0 +1,1143 @@
+{
+  "schemaVersion": 1,
+  "id": "his-first-civilizations",
+  "topic": "history",
+  "order": 1,
+  "title": "Farming & the First Civilizations",
+  "goal": "Understand how farming began independently in several regions and how it led to cities, writing and states.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1",
+        "s2"
+      ],
+      "computed": "Farming began about 12,000 years ago; Homo sapiens appeared about 300,000 years ago. 1 − 12,000 ÷ 300,000 = 0.96.",
+      "headline": "For almost all of human history, nobody farmed.",
+      "body": "Our species has existed for about 300,000 years. Farming began only about 12,000 years ago. For roughly 96% of our time on Earth, every human lived by gathering, hunting and fishing.",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 96,
+        "suffix": "%",
+        "label": "of our species' history spent foraging",
+        "countUp": true,
+        "dataKind": "computed",
+        "dataNote": "1 − 12,000 ÷ 300,000, using the Smithsonian's age for Homo sapiens and OpenStax's date for the first farming.",
+        "accessibilityLabel": "Ninety-six percent of our species' history was spent foraging."
+      }
+    },
+    {
+      "id": "foragers",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Life before farming",
+      "body": "Paleolithic people lived in small, mobile groups, typically somewhere between about 15 and 40 people. They moved with the seasons and the food, carrying little. By one estimate, foragers needed only about twenty hours a week to get enough food.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.8,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.12,
+                0.8
+              ],
+              [
+                0.2,
+                0.45
+              ],
+              [
+                0.28,
+                0.8
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.3,
+                0.8
+              ],
+              [
+                0.38,
+                0.5
+              ],
+              [
+                0.46,
+                0.8
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "symbol",
+            "x": 0.6,
+            "y": 0.62,
+            "name": "flame",
+            "size": 0.08,
+            "fill": "topic",
+            "step": 2
+          },
+          {
+            "shape": "symbol",
+            "x": 0.76,
+            "y": 0.6,
+            "name": "person.3",
+            "size": 0.12,
+            "fill": "ink",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.1,
+                0.25
+              ],
+              [
+                0.9,
+                0.25
+              ]
+            ],
+            "dashed": true,
+            "arrow": true,
+            "stroke": "muted",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.12,
+            "text": "on the move with the seasons",
+            "textSize": "caption",
+            "w": 0.7,
+            "fill": "muted",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Two simple shelters, a campfire and a small group of people, with an arrow showing the group moving on with the seasons."
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Farming begins, again and again",
+      "scale": "linear",
+      "events": [
+        {
+          "date": "c. 10,000 BCE",
+          "sortKey": -10000,
+          "title": "Fertile Crescent",
+          "detail": "wheat domesticated",
+          "approx": true
+        },
+        {
+          "date": "c. 8000 BCE",
+          "sortKey": -8000,
+          "title": "China",
+          "detail": "rice and millet",
+          "approx": true
+        },
+        {
+          "date": "c. 7000 BCE",
+          "sortKey": -7000,
+          "title": "New Guinea",
+          "detail": "taro, possibly this early",
+          "approx": true
+        },
+        {
+          "date": "c. 6500 BCE",
+          "sortKey": -6500,
+          "title": "Mexico",
+          "detail": "early domestication in the northeast",
+          "approx": true
+        },
+        {
+          "date": "c. 4000 BCE",
+          "sortKey": -4000,
+          "title": "Sub-Saharan Africa",
+          "detail": "sorghum, possibly this early",
+          "approx": true
+        },
+        {
+          "date": "c. 3000 BCE",
+          "sortKey": -3000,
+          "title": "Andes",
+          "detail": "potatoes",
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Not invented once, but many times",
+      "body": "Farming wasn't one discovery that spread from a single place. It arose independently, at different times, in several parts of the world, each with its own crops: wheat in the Near East, rice and millet in China, maize in Mexico, potatoes in the Andes, sorghum in Africa, taro in New Guinea.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.5,
+        "items": [
+          {
+            "shape": "rect",
+            "x": 0.02,
+            "y": 0.05,
+            "w": 0.96,
+            "h": 0.9,
+            "corner": 0.03,
+            "fill": "paper",
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.04,
+                0.5
+              ],
+              [
+                0.96,
+                0.5
+              ]
+            ],
+            "dashed": true,
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.12,
+            "y": 0.55,
+            "text": "equator",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.18,
+            "y": 0.4,
+            "r": 0.022,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.18,
+            "y": 0.27,
+            "text": "Mexico: maize",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 2
+          },
+          {
+            "shape": "circle",
+            "x": 0.3,
+            "y": 0.68,
+            "r": 0.022,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.3,
+            "y": 0.81,
+            "text": "Andes: potatoes",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 2
+          },
+          {
+            "shape": "circle",
+            "x": 0.53,
+            "y": 0.56,
+            "r": 0.022,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.53,
+            "y": 0.69,
+            "text": "Africa: sorghum",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 3
+          },
+          {
+            "shape": "circle",
+            "x": 0.58,
+            "y": 0.34,
+            "r": 0.022,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.58,
+            "y": 0.21,
+            "text": "Near East: wheat",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 3
+          },
+          {
+            "shape": "circle",
+            "x": 0.8,
+            "y": 0.3,
+            "r": 0.022,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.8,
+            "y": 0.17,
+            "text": "China: rice, millet",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 4
+          },
+          {
+            "shape": "circle",
+            "x": 0.87,
+            "y": 0.6,
+            "r": 0.022,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.84,
+            "y": 0.73,
+            "text": "New Guinea: taro",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A schematic world map with six independent centers of farming: Mexico (maize), the Andes (potatoes), sub-Saharan Africa (sorghum), the Near East (wheat), China (rice and millet) and New Guinea (taro). Positions are approximate."
+      }
+    },
+    {
+      "id": "why-farm",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Why people started farming remains imperfectly understood. Historians and archaeologists offer several explanations and don't agree on how much each mattered, or whether the answer differs by region."
+      },
+      "heading": "Why start farming? Competing ideas",
+      "steps": [
+        {
+          "title": "A changing climate",
+          "body": "Farming began not long after the last ice age ended. Drier conditions in places like the Near East may have strained wild food supplies.",
+          "symbol": "cloud.sun"
+        },
+        {
+          "title": "Wild grasses close at hand",
+          "body": "The Fertile Crescent was home to edible wild grasses, the ancestors of the first crops people learned to domesticate.",
+          "symbol": "leaf"
+        },
+        {
+          "title": "Religion first?",
+          "body": "At Göbekli Tepe, monuments came before farming, leading its excavator to argue that religious gatherings came first and agriculture followed.",
+          "symbol": "person.3"
+        }
+      ]
+    },
+    {
+      "id": "trade-off",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Scholars debate whether farming was an improvement for ordinary people at first. It fed far more people, but for many it meant more work, a narrower diet and more disease."
+      },
+      "heading": "Foragers vs early farmers",
+      "columns": [
+        {
+          "title": "Foragers",
+          "symbol": "figure.walk"
+        },
+        {
+          "title": "Early farmers",
+          "symbol": "leaf"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Work for food",
+          "values": [
+            "About 20 hours a week",
+            "30 hours or more"
+          ]
+        },
+        {
+          "label": "Diet",
+          "values": [
+            "Varied, with more meat",
+            "Less diverse; risk of vitamin and mineral deficiencies"
+          ]
+        },
+        {
+          "label": "Disease",
+          "values": [
+            "Small, scattered groups",
+            "Crowded villages, more vulnerable to epidemics"
+          ]
+        },
+        {
+          "label": "Population",
+          "values": [
+            "Small and mobile",
+            "Much larger, settled"
+          ]
+        }
+      ],
+      "takeaway": "Farming won not because each person lived better, but because it supported far more people on the same land."
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "How did farming spread around the world?",
+          "choices": [
+            "It arose independently in several regions, at different times",
+            "It was invented once in the Near East and spread from there",
+            "It began everywhere at the same moment",
+            "It began in Europe"
+          ],
+          "answer": 0,
+          "explanation": "Farming developed independently in the Near East, China, Africa, Mesoamerica, South America and New Guinea, each with its own crops."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Early farmers generally worked fewer hours for their food than foragers did.",
+          "answer": false,
+          "explanation": "Foragers spent about 20 hours a week getting food; farming took 30 or more."
+        }
+      ]
+    },
+    {
+      "id": "surplus",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "From surplus to state",
+      "steps": [
+        {
+          "title": "Surplus",
+          "body": "Farmers grow more than they need.",
+          "symbol": "shippingbox"
+        },
+        {
+          "title": "Specialists",
+          "body": "Not everyone has to farm: potters, builders, priests, scribes.",
+          "symbol": "hammer"
+        },
+        {
+          "title": "Exchange",
+          "body": "Goods and food change hands.",
+          "symbol": "arrow.left.arrow.right"
+        },
+        {
+          "title": "Hierarchy",
+          "body": "Exchange creates winners, and some families rise above others.",
+          "symbol": "crown"
+        },
+        {
+          "title": "States",
+          "body": "Rulers organize, tax and defend.",
+          "symbol": "building.columns"
+        }
+      ]
+    },
+    {
+      "id": "gobekli",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Its excavator, Klaus Schmidt, saw it as a temple that came before farming: religion first, agriculture later. Others, such as Lee Clare, have suggested its builders may even have been resisting agriculture. Neither view is settled."
+      },
+      "heading": "Göbekli Tepe: monuments before farms",
+      "body": "In southern Turkey, people raised rings of massive carved stone pillars about 11,600 years ago, before anyone there farmed. The site appears to have been a gathering place for hunter-gatherers from the surrounding region. It upends the old assumption that farming had to come before monumental building.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "circle",
+            "x": 0.5,
+            "y": 0.55,
+            "r": 0.36,
+            "fill": "paper",
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.46,
+            "y": 0.3,
+            "w": 0.035,
+            "h": 0.4,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.52,
+            "y": 0.3,
+            "w": 0.035,
+            "h": 0.4,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.43,
+            "y": 0.26,
+            "w": 0.15,
+            "h": 0.06,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.2,
+            "y": 0.45,
+            "w": 0.03,
+            "h": 0.25,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.3,
+            "y": 0.3,
+            "w": 0.03,
+            "h": 0.25,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.68,
+            "y": 0.3,
+            "w": 0.03,
+            "h": 0.25,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.77,
+            "y": 0.45,
+            "w": 0.03,
+            "h": 0.25,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.3,
+            "y": 0.72,
+            "w": 0.03,
+            "h": 0.2,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.68,
+            "y": 0.72,
+            "w": 0.03,
+            "h": 0.2,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A ring of standing stone pillars around two taller T-shaped central pillars."
+      }
+    },
+    {
+      "id": "uruk",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Uruk: one of the first cities",
+      "body": "In the 3000s BCE, the world's first great cities arose in southern Mesopotamia, between the Tigris and Euphrates rivers. By the end of that millennium, at least 124 villages surrounded one huge city, Uruk, whose population may have reached 50,000.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.25,
+                0.85
+              ],
+              [
+                0.18,
+                0.5
+              ],
+              [
+                0.3,
+                0.2
+              ],
+              [
+                0.6,
+                0.12
+              ],
+              [
+                0.82,
+                0.3
+              ],
+              [
+                0.85,
+                0.65
+              ],
+              [
+                0.7,
+                0.9
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.42,
+                0.62
+              ],
+              [
+                0.42,
+                0.52
+              ],
+              [
+                0.47,
+                0.52
+              ],
+              [
+                0.47,
+                0.44
+              ],
+              [
+                0.53,
+                0.44
+              ],
+              [
+                0.53,
+                0.52
+              ],
+              [
+                0.58,
+                0.52
+              ],
+              [
+                0.58,
+                0.62
+              ]
+            ],
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.28,
+            "y": 0.35,
+            "w": 0.06,
+            "h": 0.06,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.36,
+            "y": 0.28,
+            "w": 0.06,
+            "h": 0.06,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.66,
+            "y": 0.4,
+            "w": 0.06,
+            "h": 0.06,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.62,
+            "y": 0.68,
+            "w": 0.06,
+            "h": 0.06,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.32,
+            "y": 0.7,
+            "w": 0.06,
+            "h": 0.06,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.04,
+            "text": "city wall",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.7,
+            "text": "temple",
+            "textSize": "caption",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "A walled city with a stepped temple in the middle and houses around it."
+      }
+    },
+    {
+      "id": "writing",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Scholars disagree about how writing began. One influential theory traces cuneiform to clay tokens used for accounting; another argues writing was a deliberate attempt to record the Sumerian language. Most now think tokens mattered, but not in a simple straight line."
+      },
+      "heading": "Writing appears",
+      "body": "By around 3000 BCE, Mesopotamian **cuneiform** had become a true writing system: wedge-shaped marks pressed into clay. Tablets recorded contracts, receipts, taxes and payrolls. Egyptian hieroglyphs had become a sophisticated script by about the same time. Writing developed independently in several parts of the world.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "t",
+            "label": "Clay tokens",
+            "detail": "counting goods",
+            "symbol": "number",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "c",
+            "label": "Cuneiform",
+            "detail": "wedges on clay, c. 3000 BCE",
+            "symbol": "pencil",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "r",
+            "label": "Records",
+            "detail": "contracts, taxes, payrolls",
+            "symbol": "doc.text",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "t",
+            "to": "c",
+            "style": "dashed",
+            "step": 2
+          },
+          {
+            "from": "c",
+            "to": "r",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Clay tokens for counting, possibly leading to cuneiform writing around 3000 BCE, used for contracts, taxes and payrolls."
+      }
+    },
+    {
+      "id": "civilizations",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Early civilizations",
+      "scale": "even",
+      "events": [
+        {
+          "date": "3000s BCE",
+          "sortKey": -3500,
+          "title": "Sumerian cities",
+          "detail": "Uruk and others in southern Mesopotamia",
+          "approx": true
+        },
+        {
+          "date": "c. 3150 BCE",
+          "sortKey": -3150,
+          "title": "Egypt unified",
+          "detail": "possibly under a king named Narmer",
+          "approx": true
+        },
+        {
+          "date": "c. 3000 BCE",
+          "sortKey": -3000,
+          "title": "Cuneiform and hieroglyphs",
+          "approx": true
+        },
+        {
+          "date": "c. 2800 BCE",
+          "sortKey": -2800,
+          "title": "Indus Valley civilization",
+          "detail": "cities like Harappa and Mohenjo-Daro, about 30,000 people each",
+          "approx": true
+        },
+        {
+          "date": "1700s BCE",
+          "sortKey": -1775,
+          "title": "Hammurabi rules Babylon",
+          "detail": "and issues his law code",
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "hammurabi",
+      "type": "quote",
+      "sourceRefs": [
+        "s3"
+      ],
+      "text": "If a man put out the eye of another man, his eye shall be put out.",
+      "speaker": "Code of Hammurabi",
+      "work": "Law 196",
+      "year": "1700s BCE",
+      "translator": "L. W. King (1910)",
+      "publicDomain": true
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Why does Göbekli Tepe surprise archaeologists?",
+          "choices": [
+            "Foragers built monuments there before anyone in the area farmed",
+            "It's the oldest farm ever found",
+            "It was built by Egyptians",
+            "It contains the first writing"
+          ],
+          "answer": 0,
+          "explanation": "Its earliest structures, about 11,600 years old, predate farming in the area, so monumental building didn't have to wait for agriculture."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What were many early Mesopotamian clay tablets used to record?",
+          "choices": [
+            "Contracts, receipts, taxes and payrolls",
+            "Epic poems only",
+            "Maps of the stars",
+            "Personal diaries"
+          ],
+          "answer": 0,
+          "explanation": "Much early writing was practical record-keeping for commerce and government."
+        }
+      ]
+    },
+    {
+      "id": "village-to-city",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Real example: from village to city-state",
+      "steps": [
+        {
+          "title": "A permanent village",
+          "body": "Jericho, one of the earliest, was settled as early as 8300 BCE.",
+          "symbol": "house"
+        },
+        {
+          "title": "Villages multiply",
+          "body": "Farming villages multiplied across southern Mesopotamia: at least 124 around Uruk by about 3000 BCE.",
+          "symbol": "leaf"
+        },
+        {
+          "title": "A city grows",
+          "body": "Uruk itself may have reached 50,000 people.",
+          "symbol": "building.2"
+        },
+        {
+          "title": "Records and rulers",
+          "body": "Scribes recorded contracts, receipts, taxes and payrolls on clay.",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "Written law",
+          "body": "Later, kings like Hammurabi published law codes setting penalties by rule.",
+          "symbol": "scale.3d"
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "What they left us",
+      "body": "Nearly everything we mean by \"civilization\" started here: cities, governments that tax, written records and laws, specialized jobs, and social classes. So did some of its problems: inequality and the spread of epidemic disease.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "s",
+            "label": "States",
+            "symbol": "building.columns",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "t",
+            "label": "Taxes and records",
+            "symbol": "doc.text",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "l",
+            "label": "Written law",
+            "symbol": "scale.3d",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "c",
+            "label": "Social classes",
+            "symbol": "crown",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four legacies in a grid: states, taxes and records, written law, social classes."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why it matters",
+      "body": "The switch to farming is the biggest change in how humans live. Almost every food you eat comes from plants and animals first domesticated in those few early centers, and the trade-offs it brought, more people but more inequality, are still with us.",
+      "visual": {
+        "kind": "symbol",
+        "name": "leaf",
+        "caption": "Where your food, and your world, began",
+        "accessibilityLabel": "A leaf, standing for farming."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Humans foraged in small bands for nearly all of history; farming began about 12,000 years ago, independently in several regions.",
+        "Farming brought surpluses, specialists, hierarchy and states, but also more work, a narrower diet and more disease.",
+        "The first cities, like Uruk, and writing appeared in the 3000s BCE, used largely to keep records."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Where did farming first begin, about 12,000 years ago?",
+      "choices": [
+        "The Fertile Crescent in the Near East",
+        "The Andes",
+        "Northern Europe",
+        "Australia"
+      ],
+      "answer": 0,
+      "explanation": "People in the Fertile Crescent began domesticating wild grasses like wheat about 12,000 years ago."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which sequence best describes how farming led to states?",
+      "choices": [
+        "Surplus → specialists → exchange and hierarchy → rulers",
+        "Rulers → surplus → farming → writing",
+        "Writing → farming → cities → surplus",
+        "Hierarchy → foraging → surplus → states"
+      ],
+      "answer": 0,
+      "explanation": "Surplus food let some people specialize; exchange created hierarchy, and states followed."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Scholars agree on exactly why humans first began farming.",
+      "answer": false,
+      "explanation": "It remains imperfectly understood; climate, settlement and social or religious explanations all have supporters."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "About how many people may have lived in Uruk at its height?",
+      "choices": [
+        "50,000",
+        "500",
+        "5 million",
+        "5,000"
+      ],
+      "answer": 0,
+      "explanation": "Uruk's population may have been as high as 50,000, a huge city for its time."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "Law 196 of Hammurabi's code says that if a man puts out another man's eye…",
+      "choices": [
+        "His own eye shall be put out",
+        "He pays a fine in silver",
+        "He is exiled",
+        "The victim's family decides"
+      ],
+      "answer": 0,
+      "explanation": "It's the source of \"an eye for an eye\": the penalty mirrors the injury."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "World History, Volume 1: to 1500",
+      "authors": "Kordas, A. M., Lynch, R. J., Nelson, B., & Tatlock, J.",
+      "publisher": "OpenStax",
+      "year": "2022",
+      "locator": "§2.2–2.3, 3.1–3.4",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "organization",
+      "title": "Homo sapiens",
+      "authors": "Smithsonian National Museum of Natural History",
+      "publisher": "Smithsonian Human Origins Program",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "title": "The Code of Hammurabi",
+      "authors": "Hammurabi (trans. L. W. King)",
+      "publisher": "The Avalon Project, Yale Law School",
+      "year": "1910",
+      "locator": "Law 196",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Farming 'about twelve thousand years ago' in the Fertile Crescent, independent centers and crops with dates, climate explanation and 'imperfectly understood', forager work (~20 h/week) vs farming (30+), diet and epidemics, Göbekli Tepe (~11,600 years; Schmidt vs Clare) and Jericho (8300 BCE) checked against OpenStax WH1 §2.3; band size 15–40 against §2.2; surplus → specialization → hierarchy → states against §3.1; Uruk (~50,000; 124 villages), cuneiform by c. 3000 BCE, token debate, tablets' contents against §3.2; Egypt c. 3150 BCE and Narmer against §3.3; Indus c. 2800 BCE and ~30,000 per city against §3.4; Hammurabi 'first half of the eighteenth century BCE' (exact years omitted: OpenStax gives conflicting code dates). Homo sapiens ~300,000 years against the Smithsonian. Law 196 checked verbatim on Avalon. Dropped: Shang dynasty, ration tablets, Diamond's 'worst mistake' (not in sources)."
+  }
+}

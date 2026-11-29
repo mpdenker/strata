@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "id": "his-world-wars",
+  "topic": "history",
+  "order": 5,
+  "title": "The World Wars",
+  "goal": "Understand the causes, turning points and consequences of both world wars, and how the second grew out of the first.",
+  "minutes": 13,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "computed": "From the start of the First World War in 1914 to Japan's surrender in 1945: 1945 − 1914 = 31 years.",
+      "headline": "Two world wars in one lifetime.",
+      "body": "Someone born in 1900 could have been called up to fight in the first world war as a teenager and seen their own children sent to the second. Both started in Europe, both spread across the globe, and the second grew directly out of how the first ended.",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 31,
+        "suffix": " years",
+        "label": "from the start of the first to the end of the second (1914–1945)",
+        "countUp": true,
+        "dataKind": "computed",
+        "dataNote": "1945 − 1914.",
+        "accessibilityLabel": "Thirty-one years from 1914 to 1945."
+      }
+    },
+    {
+      "id": "causes",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "A continent primed for war",
+      "body": "By 1914, Europe's great powers were locked into rival alliances, racing to build bigger armies and navies, competing for colonies, and stirred by nationalism. On 28 June 1914, Gavrilo Princip shot Archduke Franz Ferdinand of Austria-Hungary and his wife Sophie in Sarajevo. Within weeks, the alliances pulled the great powers into war.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Alliances",
+            "symbol": "point.3.connected.trianglepath.dotted",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "m",
+            "label": "Arms races",
+            "symbol": "shield",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "c",
+            "label": "Colonial rivalry",
+            "symbol": "globe",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "n",
+            "label": "Nationalism",
+            "symbol": "flag",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "s",
+            "label": "Sarajevo, 28 June 1914",
+            "detail": "the spark",
+            "symbol": "flame",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Four long-term causes, alliances, arms races, colonial rivalry and nationalism, then the spark: the assassination in Sarajevo on 28 June 1914."
+      }
+    },
+    {
+      "id": "ww1-timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The First World War",
+      "scale": "even",
+      "events": [
+        {
+          "date": "28 Jun 1914",
+          "sortKey": 1914.49,
+          "title": "Assassination in Sarajevo"
+        },
+        {
+          "date": "Feb 1916",
+          "sortKey": 1916.1,
+          "title": "Battle of Verdun begins",
+          "detail": "lasts until December"
+        },
+        {
+          "date": "1 Jul 1916",
+          "sortKey": 1916.5,
+          "title": "Battle of the Somme begins"
+        },
+        {
+          "date": "1917",
+          "sortKey": 1917.2,
+          "title": "Russian revolutions"
+        },
+        {
+          "date": "Apr 1917",
+          "sortKey": 1917.3,
+          "title": "United States enters the war"
+        },
+        {
+          "date": "11 Nov 1918",
+          "sortKey": 1918.86,
+          "title": "Armistice"
+        },
+        {
+          "date": "1919",
+          "sortKey": 1919.1,
+          "title": "Paris Peace Conference",
+          "detail": "Treaty of Versailles with Germany"
+        }
+      ]
+    },
+    {
+      "id": "trenches",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Stalemate in the trenches",
+      "body": "On the Western Front, both sides dug in. At its height the trench system ran nearly 500 miles. Attacks across the open ground between the lines cost staggering numbers of men for little territory. At Verdun in 1916, France suffered about 450,000 casualties and Germany about 300,000. The Somme cost tens of thousands of lives on its first day alone.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 2,
+        "items": [
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.04,
+                0.4
+              ],
+              [
+                0.11,
+                0.5
+              ],
+              [
+                0.18,
+                0.4
+              ],
+              [
+                0.25,
+                0.5
+              ],
+              [
+                0.32,
+                0.4
+              ]
+            ],
+            "stroke": "topic",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.18,
+            "y": 0.18,
+            "text": "Allied trenches",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.68,
+                0.4
+              ],
+              [
+                0.75,
+                0.5
+              ],
+              [
+                0.82,
+                0.4
+              ],
+              [
+                0.89,
+                0.5
+              ],
+              [
+                0.96,
+                0.4
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.82,
+            "y": 0.18,
+            "text": "German trenches",
+            "textSize": "caption",
+            "w": 0.32,
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.35,
+            "y": 0.3,
+            "w": 0.3,
+            "h": 0.3,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "muted",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.45,
+            "text": "no man's land",
+            "textSize": "caption",
+            "w": 0.28,
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.3,
+                0.75
+              ],
+              [
+                0.7,
+                0.75
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.9,
+            "text": "attacks gained little ground",
+            "textSize": "caption",
+            "w": 0.7,
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Two zig-zag trench lines facing each other across a strip of no man's land, with an arrow showing an attack across it."
+      }
+    },
+    {
+      "id": "versailles",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "How harsh Versailles really was has long been debated. The British economist John Maynard Keynes argued the reparations would mean economic ruin for Germany, and even the victors disagreed: British and French leaders wanted different things from the peace."
+      },
+      "heading": "A peace that didn't last",
+      "body": "The 1919 peace settlement made Germany accept blame for the war, the so-called war guilt clause. Germany lost about 13% of its prewar European territory and roughly 6.5 million people, and was ordered to pay reparations totaling over $30 billion in 1919 dollars. Many Germans saw it as a humiliation.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "g",
+            "label": "War guilt",
+            "symbol": "exclamationmark.triangle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "r",
+            "label": "Reparations",
+            "detail": "over $30 billion (1919 $)",
+            "symbol": "dollarsign.circle",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "t",
+            "label": "Territory",
+            "detail": "about 13% of prewar Europe lost",
+            "symbol": "map",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three terms imposed on Germany: war guilt, reparations of over thirty billion 1919 dollars, and the loss of about thirteen percent of its prewar European territory."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What event sparked the First World War?",
+          "choices": [
+            "The assassination of Archduke Franz Ferdinand in Sarajevo",
+            "Germany's invasion of Poland",
+            "The sinking of a passenger ship",
+            "The Russian Revolution"
+          ],
+          "answer": 0,
+          "explanation": "On 28 June 1914 he and his wife were shot in Sarajevo; alliances turned a regional crisis into a world war."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Historians fully agree that the Treaty of Versailles was too harsh on Germany.",
+          "answer": false,
+          "explanation": "Keynes argued it would ruin Germany's economy, and the victors themselves disagreed about how severe it should be. The question is still debated."
+        }
+      ]
+    },
+    {
+      "id": "nazi-vote",
+      "type": "chart",
+      "sourceRefs": [
+        "s2"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "From fringe to largest party",
+      "xLabel": "Reichstag election",
+      "yLabel": "Nazi Party share of the vote",
+      "unit": "%",
+      "series": [
+        {
+          "name": "Vote share",
+          "points": [
+            {
+              "x": "May 1928",
+              "y": 2.6
+            },
+            {
+              "x": "Sept 1930",
+              "y": 18
+            },
+            {
+              "x": "July 1932",
+              "y": 37
+            },
+            {
+              "x": "Nov 1932",
+              "y": 33
+            }
+          ]
+        }
+      ],
+      "dataNote": "Figures from the United States Holocaust Memorial Museum, \"The Nazi Rise to Power.\"",
+      "caption": "As the Great Depression hit, the Nazis went from a fringe party to the largest in parliament. Even without a majority, on 30 January 1933 Hitler was appointed chancellor."
+    },
+    {
+      "id": "ww2-timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1",
+        "s2"
+      ],
+      "heading": "The Second World War",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1 Sep 1939",
+          "sortKey": 1939.67,
+          "title": "Germany invades Poland"
+        },
+        {
+          "date": "May–Jun 1940",
+          "sortKey": 1940.4,
+          "title": "Germany defeats France"
+        },
+        {
+          "date": "22 Jun 1941",
+          "sortKey": 1941.47,
+          "title": "Germany invades the Soviet Union"
+        },
+        {
+          "date": "7 Dec 1941",
+          "sortKey": 1941.93,
+          "title": "Japan attacks Pearl Harbor"
+        },
+        {
+          "date": "Jun 1942",
+          "sortKey": 1942.45,
+          "title": "Battle of Midway"
+        },
+        {
+          "date": "31 Jan 1943",
+          "sortKey": 1943.08,
+          "title": "German surrender at Stalingrad"
+        },
+        {
+          "date": "6 Jun 1944",
+          "sortKey": 1944.43,
+          "title": "D-Day: Allies land in France"
+        },
+        {
+          "date": "7 May 1945",
+          "sortKey": 1945.35,
+          "title": "Germany surrenders unconditionally"
+        },
+        {
+          "date": "6 Aug 1945",
+          "sortKey": 1945.6,
+          "title": "Atomic bomb on Hiroshima",
+          "detail": "Nagasaki three days later"
+        },
+        {
+          "date": "2 Sep 1945",
+          "sortKey": 1945.67,
+          "title": "Japan signs its surrender"
+        }
+      ]
+    },
+    {
+      "id": "holocaust",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "The Holocaust",
+      "body": "Nazi Germany and its collaborators carried out the systematic, state-sponsored persecution and murder of six million European Jews. The Nazis also murdered millions of others: around 3.3 million Soviet prisoners of war, around 1.8 million non-Jewish Poles, at least 250,000 and possibly 500,000 Roma, and 250,000–300,000 people with disabilities living in institutions.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 6,
+        "columns": 6,
+        "symbol": "person.fill",
+        "groups": [
+          {
+            "count": 6,
+            "color": "ink",
+            "label": "each figure: one million Jewish victims"
+          }
+        ],
+        "accessibilityLabel": "Six figures, each standing for one million Jewish people murdered in the Holocaust."
+      }
+    },
+    {
+      "id": "turning-points",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "arrow.triangle.2.circlepath",
+      "statement": "Two battles and a lot of factories turned the war.",
+      "body": "Stalingrad, where a German army surrendered on 31 January 1943, was the turning point in Europe. Midway, in June 1942, was the turning point in the Pacific. Behind both stood production: half the world's war production came from the United States, where unemployment fell from 15% in 1939 to 1% in 1943."
+    },
+    {
+      "id": "deaths",
+      "type": "chart",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Death tolls for both wars are estimates and vary widely between sources, especially for civilians and for the Soviet Union and China. Even within one textbook, figures for the First World War range from more than 8.5 million soldiers to 9–10 million."
+      },
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "The human toll of the Second World War",
+      "xLabel": "Country",
+      "yLabel": "Deaths (millions)",
+      "series": [
+        {
+          "name": "Military",
+          "points": [
+            {
+              "x": "Soviet Union",
+              "y": 10.7
+            },
+            {
+              "x": "China",
+              "y": 4
+            },
+            {
+              "x": "Germany",
+              "y": 5.5
+            },
+            {
+              "x": "Japan",
+              "y": 2.1
+            }
+          ]
+        },
+        {
+          "name": "Civilian",
+          "points": [
+            {
+              "x": "Soviet Union",
+              "y": 13
+            },
+            {
+              "x": "China",
+              "y": 16
+            },
+            {
+              "x": "Germany",
+              "y": 3
+            },
+            {
+              "x": "Japan",
+              "y": 1
+            }
+          ]
+        }
+      ],
+      "dataNote": "OpenStax World History Vol. 2 §13.4; upper figures where a range is given (Soviet military 8.8–10.7 million; Soviet civilians 'more than thirteen million').",
+      "caption": "Four countries alone lost tens of millions. For comparison, the United States lost about 416,000 people and the United Kingdom about 384,000."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Which battle is considered the turning point of the war in Europe?",
+          "choices": [
+            "Stalingrad",
+            "Midway",
+            "Pearl Harbor",
+            "Verdun"
+          ],
+          "answer": 0,
+          "explanation": "The German surrender at Stalingrad in January 1943 began the long Soviet push west. Midway was the Pacific turning point."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "In the July 1932 election, about what share of the vote did the Nazi Party win?",
+          "choices": [
+            "37%",
+            "2.6%",
+            "51%",
+            "75%"
+          ],
+          "answer": 0,
+          "explanation": "37% made them the largest party in parliament, though not a majority."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The world after 1945",
+      "body": "The victors founded the United Nations in 1945 to prevent another such war. Weakened European empires faced growing demands for self-determination from their colonies. And the wartime alliance between the United States and the Soviet Union soon gave way to rivalry.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "u",
+            "label": "United Nations",
+            "detail": "1945",
+            "symbol": "globe",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "d",
+            "label": "Decolonization",
+            "symbol": "flag",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "U.S.–Soviet rivalry",
+            "symbol": "arrow.left.arrow.right",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three consequences: the United Nations in 1945, decolonization, and U.S.–Soviet rivalry."
+      }
+    },
+    {
+      "id": "un-charter",
+      "type": "quote",
+      "sourceRefs": [
+        "s3"
+      ],
+      "text": "We the peoples of the United Nations determined to save succeeding generations from the scourge of war, which twice in our lifetime has brought untold sorrow to mankind…",
+      "speaker": "Charter of the United Nations",
+      "work": "Preamble",
+      "year": "1945",
+      "publicDomain": true
+    },
+    {
+      "id": "rise",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1",
+        "s2"
+      ],
+      "heading": "Real example: how a fringe party reached power",
+      "steps": [
+        {
+          "title": "Defeat",
+          "body": "Germany's empire collapsed in November 1918.",
+          "symbol": "flag"
+        },
+        {
+          "title": "The treaty",
+          "body": "War guilt, lost territory and huge reparations fed resentment.",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "The Depression",
+          "body": "The worldwide slump hit Germany hard.",
+          "symbol": "chart.line.downtrend.xyaxis"
+        },
+        {
+          "title": "The vote",
+          "body": "The Nazis rose from 2.6% in 1928 to 37% in July 1932: the largest party.",
+          "symbol": "person.3"
+        },
+        {
+          "title": "Power",
+          "body": "On 30 January 1933, President Hindenburg appointed Hitler chancellor.",
+          "symbol": "crown"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Why it matters",
+      "body": "Today's borders, alliances and international institutions were largely shaped by these wars. So was our understanding of what happens when democracies fail and when a state turns on its own people. Remembering the Holocaust is part of how societies try to prevent it from happening again.",
+      "visual": {
+        "kind": "symbol",
+        "name": "globe.europe.africa",
+        "caption": "The world we inherited",
+        "accessibilityLabel": "A globe, standing for the world shaped by the wars."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Alliances, arms races, colonial rivalry and nationalism turned a 1914 assassination into a world war of trenches and mass death.",
+        "A resented peace and the Great Depression helped the Nazis rise from 2.6% of the vote to power in 1933.",
+        "The Second World War killed tens of millions, including six million Jews in the Holocaust, and left the UN, decolonization and U.S.–Soviet rivalry."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "When did the First World War's armistice take effect?",
+      "choices": [
+        "11 November 1918",
+        "28 June 1914",
+        "1 September 1939",
+        "8 May 1945"
+      ],
+      "answer": 0,
+      "explanation": "The armistice went into effect at 11 a.m. on 11 November 1918."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which was NOT part of the peace settlement imposed on Germany in 1919?",
+      "choices": [
+        "Division into East and West Germany",
+        "Accepting blame for the war",
+        "Paying reparations",
+        "Losing territory"
+      ],
+      "answer": 0,
+      "explanation": "Germany was divided only after the Second World War. The 1919 terms included war guilt, reparations and territorial losses."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "What event began the Second World War in Europe?",
+      "choices": [
+        "Germany's invasion of Poland on 1 September 1939",
+        "Pearl Harbor",
+        "The invasion of the Soviet Union",
+        "The assassination in Sarajevo"
+      ],
+      "answer": 0,
+      "explanation": "The invasion of Poland on 1 September 1939 began the war in Europe."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Six million Jews were murdered in the Holocaust, and the Nazis also murdered millions of non-Jewish victims.",
+      "answer": true,
+      "explanation": "Victims also included Soviet prisoners of war, non-Jewish Poles, Roma and people with disabilities, among others."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Why did U.S. industry matter so much to the outcome?",
+      "choices": [
+        "Half the world's war production came from the United States",
+        "The U.S. had the largest army in 1939",
+        "The U.S. fought only in Europe",
+        "It produced no weapons until 1945"
+      ],
+      "answer": 0,
+      "explanation": "American factories supplied the Allies on a scale no other country matched."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "World History, Volume 2: from 1400",
+      "authors": "Kordas, A. M., Lynch, R. J., Nelson, B., & Tatlock, J.",
+      "publisher": "OpenStax",
+      "year": "2022",
+      "locator": "§11.1–11.5, 12.1, 13.1–13.4",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/13-2-theaters-of-war",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "organization",
+      "title": "Holocaust Encyclopedia: The Nazi Rise to Power; Introduction to the Holocaust; Documenting Numbers of Victims",
+      "authors": "United States Holocaust Memorial Museum",
+      "publisher": "USHMM",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "title": "Charter of the United Nations",
+      "authors": "United Nations",
+      "publisher": "The Avalon Project, Yale Law School",
+      "year": "1945",
+      "locator": "Preamble",
+      "url": "https://avalon.law.yale.edu/20th_century/unchart.asp",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "WWI causes, 28 June 1914, trenches (~500 miles), Verdun (~450,000 and ~300,000), Somme first day, April 1917, 1917 revolutions, armistice 11 Nov, Versailles terms (war guilt, >$30 billion, 13%, ~6.5 million people, Keynes), WWII dates (Poland, France May–June 1940, Barbarossa, Pearl Harbor, Midway, Stalingrad 31 Jan 1943, D-Day, 7 May 1945, Hiroshima and Nagasaki, 2 Sept), turning points, U.S. production and unemployment, death tolls by country and the UN's 1945 founding checked against OpenStax WH2 §11.1–13.4. Nazi vote shares, 30 Jan 1933, Germany's collapse in Nov 1918, six million Jews and other victim groups checked against USHMM. Preamble opening checked against the Avalon text."
+  }
+}

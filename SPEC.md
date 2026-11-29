@@ -238,7 +238,7 @@ All visuals are drawn by SwiftUI from data, with no image files. Every visual **
 | `kind` | Fields | Good for |
 |---|---|---|
 | `diagram` | `layout` (`row`\|`column`\|`cycle`\|`grid`\|`free`), `nodes` (`{id, label, symbol?, x?, y?, style}`), `edges` (`{from, to, label?, style: arrow\|line\|dashed}`) | flowcharts, cycles, networks, concept maps |
-| `shapes` | `aspectRatio`, `items`: `rect`, `circle`, `polygon(points)`, `line(points, arrow?)`, `text`, `symbol`, all in 0–1 coordinates | maps-as-shapes, anatomy sketches, Venn diagrams, balance scales, anything custom |
+| `shapes` | `aspectRatio`, `items`: `rect`, `circle`, `polygon(points)`, `line(points, arrow?)`, `text` (optional `w`: maximum label width), `symbol`, all in 0–1 coordinates | maps-as-shapes, anatomy sketches, Venn diagrams, balance scales, anything custom |
 | `iconArray` | `total`, `groups` (`{count, color, label}`), `symbol`, `columns` | "37 out of 100" unit charts, proportions |
 | `formula` | `parts` (`{text, label?, color?}`) | `A = P(1 + r/n)^(nt)` with labeled pieces |
 | `bigNumber` | `value`, `unit?`, `label`, `countUp` (bool) | a single striking stat |

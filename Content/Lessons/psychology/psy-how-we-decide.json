@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "id": "psy-how-we-decide",
+  "topic": "psychology",
+  "order": 6,
+  "title": "How We Make Decisions",
+  "goal": "Compare the rational-chooser model with how people actually decide: expected value, prospect theory and defaults.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "headline": "A sure 3,000, or an 80% chance at 4,000?",
+      "body": "Kahneman and Tversky put this choice to 95 people (in Israeli pounds, at a time when a family's median monthly income was about 3,000). Which would you take? Hold your answer.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Option A",
+            "detail": "3,000 for sure",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Option B",
+            "detail": "80%: 4,000 · 20%: nothing",
+            "symbol": "dice",
+            "style": "outline",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Two options: A, three thousand for sure; B, an eighty percent chance of four thousand and otherwise nothing."
+      }
+    },
+    {
+      "id": "anatomy",
+      "type": "textVisual",
+      "heading": "Anatomy of a decision",
+      "body": "Almost any decision under uncertainty has the same parts: the **options** you can choose, the **outcomes** each might lead to, the **probability** of each outcome, and how much you **value** each one. Theories of choice differ in how they combine these.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "o",
+            "label": "Options",
+            "symbol": "list.bullet",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "u",
+            "label": "Outcomes",
+            "symbol": "arrow.triangle.branch",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "p",
+            "label": "Probabilities",
+            "symbol": "percent",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "v",
+            "label": "Values",
+            "symbol": "heart",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "edges": [
+          {
+            "from": "o",
+            "to": "u",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "u",
+            "to": "p",
+            "style": "line",
+            "step": 3
+          },
+          {
+            "from": "p",
+            "to": "v",
+            "style": "line",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four parts of a decision in a row: options, outcomes, probabilities and values."
+      }
+    },
+    {
+      "id": "expected-value",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "computed": "Expected value = probability × payoff, summed over outcomes.",
+      "heading": "Expected value, worked out",
+      "steps": [
+        {
+          "title": "Option A",
+          "body": "1.0 × 3,000 = **3,000**",
+          "symbol": "checkmark.circle"
+        },
+        {
+          "title": "Option B",
+          "body": "0.8 × 4,000 + 0.2 × 0 = **3,200**",
+          "symbol": "dice"
+        },
+        {
+          "title": "The \"rational\" pick",
+          "body": "B is worth 200 more on average.",
+          "symbol": "function"
+        },
+        {
+          "title": "What people chose",
+          "body": "**80%** took the sure 3,000.",
+          "symbol": "person.3"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Utility, not money",
+      "body": "Expected-utility theory, which goes back to Daniel Bernoulli in 1738, says we weigh outcomes by their **utility**: how much they're worth *to us*. If each extra unit of money adds a little less utility than the last, a sure thing can rationally beat a gamble with a higher average.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "EU",
+            "label": "expected utility",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "Σ",
+            "label": "add over outcomes"
+          },
+          {
+            "text": " p",
+            "label": "probability",
+            "color": "topic"
+          },
+          {
+            "text": " × "
+          },
+          {
+            "text": "u(x)",
+            "label": "utility of the outcome",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: expected utility equals the sum, over outcomes, of probability times the utility of the outcome."
+      }
+    },
+    {
+      "id": "utility-curve",
+      "type": "chart",
+      "computed": "u(x) = √x, a simple diminishing-returns utility function, chosen for illustration.",
+      "chartKind": "line",
+      "dataKind": "computed",
+      "heading": "Each extra dollar matters a little less",
+      "xLabel": "Money",
+      "yLabel": "Utility (√money)",
+      "series": [
+        {
+          "name": "Utility",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 500,
+              "y": 22.4
+            },
+            {
+              "x": 1000,
+              "y": 31.6
+            },
+            {
+              "x": 2000,
+              "y": 44.7
+            },
+            {
+              "x": 3000,
+              "y": 54.8
+            },
+            {
+              "x": 4000,
+              "y": 63.2
+            }
+          ]
+        }
+      ],
+      "dataNote": "u(x) = √x. With it, A gives √3000 ≈ 54.8 and B gives 0.8 × √4000 ≈ 50.6, so A wins.",
+      "caption": "With a curve like this, preferring the sure 3,000 is perfectly consistent with expected utility."
+    },
+    {
+      "id": "satisficing",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Good enough beats best",
+      "body": "Herbert Simon argued that real people have limited time, information and brainpower: **bounded rationality**. Instead of optimizing, we often **satisfice**: choose the first option that meets or exceeds an aspiration level, a threshold for \"acceptable.\" It's a sensible strategy when searching is costly.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "Option 1",
+            "detail": "below the bar",
+            "symbol": "xmark.circle",
+            "style": "muted",
+            "step": 1
+          },
+          {
+            "id": "2",
+            "label": "Option 2",
+            "detail": "below the bar",
+            "symbol": "xmark.circle",
+            "style": "muted",
+            "step": 2
+          },
+          {
+            "id": "3",
+            "label": "Option 3",
+            "detail": "good enough: stop",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "2",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "2",
+            "to": "3",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Options checked one by one: the first two fall below the bar; the third is good enough, so the search stops."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What's the expected value of a 50% chance at $200 (otherwise nothing)?",
+          "choices": [
+            "$100",
+            "$200",
+            "$50",
+            "$150"
+          ],
+          "answer": 0,
+          "explanation": "0.5 × 200 + 0.5 × 0 = 100. Expected value multiplies each payoff by its probability and adds them up."
+        },
+        {
+          "id": "c1q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "You take the first apartment that meets your must-haves instead of viewing all fifty listings. That's…",
+          "choices": [
+            "Satisficing",
+            "Maximizing expected value",
+            "Loss aversion",
+            "A default effect"
+          ],
+          "answer": 0,
+          "explanation": "Simon's satisficing: stop at the first option that clears your threshold for acceptable."
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Flip gains to losses, and choices flip",
+      "columns": [
+        {
+          "title": "Gains",
+          "symbol": "arrow.up.circle"
+        },
+        {
+          "title": "Losses",
+          "symbol": "arrow.down.circle"
+        }
+      ],
+      "rows": [
+        {
+          "label": "The choice",
+          "values": [
+            "Win 3,000 for sure, or 80% chance to win 4,000",
+            "Lose 3,000 for sure, or 80% chance to lose 4,000"
+          ]
+        },
+        {
+          "label": "Took the sure thing",
+          "values": [
+            "**80%**",
+            "**8%**"
+          ]
+        },
+        {
+          "label": "Took the gamble",
+          "values": [
+            "20%",
+            "**92%**"
+          ]
+        }
+      ],
+      "takeaway": "Cautious with gains, risk-seeking with losses. Kahneman and Tversky called this the reflection effect."
+    },
+    {
+      "id": "value-curve",
+      "type": "chart",
+      "sourceRefs": [
+        "s1"
+      ],
+      "chartKind": "line",
+      "dataKind": "illustrative",
+      "heading": "Prospect theory's value curve",
+      "xLabel": "Outcome (loss ← reference point → gain)",
+      "yLabel": "How it feels",
+      "series": [
+        {
+          "name": "Felt value",
+          "points": [
+            {
+              "x": -100,
+              "y": -150
+            },
+            {
+              "x": -60,
+              "y": -108
+            },
+            {
+              "x": -30,
+              "y": -64
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 30,
+              "y": 32
+            },
+            {
+              "x": 60,
+              "y": 54
+            },
+            {
+              "x": 100,
+              "y": 75
+            }
+          ]
+        }
+      ],
+      "dataNote": "Shape only, numbers made up: concave for gains, convex for losses, steeper for losses, as the 1979 paper describes.",
+      "caption": "Outcomes are judged as gains or losses from a reference point, usually where you stand now, not as final wealth. The curve is steeper on the loss side."
+    },
+    {
+      "id": "loom",
+      "type": "quote",
+      "sourceRefs": [
+        "s1"
+      ],
+      "text": "A salient characteristic of attitudes to changes in welfare is that losses loom larger than gains.",
+      "speaker": "Daniel Kahneman & Amos Tversky",
+      "work": "Prospect Theory: An Analysis of Decision under Risk",
+      "year": "1979",
+      "publicDomain": false
+    },
+    {
+      "id": "defaults",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "The power of the default",
+      "body": "In an online experiment, people chose whether to be organ donors. When donating was the default, the donor rate was about twice as high as when it wasn't. With no default, **79%** chose to donate. Across European countries, opt-out countries had effective consent rates nearly 60 percentage points higher than opt-in countries.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 100,
+        "columns": 10,
+        "symbol": "person.fill",
+        "groups": [
+          {
+            "count": 79,
+            "color": "topic",
+            "label": "chose to be donors when forced to pick"
+          },
+          {
+            "count": 21,
+            "color": "muted",
+            "label": "chose not to"
+          }
+        ],
+        "accessibilityLabel": "One hundred figures, seventy-nine highlighted: the share who chose to donate when there was no default."
+      }
+    },
+    {
+      "id": "nudges",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s4"
+      ],
+      "symbol": "exclamationmark.bubble",
+      "contested": {
+        "note": "The authors themselves found signs of publication bias, and critics who adjusted for it argue the true average effect of nudges could be much smaller, even close to zero."
+      },
+      "statement": "Nudges work, but how much is debated.",
+      "body": "A 2022 meta-analysis pooled over 200 studies (455 effect sizes, more than 2 million people). The average effect of \"choice architecture\" was moderate (d = 0.45). Changing the structure of the choice worked best, and defaults were the strongest single technique (d = 0.62)."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "In Kahneman and Tversky's study, most people gambled to avoid a sure loss even though the gamble had a worse expected value.",
+          "answer": true,
+          "explanation": "92% chose an 80% chance to lose 4,000 (expected −3,200) over a sure loss of 3,000."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3",
+            "s4"
+          ],
+          "prompt": "A company wants more employees to join its retirement plan. What does the research suggest is most effective?",
+          "choices": [
+            "Enroll everyone by default, with an easy way to opt out",
+            "Send a longer brochure",
+            "Ask employees to opt in each year",
+            "Offer more fund options"
+          ],
+          "answer": 0,
+          "explanation": "Defaults are among the strongest choice-architecture tools, because many people stick with whatever is pre-selected."
+        }
+      ]
+    },
+    {
+      "id": "apartment",
+      "type": "steps",
+      "style": "numbered",
+      "computed": "Weighted score = sum of (weight × score), with made-up weights and scores.",
+      "heading": "Real example: choosing between two apartments",
+      "steps": [
+        {
+          "title": "Decide what matters first",
+          "body": "Before viewing anything: rent (weight 5), commute (4), light (2).",
+          "symbol": "list.bullet"
+        },
+        {
+          "title": "Score each option 1–10",
+          "body": "Apartment A: rent 8, commute 4, light 9. Apartment B: rent 6, commute 9, light 5.",
+          "symbol": "pencil"
+        },
+        {
+          "title": "Multiply and add",
+          "body": "A: 5×8 + 4×4 + 2×9 = **74**. B: 5×6 + 4×9 + 2×5 = **76**.",
+          "symbol": "function"
+        },
+        {
+          "title": "Then sanity-check",
+          "body": "B wins narrowly. If your gut screams A, ask which weight you got wrong, rather than ignoring the gut.",
+          "symbol": "questionmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1",
+        "s3"
+      ],
+      "heading": "Rules of thumb from the research",
+      "body": "Set your criteria before you see the options, so a flashy one can't reset them. Notice the reference point: is this framed as a gain or a loss? Ask what the default is, and whether you'd pick it if nothing were pre-selected.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "c",
+            "label": "Criteria first",
+            "symbol": "list.bullet",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "r",
+            "label": "Spot the reference point",
+            "symbol": "scope",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "d",
+            "label": "Question the default",
+            "symbol": "questionmark.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three rules in a column: criteria first, spot the reference point, question the default."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "Why it matters",
+      "body": "Governments and companies design choices for millions of people: pension plans, organ donation forms, subscription pages. Knowing how people actually decide helps you design better choices for others, and notice when one is being designed for you.",
+      "visual": {
+        "kind": "symbol",
+        "name": "arrow.triangle.branch",
+        "caption": "Every choice has an architecture",
+        "accessibilityLabel": "A branching arrow, standing for a decision."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Expected value and expected utility describe ideal choices; real people satisfice under limited time and information.",
+        "Prospect theory: we judge gains and losses from a reference point, and losses loom larger, so framing flips risk-taking.",
+        "Defaults and other choice architecture shift behavior, though how large the average nudge effect is remains debated."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Faced with a sure 3,000 or an 80% chance at 4,000, what did most people choose?",
+      "choices": [
+        "The sure 3,000",
+        "The 80% gamble",
+        "They split about evenly",
+        "They refused to choose"
+      ],
+      "answer": 0,
+      "explanation": "80% took the sure thing, even though the gamble's expected value (3,200) was higher."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "According to prospect theory, compared with gaining an amount, losing the same amount feels…",
+      "choices": [
+        "Worse than the gain feels good",
+        "Exactly as strong",
+        "Weaker",
+        "It depends only on your total wealth"
+      ],
+      "answer": 0,
+      "explanation": "Losses loom larger than gains: the value curve is steeper for losses."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Satisficing means always searching until you find the best possible option.",
+      "answer": false,
+      "explanation": "It means choosing an option that meets or exceeds your aspiration level, which is often wise when searching is costly."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "Across European countries, how did opt-out (presumed consent) countries compare with opt-in countries on effective organ-donor consent?",
+      "choices": [
+        "Nearly 60 percentage points higher",
+        "About the same",
+        "A few points lower",
+        "Slightly higher, within error"
+      ],
+      "answer": 0,
+      "explanation": "Johnson and Goldstein found no overlap between the groups, with nearly 60 points between them."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "In the 2022 nudging meta-analysis, which kind of intervention was strongest?",
+      "choices": [
+        "Changing the structure of the choice, such as defaults",
+        "Giving people more information",
+        "Reminders",
+        "Appeals to emotion"
+      ],
+      "answer": 0,
+      "explanation": "Decision-structure interventions outperformed others, and defaults had the largest single effect (d = 0.62)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "journal",
+      "title": "Prospect Theory: An Analysis of Decision under Risk",
+      "authors": "Kahneman, D., & Tversky, A.",
+      "publisher": "Econometrica 47(2)",
+      "year": "1979",
+      "locator": "pp. 263–291; Table I, p. 268; p. 279",
+      "url": "https://doi.org/10.2307/1914185",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "encyclopedia",
+      "title": "Bounded Rationality",
+      "authors": "Wheeler, G.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": "2024",
+      "locator": "§1–2",
+      "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "journal",
+      "title": "Defaults and Donation Decisions",
+      "authors": "Johnson, E. J., & Goldstein, D. G.",
+      "publisher": "Transplantation 78(12)",
+      "year": "2004",
+      "locator": "pp. 1713–1716",
+      "url": "https://doi.org/10.1097/01.TP.0000149788.10382.B2",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "journal",
+      "title": "The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains",
+      "authors": "Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T.",
+      "publisher": "PNAS 119(1)",
+      "year": "2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8740589",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Problem 3/3′ figures (N = 95; 80/20 and 8/92), Israeli currency and income note, value-function shape and the quote checked against the 1979 paper's text. Bernoulli 1738 and satisficing definition checked against the SEP entry. Online default experiment ('about twice as high', neutral 79%) and country gap ('nearly 60 percentage points') checked against Johnson & Goldstein (2004). Mertens figures (214 publications, 455 effect sizes, N = 2,149,683, d = 0.45, decision structure strongest, defaults d = 0.62) checked against the PMC article; the critique summary against Szaszi et al. (2022). Dropped: the jam study (no room in four sources), sunk cost and emotion sections (not in sources)."
+  }
+}

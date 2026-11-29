@@ -1,0 +1,808 @@
+{
+  "schemaVersion": 1,
+  "id": "fin-business-strategy",
+  "topic": "finance",
+  "order": 4,
+  "title": "Business Strategy & Competitive Advantage",
+  "goal": "Understand what strategy is, use Porter's five forces, and recognize sources of lasting advantage.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s3"
+      ],
+      "headline": "Why do some companies stay profitable for decades while most don't?",
+      "body": "Part of the answer is the industry: some are simply easier places to make money than others. Part of it is the company: how it chooses to compete. Strategy is the study of both.",
+      "visual": {
+        "kind": "symbol",
+        "name": "scope",
+        "caption": "Where to play, how to win",
+        "accessibilityLabel": "A target, standing for strategy."
+      }
+    },
+    {
+      "id": "being-different",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "sparkles",
+      "statement": "Strategy is about being different, and choosing what not to do.",
+      "body": "Michael Porter argued that competitive strategy means deliberately choosing to perform activities differently than rivals do, to deliver a unique mix of value. That requires trade-offs: serving some customers well means not trying to serve everyone."
+    },
+    {
+      "id": "oe-vs-strategy",
+      "type": "comparison",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Getting better isn't the same as being different",
+      "columns": [
+        {
+          "title": "Operational effectiveness",
+          "symbol": "gearshape"
+        },
+        {
+          "title": "Strategic positioning",
+          "symbol": "scope"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Means",
+          "values": [
+            "Doing the same things better than rivals",
+            "Doing different things, or similar things in different ways"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "Faster checkout, less waste, better software",
+            "Choosing a customer group and tailoring everything to it"
+          ]
+        },
+        {
+          "label": "Lasts?",
+          "values": [
+            "Rivals copy best practices quickly",
+            "Hard to copy when the choices fit together"
+          ]
+        }
+      ],
+      "takeaway": "Porter: constant improvement is necessary for superior profits, but usually not sufficient."
+    },
+    {
+      "id": "five-forces",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3",
+        "s1"
+      ],
+      "heading": "Porter's five forces (1979)",
+      "body": "Every industry has a structure driven by five competitive forces. The stronger they are, the harder it is for anyone in the industry to earn high profits. Rivalry among existing competitors sits in the middle; around it, the threat of new entrants, the threat of substitutes, and the bargaining power of buyers and of suppliers.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "free",
+        "aspectRatio": 1.3,
+        "nodes": [
+          {
+            "id": "r",
+            "label": "Rivalry",
+            "detail": "among existing competitors",
+            "x": 0.5,
+            "y": 0.5,
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "n",
+            "label": "New entrants",
+            "x": 0.5,
+            "y": 0.1,
+            "symbol": "person.badge.plus",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "s",
+            "label": "Substitutes",
+            "x": 0.5,
+            "y": 0.9,
+            "symbol": "arrow.left.arrow.right",
+            "style": "outline",
+            "step": 3
+          },
+          {
+            "id": "sp",
+            "label": "Supplier power",
+            "x": 0.12,
+            "y": 0.5,
+            "symbol": "shippingbox",
+            "style": "outline",
+            "step": 4
+          },
+          {
+            "id": "bp",
+            "label": "Buyer power",
+            "x": 0.88,
+            "y": 0.5,
+            "symbol": "cart",
+            "style": "outline",
+            "step": 5
+          }
+        ],
+        "edges": [
+          {
+            "from": "n",
+            "to": "r",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "s",
+            "to": "r",
+            "style": "arrow",
+            "step": 3
+          },
+          {
+            "from": "sp",
+            "to": "r",
+            "style": "arrow",
+            "step": 4
+          },
+          {
+            "from": "bp",
+            "to": "r",
+            "style": "arrow",
+            "step": 5
+          }
+        ],
+        "accessibilityLabel": "Rivalry among competitors in the center, with four arrows pointing in from new entrants, substitutes, supplier power and buyer power."
+      }
+    },
+    {
+      "id": "airlines",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Five forces, applied: airlines",
+      "steps": [
+        {
+          "title": "New entrants",
+          "body": "Low threat: planes, airport landing rights and expertise are very expensive to obtain.",
+          "symbol": "airplane"
+        },
+        {
+          "title": "Buyers",
+          "body": "Ask: can travelers compare fares instantly and switch for a few dollars?",
+          "symbol": "cart"
+        },
+        {
+          "title": "Suppliers",
+          "body": "Ask: how many companies can sell you a large jet, or the fuel to fly it?",
+          "symbol": "shippingbox"
+        },
+        {
+          "title": "Substitutes",
+          "body": "Ask: for short trips, could people drive, take a train, or video-call instead?",
+          "symbol": "train.side.front.car"
+        },
+        {
+          "title": "Rivalry",
+          "body": "Ask: are there many similar airlines fighting over the same routes?",
+          "symbol": "person.3"
+        }
+      ]
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "Video calls replacing some business trips is an example of which force?",
+          "choices": [
+            "The threat of substitutes",
+            "The threat of new entrants",
+            "Supplier power",
+            "Rivalry among competitors"
+          ],
+          "answer": 0,
+          "explanation": "A substitute meets the same need in a different way, limiting what airlines can charge."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "According to Porter, being more efficient than rivals is, by itself, usually enough for lasting advantage.",
+          "answer": false,
+          "explanation": "Operational effectiveness is necessary but usually not sufficient, because rivals copy improvements. Strategy means being different."
+        }
+      ]
+    },
+    {
+      "id": "generic",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Porter's generic strategies",
+      "columns": [
+        {
+          "title": "Cost leadership",
+          "symbol": "tag"
+        },
+        {
+          "title": "Differentiation",
+          "symbol": "sparkles"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Idea",
+          "values": [
+            "Offer the product at a lower price than rivals can",
+            "Add value customers will pay more for"
+          ]
+        },
+        {
+          "label": "Needs",
+          "values": [
+            "Relentlessly low costs",
+            "Something genuinely distinctive"
+          ]
+        },
+        {
+          "label": "Focus version",
+          "values": [
+            "Lowest cost for one narrow market",
+            "Special value for one narrow market"
+          ]
+        }
+      ],
+      "takeaway": "A third option, focus, applies either approach to a smaller market."
+    },
+    {
+      "id": "moats",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1",
+        "s3"
+      ],
+      "heading": "Moats: what keeps rivals out",
+      "body": "Lasting advantages often come from barriers that protect a business. **Economies of scale**: big players have lower costs per unit. **Brand loyalty**: customers stick with what they trust. **Switching costs**: changing suppliers is painful. Legal protections like **patents** guard inventions, and **network effects** make a product more valuable as more people use it.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "e",
+            "label": "Economies of scale",
+            "symbol": "building.2",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Brand loyalty",
+            "symbol": "heart",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "s",
+            "label": "Switching costs",
+            "symbol": "lock",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "p",
+            "label": "Patents",
+            "symbol": "doc.text",
+            "style": "filled",
+            "step": 4
+          },
+          {
+            "id": "n",
+            "label": "Network effects",
+            "symbol": "network",
+            "style": "filled",
+            "step": 5
+          }
+        ],
+        "accessibilityLabel": "Five moats in a grid: economies of scale, brand loyalty, switching costs, patents and network effects."
+      }
+    },
+    {
+      "id": "network-chart",
+      "type": "chart",
+      "computed": "Possible connections among n users = n(n − 1) ÷ 2.",
+      "chartKind": "line",
+      "dataKind": "computed",
+      "heading": "Why network effects snowball",
+      "xLabel": "Users",
+      "yLabel": "Possible connections",
+      "series": [
+        {
+          "name": "Connections",
+          "points": [
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 45
+            },
+            {
+              "x": 20,
+              "y": 190
+            },
+            {
+              "x": 30,
+              "y": 435
+            },
+            {
+              "x": 40,
+              "y": 780
+            },
+            {
+              "x": 50,
+              "y": 1225
+            }
+          ]
+        }
+      ],
+      "dataNote": "n(n − 1) ÷ 2: each pair of users is one possible connection.",
+      "caption": "Ten users can form 45 connections; fifty can form 1,225. Each new user adds value for all the others, which is why the biggest network tends to keep getting bigger."
+    },
+    {
+      "id": "vrio",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Inside the company: VRIO",
+      "body": "To judge whether a company's own resources and capabilities give it an edge, managers ask four questions. **Value**: is it worth something to customers? **Rarity**: do few rivals have it? **Imitation**: is it hard to copy? **Organization**: is the company set up to use it?",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "v",
+            "label": "Valuable?",
+            "symbol": "dollarsign.circle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "r",
+            "label": "Rare?",
+            "symbol": "sparkles",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "i",
+            "label": "Hard to imitate?",
+            "symbol": "lock",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "o",
+            "label": "Organized to use it?",
+            "symbol": "checklist",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "edges": [
+          {
+            "from": "v",
+            "to": "r",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "r",
+            "to": "i",
+            "style": "arrow",
+            "step": 3
+          },
+          {
+            "from": "i",
+            "to": "o",
+            "style": "arrow",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four questions in sequence: valuable, rare, hard to imitate, organized to use it. Yes to all four suggests a lasting advantage."
+      }
+    },
+    {
+      "id": "disruption",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "contested": {
+        "note": "How well the theory predicts which newcomers will win is debated. Twenty years on, its own authors revisited what it does, and doesn't, explain."
+      },
+      "heading": "Disruptive innovation",
+      "body": "Clayton Christensen's theory, introduced in the 1990s, explains how a newcomer can topple successful incumbents: it starts with a simpler, cheaper offering for customers the leaders overlook, then improves until the mainstream switches. It has been promoted as a tool for predicting which entrants will succeed.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Overlooked market",
+            "detail": "cheaper, simpler product",
+            "symbol": "arrow.down.circle",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Improves",
+            "symbol": "chart.line.uptrend.xyaxis",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Takes the mainstream",
+            "symbol": "crown",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A newcomer starts in an overlooked market with a simpler product, improves, and takes the mainstream."
+      }
+    },
+    {
+      "id": "southwest",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Real example: Southwest Airlines",
+      "body": "Porter's best-known example: Southwest offered short-haul, low-cost, point-to-point service. Instead of copying the big hub airlines, it chose a narrow position and shaped every activity around it. The activities fit together and reinforce each other, so the whole system is hard to imitate piece by piece.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "cycle",
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Short-haul routes",
+            "symbol": "airplane",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "p",
+            "label": "Point-to-point",
+            "symbol": "arrow.right.circle",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "l",
+            "label": "Low cost",
+            "symbol": "tag",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "f",
+            "label": "Low fares",
+            "symbol": "dollarsign.circle",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "p",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "p",
+            "to": "l",
+            "style": "arrow",
+            "step": 3
+          },
+          {
+            "from": "l",
+            "to": "f",
+            "style": "arrow",
+            "step": 4
+          },
+          {
+            "from": "f",
+            "to": "s",
+            "style": "arrow",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A cycle of reinforcing choices: short-haul routes, point-to-point service, low cost and low fares."
+      }
+    },
+    {
+      "id": "copying",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Why rivals couldn't simply copy it",
+      "steps": [
+        {
+          "title": "Trade-offs",
+          "body": "Doing it Southwest's way means giving up things a full-service hub airline needs. You can't do both well.",
+          "symbol": "scale.3d"
+        },
+        {
+          "title": "Fit",
+          "body": "The advantage comes from the whole system, not any one activity. Copy one piece and it doesn't work.",
+          "symbol": "puzzlepiece"
+        },
+        {
+          "title": "The proof",
+          "body": "Continental tried a low-cost spin-off, Continental Lite, while keeping its full-service network. The airline lost hundreds of millions of dollars.",
+          "symbol": "xmark.octagon"
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Which VRIO question asks whether competitors can easily copy a resource?",
+          "choices": [
+            "Imitation",
+            "Value",
+            "Rarity",
+            "Organization"
+          ],
+          "answer": 0,
+          "explanation": "A resource that's valuable and rare still won't last if rivals can imitate it cheaply."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Why did Southwest's strategy prove so hard to copy?",
+          "choices": [
+            "Its activities fit together and required trade-offs rivals wouldn't make",
+            "It had secret patents",
+            "It was the largest airline",
+            "It had the most routes"
+          ],
+          "answer": 0,
+          "explanation": "Porter argued fit and trade-offs, not any single practice, made the position sustainable."
+        }
+      ]
+    },
+    {
+      "id": "quick-check",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1",
+        "s3"
+      ],
+      "heading": "A quick strategy check for any business",
+      "steps": [
+        {
+          "title": "The industry",
+          "body": "Run the five forces. Is this an easy or a hard place to make money?",
+          "symbol": "magnifyingglass"
+        },
+        {
+          "title": "The position",
+          "body": "Low cost, differentiated, or focused? Who is it not for?",
+          "symbol": "scope"
+        },
+        {
+          "title": "The moat",
+          "body": "Scale, brand, switching costs, patents, network effects?",
+          "symbol": "shield"
+        },
+        {
+          "title": "The resources",
+          "body": "Run VRIO on what it does best.",
+          "symbol": "checklist"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Why it matters",
+      "body": "These tools help you pick an employer with a future, evaluate an investment, or test a startup idea before you spend years on it. They won't give you the answer, but they'll make sure you ask the right questions. This lesson is general education, not financial advice.",
+      "visual": {
+        "kind": "symbol",
+        "name": "lightbulb",
+        "caption": "Careers, investing, founding",
+        "accessibilityLabel": "A light bulb, standing for ideas."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Strategy means being different: choosing a unique position and making trade-offs, not just operating better.",
+        "Five forces (rivals, entrants, substitutes, buyers, suppliers) shape how profitable an industry can be.",
+        "Lasting advantage comes from moats and from resources that pass VRIO, reinforced by activities that fit together."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "Which is NOT one of Porter's five forces?",
+      "choices": [
+        "Government regulation",
+        "Threat of new entrants",
+        "Bargaining power of buyers",
+        "Threat of substitutes"
+      ],
+      "answer": 0,
+      "explanation": "The five are rivalry, new entrants, substitutes, buyer power and supplier power. Regulation affects them but isn't one of the five."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "A store that charges less than every rival because its costs are lowest follows which strategy?",
+      "choices": [
+        "Cost leadership",
+        "Differentiation",
+        "Network effects",
+        "Disruption"
+      ],
+      "answer": 0,
+      "explanation": "Cost leadership means offering the product at a lower price than rivals can."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Using n(n − 1) ÷ 2, how many possible connections do 100 users have?",
+      "choices": [
+        "4,950",
+        "100",
+        "200",
+        "10,000"
+      ],
+      "answer": 0,
+      "explanation": "100 × 99 ÷ 2 = 4,950. Value grows much faster than the number of users."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Porter argued that a company should try to serve every type of customer to maximize its advantage.",
+      "answer": false,
+      "explanation": "Strategy requires trade-offs: choosing whom to serve, and whom not to."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Why do airlines rarely face threats from new entrants?",
+      "choices": [
+        "Equipment, landing rights and expertise are very expensive",
+        "Airlines are illegal to start",
+        "Customers never switch airlines",
+        "There are no suppliers"
+      ],
+      "answer": 0,
+      "explanation": "High entry costs are a barrier that protects existing airlines from newcomers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Principles of Management",
+      "authors": "Bright, D. S., Cortes, A. H., et al.",
+      "publisher": "OpenStax",
+      "year": "2019",
+      "locator": "§8.3–8.6",
+      "url": "https://openstax.org/books/principles-management/pages/8-4-a-firms-micro-environment-porters-five-forces",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "journal",
+      "title": "What Is Strategy?",
+      "authors": "Porter, M. E.",
+      "publisher": "Harvard Business Review 74(6)",
+      "year": "1996",
+      "url": "https://hbr.org/1996/11/what-is-strategy",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "university",
+      "title": "The Five Forces",
+      "authors": "Institute for Strategy and Competitiveness",
+      "publisher": "Harvard Business School",
+      "url": "https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "journal",
+      "title": "What Is Disruptive Innovation?",
+      "authors": "Christensen, C. M., Raynor, M. E., & McDonald, R.",
+      "publisher": "Harvard Business Review",
+      "year": "2015",
+      "url": "https://hbr.org/2015/12/what-is-disruptive-innovation",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Five forces names, 1979 and economies of scale checked against HBS ISC. 'Being different', choosing activities differently, trade-offs, fit, operational effectiveness 'necessary… not usually sufficient', Southwest's short-haul low-cost point-to-point service, and Continental Lite's losses checked against the readable text of Porter (1996). Airline entry barriers, barriers (cost, brand loyalty), switching costs, patents, VRIO and Porter's generic strategies checked against OpenStax Principles of Management §8.3–8.6. Disruptive innovation: only the HBR article's summary and dek were readable, so the description is kept general. Airline buyer, supplier, substitute and rivalry steps are posed as questions, not facts. Network-effect numbers are computed."
+  }
+}

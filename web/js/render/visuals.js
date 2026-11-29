@@ -128,7 +128,9 @@ function shapes(s) {
     const pos = `left:${(item.x ?? 0.5) * 100}%;top:${(item.y ?? 0.5) * 100}%`;
     if (item.shape === 'text') {
       const size = item.textSize ?? 'caption';
-      return `<div class="sh-text sz-${size}" data-step="${step}" style="${pos};color:${item.fill ? color(item.fill) : 'var(--ink)'}">${md(item.text ?? '')}</div>`;
+      // An optional w (fraction of the canvas) widens the label beyond the default 45%.
+      const width = item.w ? `;max-width:${item.w * 100}%;width:max-content` : '';
+      return `<div class="sh-text sz-${size}" data-step="${step}" style="${pos}${width};color:${item.fill ? color(item.fill) : 'var(--ink)'}">${md(item.text ?? '')}</div>`;
     }
     if (item.shape === 'symbol') {
       return `<div class="sh-symbol" data-step="${step}" style="${pos};color:${item.fill ? color(item.fill) : 'var(--topic)'};--size:${item.size ?? 0.1}">${icon(item.name)}</div>`;

@@ -2,7 +2,9 @@
 
 A personal app that teaches five topics through long, visual scroll lessons. Diagrams draw themselves as you scroll, quiz checks sit along the way, and spaced review plus a daily streak bring you back. The design is in [SPEC.md](SPEC.md).
 
-**Status:** the **website** in `web/` has Steps 1–4: five lessons (one per topic), all section types, inline checks and final quiz, resume, Leitner review, streak with weekly freeze, daily goal, Home, topic pages and the You tab. It works offline after the first visit. The **iPhone app** code (`App/`, SwiftUI) is from Step 1 and hasn't been run yet; it needs Xcode. Both read the same lesson files in `Content/`. SPEC.md §0.6 lists how the website differs from the iPhone spec.
+**Status:** the **website** in `web/` is complete through Step 5: all **30 lessons** (six per topic), all section types, inline checks and final quizzes, resume, Leitner review, streak with weekly freeze, daily goal, Home, topic pages and the You tab. It works offline after the first visit. The **iPhone app** code (`App/`, SwiftUI) is from Step 1 and hasn't been run yet; it needs Xcode. Both read the same lesson files in `Content/`. SPEC.md §0.6 lists how the website differs from the iPhone spec.
+
+**How the lessons were checked:** every lesson cites 2–4 sources (mostly OpenStax textbooks, the Stanford Encyclopedia of Philosophy, government data and public-domain primary texts), and its `factCheck` note says what was checked against what. Numbers, dates and quotes that couldn't be confirmed in a source that loaded were cut, not softened, so some lessons differ from the outlines in SPEC.md §18. Charts are labeled sourced, computed or illustrative, and genuine disputes carry a **Contested** note.
 
 ## Use it online
 
@@ -41,7 +43,7 @@ swift test --package-path Packages/LessonKit
 ## Add a lesson (no code changes)
 
 1. Copy an existing file in `Content/Lessons/<topic>/`, rename it (e.g. `psy-how-memory-works.json`), and give it a new kebab-case `id` and an unused `order` within its topic.
-2. Write 15–25 sections. Start with a `hook`, end with a `recap` (exactly 3 bullets), and include at least one `check`. Add exactly 5 `finalQuiz` questions and 2–4 `sources`. The section types and visual kinds are listed in SPEC.md §6. Icons use SF Symbol names (e.g. `"symbol": "brain"`); the website maps each to its own icon, and `scripts/test-web.sh` fails if a name has no match.
+2. Write 15–25 sections. Start with a `hook`, end with a `recap` (exactly 3 bullets), and include at least one `check`. Add exactly 5 `finalQuiz` questions and 2–4 `sources`. The section types and visual kinds are listed in SPEC.md §6. A text label in a `shapes` visual wraps at 45% of the width unless you give it a `w` (a fraction of the width, e.g. `"w": 0.8`). Icons use SF Symbol names (e.g. `"symbol": "brain"`); the website maps each to its own icon, and `scripts/test-web.sh` fails if a name has no match.
 3. Cite sources on every section with numbers, dates or quotes (`"sourceRefs": ["s1"]`). For worked math, add `"computed": "how it was calculated"` instead.
 4. Validate:
    ```bash

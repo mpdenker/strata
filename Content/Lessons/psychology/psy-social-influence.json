@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "psy-social-influence",
+  "topic": "psychology",
+  "order": 5,
+  "title": "Social Influence & Persuasion",
+  "goal": "See how other people shape what we do through conformity, obedience and norms, and how persuasion works.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
+      "headline": "Which line matches? Everyone else just gave the wrong answer.",
+      "body": "You can see the right answer plainly. One by one, the people before you name a different line, calmly and with confidence. Now it's your turn to say yours out loud.",
+      "visual": { "kind": "shapes", "aspectRatio": 1.6,
+        "items": [
+          { "shape": "line", "points": [[0.15, 0.2], [0.15, 0.75]], "stroke": "ink", "step": 1 },
+          { "shape": "text", "x": 0.15, "y": 0.88, "text": "Target", "textSize": "caption", "step": 1 },
+          { "shape": "line", "points": [[0.5, 0.35], [0.5, 0.75]], "stroke": "muted", "step": 2 },
+          { "shape": "text", "x": 0.5, "y": 0.88, "text": "A", "textSize": "headline", "step": 2 },
+          { "shape": "line", "points": [[0.68, 0.2], [0.68, 0.75]], "stroke": "topic", "step": 2 },
+          { "shape": "text", "x": 0.68, "y": 0.88, "text": "B", "textSize": "headline", "step": 2 },
+          { "shape": "line", "points": [[0.86, 0.45], [0.86, 0.75]], "stroke": "muted", "step": 2 },
+          { "shape": "text", "x": 0.86, "y": 0.88, "text": "C", "textSize": "headline", "step": 2 } ],
+        "accessibilityLabel": "A target line on the left, and three comparison lines A, B and C. Line B is clearly the same length as the target." } },
+
+    { "id": "asch", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Asch's line experiment",
+      "body": "In the 1950s, Solomon Asch seated one real participant among a group of actors who had been told to give wrong answers on some trials. **76%** of participants went along with the group's wrong answer at least once.",
+      "visual": { "kind": "iconArray", "total": 100, "columns": 10, "symbol": "person.fill",
+        "groups": [ { "count": 76, "color": "topic", "label": "conformed at least once" }, { "count": 24, "color": "muted", "label": "never conformed" } ],
+        "accessibilityLabel": "One hundred figures: seventy-six highlighted for conformed at least once, twenty-four for never." } },
+
+    { "id": "two-reasons", "type": "comparison", "sourceRefs": ["s1"],
+      "heading": "Two reasons we go along",
+      "columns": [ { "title": "Informational", "symbol": "info.circle" }, { "title": "Normative", "symbol": "person.3" } ],
+      "rows": [
+        { "label": "The thought", "values": ["\"They probably know something I don't\"", "\"I don't want to stand out\""] },
+        { "label": "Goal", "values": ["Be right", "Be accepted, fit in"] },
+        { "label": "Example", "values": ["Following the crowd out of an unfamiliar station", "Laughing at a joke you didn't get"] } ],
+      "takeaway": "Both are normal. Knowing which one is at work helps you decide whether the group is worth following." },
+
+    { "id": "milgram", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Milgram: how far would you go?",
+      "body": "In Stanley Milgram's 1963 study, 40 men were told they were helping test learning. As the \"teacher,\" each was to give shocks to a \"learner\" (an actor, unharmed) for every mistake, in 15-volt steps up to 450 volts. When they hesitated, the experimenter told them to continue. **65%** went all the way to the maximum.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "e", "label": "Experimenter", "detail": "\"Please continue\"", "symbol": "person.badge.shield.checkmark", "style": "outline", "step": 1 },
+          { "id": "t", "label": "Teacher", "detail": "the real participant", "symbol": "person", "style": "filled", "step": 2 },
+          { "id": "l", "label": "Learner", "detail": "an actor; no real shocks", "symbol": "person", "style": "muted", "step": 3 } ],
+        "edges": [ { "from": "e", "to": "t", "label": "orders", "style": "arrow", "step": 2 }, { "from": "t", "to": "l", "label": "\"shocks\"", "style": "arrow", "step": 3 } ],
+        "accessibilityLabel": "The experimenter gives orders to the teacher, who gives fake shocks to the learner." } },
+
+    { "id": "variations", "type": "chart", "sourceRefs": ["s1"],
+      "chartKind": "bar", "dataKind": "sourced",
+      "heading": "The setting changed everything",
+      "xLabel": "Version of the study", "yLabel": "Went to the maximum", "unit": "%",
+      "series": [ { "name": "Obeyed fully", "points": [
+        { "x": "Original", "y": 65 }, { "x": "Office building, off campus", "y": 48 }, { "x": "Learner in the same room", "y": 40 },
+        { "x": "Teacher and learner touching", "y": 30 }, { "x": "Orders given by phone", "y": 23 } ] } ],
+      "dataNote": "Figures from Milgram's variations (Milgram, 1965), as reported in OpenStax Psychology 2e §12.4.",
+      "caption": "Obedience fell as the victim got closer and the authority got further away. The situation, not just the person, drove behavior." },
+
+    { "id": "prison", "type": "keyIdea", "sourceRefs": ["s2"], "symbol": "exclamationmark.bubble",
+      "contested": { "note": "The Stanford Prison Experiment has been criticized since it began: for its ethics, for how participants were recruited, for guidance that may have shaped the guards' behavior, and for how far its results generalize." },
+      "statement": "Famous studies need a second look.",
+      "body": "In Philip Zimbardo's 1971 Stanford Prison Experiment, students were assigned to be guards or prisoners. Scheduled to run for several weeks, it was stopped after six days as guards became abusive. It's often told as proof that roles make people cruel. Critics question that conclusion." },
+
+    { "id": "check-1", "type": "check", "questions": [
+      { "id": "c1q1", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "You follow the crowd out of an unfamiliar train station, assuming they know the way. That's…",
+        "choices": ["Informational influence", "Normative influence", "Obedience", "Groupthink"], "answer": 0,
+        "explanation": "You're using others as a source of information, to be right rather than to fit in." },
+      { "id": "c1q2", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "In which version of Milgram's study was obedience lowest?",
+        "choices": ["Orders given by phone", "The original lab setting", "An off-campus office building", "Learner in the same room"], "answer": 0,
+        "explanation": "With the experimenter only on the phone, 23% went to the maximum, versus 65% in the original." } ] },
+
+    { "id": "groupthink", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Groups bend opinions too",
+      "body": "**Groupthink** (Janis, 1972): members shift their opinions to match what they believe the group consensus is, and doubts go unspoken. **Group polarization**: discussion strengthens a group's original leaning. **Social loafing**: people put in less effort when contributions are pooled.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "g", "label": "Groupthink", "detail": "agree to keep the peace", "symbol": "person.3", "style": "filled", "step": 1 },
+          { "id": "p", "label": "Polarization", "detail": "discussion pushes further", "symbol": "arrow.left.arrow.right", "style": "filled", "step": 2 },
+          { "id": "s", "label": "Social loafing", "detail": "less effort in a crowd", "symbol": "hourglass", "style": "filled", "step": 3 } ],
+        "accessibilityLabel": "Three group effects: groupthink, group polarization and social loafing." } },
+
+    { "id": "norms", "type": "comparison", "sourceRefs": ["s3"],
+      "heading": "What others do is persuasive",
+      "columns": [ { "title": "Environmental appeal", "symbol": "leaf" }, { "title": "Descriptive norm", "symbol": "person.3" } ],
+      "rows": [
+        { "label": "The hotel card said", "values": ["\"Help save the environment: reuse your towels\"", "\"The majority of guests reuse their towels\""] },
+        { "label": "Result", "values": ["Some reuse", "More reuse"] },
+        { "label": "Strongest version", "values": ["—", "Saying that most guests *in this same room* reused theirs"] } ],
+      "takeaway": "Telling people what others like them actually do, a descriptive norm, can beat telling them why they should." },
+
+    { "id": "two-routes", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Two routes to persuasion",
+      "body": "Richard Petty and John Cacioppo's **elaboration likelihood model** says messages persuade by two routes. The **central route** works through the quality of the arguments, when you're motivated and able to think. The **peripheral route** works through cues, like who is delivering the message, when you aren't.",
+      "visual": { "kind": "diagram", "layout": "column",
+        "nodes": [
+          { "id": "m", "label": "A persuasive message", "symbol": "megaphone", "style": "outline", "step": 1 },
+          { "id": "c", "label": "Central route", "detail": "weighs the arguments", "symbol": "brain", "style": "filled", "step": 2 },
+          { "id": "p", "label": "Peripheral route", "detail": "follows surface cues", "symbol": "sparkles", "style": "muted", "step": 3 } ],
+        "edges": [ { "from": "m", "to": "c", "label": "if you think it through", "style": "arrow", "step": 2 }, { "from": "m", "to": "p", "label": "if you don't", "style": "dashed", "step": 3 } ],
+        "accessibilityLabel": "A message splits into two routes: the central route, weighing arguments, and the peripheral route, following surface cues." } },
+
+    { "id": "foot", "type": "steps", "style": "numbered", "sourceRefs": ["s1"],
+      "heading": "Foot in the door",
+      "steps": [
+        { "title": "A small request", "body": "\"Could you sign this petition?\" Easy to say yes.", "symbol": "pencil" },
+        { "title": "Yes", "body": "You've now acted as someone who supports the cause.", "symbol": "checkmark.circle" },
+        { "title": "A bigger request", "body": "\"Could you volunteer on Saturday?\" Agreeing now is more likely (Freedman & Fraser, 1966).", "symbol": "calendar" } ] },
+
+    { "id": "dissonance", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Cognitive dissonance",
+      "body": "Leon Festinger (1957) described the discomfort of holding inconsistent attitudes and behaviors. To ease it, we often change the attitude to fit what we already did. It's one reason commitment techniques like the foot in the door work.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "a", "label": "\"I care about health\"", "symbol": "heart", "style": "outline", "step": 1 },
+          { "id": "b", "label": "\"I smoke\"", "symbol": "flame", "style": "outline", "step": 1 },
+          { "id": "r", "label": "Discomfort", "detail": "change a belief or a behavior", "symbol": "exclamationmark.triangle", "style": "filled", "step": 2 } ],
+        "edges": [ { "from": "a", "to": "r", "style": "arrow", "step": 2 }, { "from": "b", "to": "r", "style": "arrow", "step": 2 } ],
+        "accessibilityLabel": "Two inconsistent thoughts, caring about health and smoking, both lead to a feeling of discomfort that pushes a change." } },
+
+    { "id": "check-2", "type": "check", "questions": [
+      { "id": "c2q1", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "An ad features a famous athlete smiling next to a product, with no facts about it. Which route is it using?",
+        "choices": ["The peripheral route", "The central route", "Informational influence", "Cognitive dissonance"], "answer": 0,
+        "explanation": "It relies on a surface cue, the celebrity, rather than arguments about the product." },
+      { "id": "c2q2", "kind": "trueFalse", "sourceRefs": ["s3"],
+        "prompt": "In the hotel study, telling guests that most other guests reused their towels worked better than an environmental appeal.", "answer": true,
+        "explanation": "The descriptive norm beat the standard environmental message, and a norm about guests in the same room worked best." } ] },
+
+    { "id": "booking-page", "type": "steps", "style": "numbered", "sourceRefs": ["s1", "s3"],
+      "heading": "Real example: a hotel booking page, taken apart",
+      "steps": [
+        { "title": "\"Lots of people are looking at this hotel\"", "body": "A descriptive norm: others want it, so it must be good.", "symbol": "person.3" },
+        { "title": "\"Only a few rooms left!\"", "body": "Time pressure pushes you off the central route: less thinking, more reacting.", "symbol": "timer" },
+        { "title": "Glowing photos and a badge", "body": "Peripheral cues that say nothing about the price or the cancellation terms.", "symbol": "sparkles" },
+        { "title": "\"Reserve now, decide later\"", "body": "A small first step. Once you're in, finishing the booking feels consistent.", "symbol": "checkmark.circle" } ] },
+
+    { "id": "resist", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Getting back on the central route",
+      "body": "Slow down: pressure works best when you don't think. Ask who benefits from your yes. Separate the message from the messenger: would the argument still convince you from someone you didn't like?",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "s", "label": "Slow down", "symbol": "hourglass", "style": "filled", "step": 1 },
+          { "id": "w", "label": "Who benefits?", "symbol": "questionmark.circle", "style": "filled", "step": 2 },
+          { "id": "m", "label": "Message, not messenger", "symbol": "text.bubble", "style": "filled", "step": 3 } ],
+        "accessibilityLabel": "Three habits for resisting pressure: slow down, ask who benefits, judge the message and not the messenger." } },
+
+    { "id": "why", "type": "textVisual", "sourceRefs": ["s1", "s3"],
+      "heading": "Why it matters",
+      "body": "The same forces show up in scams, sales pages, workplaces and online pile-ons. They also work for good: telling people what most others do can spread helpful behavior, like reusing towels. Recognizing the technique gives you back the choice.",
+      "visual": { "kind": "symbol", "name": "person.3", "caption": "We're shaped by the people around us",
+        "accessibilityLabel": "A small group of people, standing for social influence." } },
+
+    { "id": "recap", "type": "recap", "bullets": [
+      "People conform to be right (informational) or to fit in (normative), and many will obey authority further than they'd predict.",
+      "Situations matter: obedience in Milgram's studies rose and fell with the setting and distance.",
+      "Persuasion runs through arguments (central) or cues (peripheral); norms and small first steps are powerful levers."
+    ] }
+  ],
+  "finalQuiz": [
+    { "id": "f1", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "In Asch's line studies, about what share of participants conformed at least once?",
+      "choices": ["About three-quarters (76%)", "About one in ten", "Nearly all (99%)", "About half"], "answer": 0,
+      "explanation": "76% went along with the group's wrong answer at least once." },
+    { "id": "f2", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "In Milgram's original 1963 study, what share of participants went to the maximum shock?",
+      "choices": ["65%", "23%", "5%", "100%"], "answer": 0,
+      "explanation": "65% continued to 450 volts when told to by the experimenter." },
+    { "id": "f3", "kind": "trueFalse", "sourceRefs": ["s2"],
+      "prompt": "The Stanford Prison Experiment is accepted without criticism as proof that roles make people cruel.", "answer": false,
+      "explanation": "It has been criticized for its ethics, recruitment, guidance given to guards and generalizability." },
+    { "id": "f4", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "A group's members all lean slightly toward a risky plan. After discussing it, they strongly favor it. This is…",
+      "choices": ["Group polarization", "Social loafing", "The foot in the door", "Informational influence"], "answer": 0,
+      "explanation": "Group polarization is the strengthening of a group's original attitude through discussion." },
+    { "id": "f5", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "When does the central route to persuasion operate?",
+      "choices": ["When you're motivated and able to think about the arguments", "When you're tired or rushed", "When the speaker is famous", "When a message is repeated many times"], "answer": 0,
+      "explanation": "The central route depends on thinking about argument quality. The other options are peripheral cues or conditions." }
+  ],
+  "sources": [
+    { "id": "s1", "kind": "textbook", "title": "Psychology 2e", "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax", "year": "2020", "locator": "§12.3 Attitudes and Persuasion; §12.4 Conformity, Compliance, and Obedience",
+      "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience", "accessed": "2026-11-25" },
+    { "id": "s2", "kind": "textbook", "title": "Psychology 2e", "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax", "year": "2020", "locator": "§12.2 Self-presentation (Stanford Prison Experiment)",
+      "url": "https://openstax.org/books/psychology-2e/pages/12-2-self-presentation", "accessed": "2026-11-25" },
+    { "id": "s3", "kind": "journal", "title": "A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels",
+      "authors": "Goldstein, N. J., Cialdini, R. B., & Griskevicius, V.", "publisher": "Journal of Consumer Research 35(3)", "year": "2008", "locator": "pp. 472–482 (abstract)",
+      "url": "https://doi.org/10.1086/586910", "accessed": "2026-11-25" }
+  ],
+  "factCheck": { "checkedOn": "2026-11-25",
+    "notes": "Asch (76% at least once), informational vs normative, Milgram 1963 setup (40 men, 15 V steps to 450 V, 65%) and variation figures (48, 40, 30, 23%), groupthink, polarization, social loafing, ELM, foot in the door and dissonance checked against OpenStax §12.3–12.4. Stanford Prison Experiment details and criticisms checked against §12.2. Towel study checked against its abstract only, so no percentages are given. Dropped as unverified: Asch's share of conforming answers, bystander effect and Kitty Genovese, a Milgram (1974) quote." }
+}

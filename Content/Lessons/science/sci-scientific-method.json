@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "id": "sci-scientific-method",
+  "topic": "science",
+  "order": 6,
+  "title": "The Scientific Method",
+  "goal": "See how science builds reliable knowledge: hypotheses, controlled tests, peer review, and why replication matters.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s4"
+      ],
+      "headline": "Vienna, 1847: two maternity clinics, very different odds.",
+      "body": "In one clinic, staffed by doctors and medical students, mothers were dying of childbed fever far more often than in the other, staffed by midwives. Patients were assigned on alternate days. Something about the first clinic was killing them. A young doctor, Ignaz Semmelweis, set out to find out what.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "First clinic",
+            "detail": "doctors and students: 98 deaths per 1,000 births",
+            "symbol": "cross.case",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Second clinic",
+            "detail": "midwives: 36 deaths per 1,000 births",
+            "symbol": "person.2",
+            "style": "outline",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Two clinics, 1840 to 1846: about 98 maternal deaths per thousand births in the doctors' clinic versus 36 in the midwives' clinic."
+      }
+    },
+    {
+      "id": "testable",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "What makes something science?",
+      "body": "Science builds explanations of the natural world that can be checked against evidence. That's what separates a scientific claim from a matter of taste or faith: you could, in principle, find out it's wrong.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "i",
+            "label": "An explanation",
+            "symbol": "lightbulb",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "p",
+            "label": "A prediction",
+            "symbol": "scope",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "e",
+            "label": "Evidence",
+            "symbol": "magnifyingglass",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "i",
+            "to": "p",
+            "label": "implies",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "p",
+            "to": "e",
+            "label": "checked against",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "An explanation implies a prediction, which is checked against evidence."
+      }
+    },
+    {
+      "id": "cycle",
+      "type": "steps",
+      "style": "cycle",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "A loop, not a recipe",
+      "steps": [
+        {
+          "title": "Observe",
+          "symbol": "eye"
+        },
+        {
+          "title": "Ask a question",
+          "symbol": "questionmark.circle"
+        },
+        {
+          "title": "Hypothesize",
+          "body": "A testable explanation.",
+          "symbol": "lightbulb"
+        },
+        {
+          "title": "Predict",
+          "body": "If it's right, what should happen?",
+          "symbol": "scope"
+        },
+        {
+          "title": "Test",
+          "symbol": "testtube.2"
+        },
+        {
+          "title": "Analyze and share",
+          "body": "Then new questions start the loop again.",
+          "symbol": "text.bubble"
+        }
+      ]
+    },
+    {
+      "id": "no-recipe",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "arrow.triangle.2.circlepath",
+      "statement": "There's no single, fixed scientific method.",
+      "body": "Textbooks often show the steps above as a straight line. Philosophers and historians of science have questioned whether there is any fixed toolkit at all. Real research loops back, skips steps and runs them in different orders. What stays constant is testing ideas against evidence."
+    },
+    {
+      "id": "falsifiability",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "xmark.circle",
+      "statement": "A good hypothesis sticks its neck out.",
+      "body": "The philosopher Karl Popper argued that what makes a theory scientific is **falsifiability**: it rules something out, so an observation could prove it wrong. \"Something will happen someday\" can never fail. \"This drug lowers blood pressure within a week\" can."
+    },
+    {
+      "id": "correlation",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Correlation isn't causation",
+      "columns": [
+        {
+          "title": "Correlation",
+          "symbol": "chart.line.uptrend.xyaxis"
+        },
+        {
+          "title": "Causation",
+          "symbol": "arrow.right.circle"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Means",
+          "values": [
+            "Two things tend to vary together",
+            "One thing actually produces the other"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "Ice cream sales and drownings both rise in summer",
+            "Hot weather drives both"
+          ]
+        },
+        {
+          "label": "How you learn it",
+          "values": [
+            "Observe and measure",
+            "Usually needs a controlled experiment"
+          ]
+        }
+      ],
+      "takeaway": "Correlational data can't, on their own, support claims about cause and effect."
+    },
+    {
+      "id": "experiment",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Anatomy of an experiment",
+      "body": "The researcher manipulates the **independent variable** (say, a new study method) and measures the **dependent variable** (test scores). The **experimental group** gets the new method; the **control group** doesn't. If everything else is equal, a difference between groups points to the method.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "iv",
+            "label": "Independent variable",
+            "detail": "what you change",
+            "symbol": "slider.horizontal.3",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "g",
+            "label": "Experimental vs control group",
+            "detail": "everything else held equal",
+            "symbol": "person.2",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "dv",
+            "label": "Dependent variable",
+            "detail": "what you measure",
+            "symbol": "ruler",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "iv",
+            "to": "g",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "g",
+            "to": "dv",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "The independent variable is applied to an experimental group but not a control group, and the dependent variable is measured."
+      }
+    },
+    {
+      "id": "fair-test",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Keeping the test fair",
+      "body": "**Random assignment** gives every participant an equal chance of landing in either group, so the groups start out alike. A **placebo**, a fake treatment, controls for the fact that expectations alone can change people's experience. In a **double-blind** study, neither the participants nor the researchers know who got what.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 20,
+        "columns": 10,
+        "symbol": "person.fill",
+        "groups": [
+          {
+            "count": 10,
+            "color": "topic",
+            "label": "real treatment (assigned at random)"
+          },
+          {
+            "count": 10,
+            "color": "muted",
+            "label": "placebo"
+          }
+        ],
+        "accessibilityLabel": "Twenty people split at random into ten who get the real treatment and ten who get a placebo."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "A study finds that students who sleep more get better grades. What can you conclude?",
+          "choices": [
+            "Sleep and grades are related, but this alone doesn't show that sleep causes better grades",
+            "Sleep causes better grades",
+            "Good grades cause more sleep",
+            "There's no relationship"
+          ],
+          "answer": 0,
+          "explanation": "That's a correlation. A third factor could drive both, and only an experiment can isolate cause."
+        },
+        {
+          "id": "c1q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "In a double-blind drug trial, who knows which participants got the real drug?",
+          "choices": [
+            "No one involved, until the end",
+            "Only the participants",
+            "Only the researchers",
+            "Everyone"
+          ],
+          "answer": 0,
+          "explanation": "Both participants and researchers are blind to group assignment, so expectations can't bias the results."
+        }
+      ]
+    },
+    {
+      "id": "significance",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Could it be a fluke?",
+      "body": "Even with no real effect, two groups will differ a little by chance. Statistics estimate how likely a difference this big would be from chance alone. By convention, psychologists call a result **statistically significant** if that chance is under 5%. Significant doesn't mean large or important, and with enough flukes, some \"significant\" findings will be wrong.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 20,
+        "columns": 20,
+        "symbol": "circle.fill",
+        "groups": [
+          {
+            "count": 1,
+            "color": "topic",
+            "label": "the 1-in-20 chance a fluke passes the 5% bar"
+          },
+          {
+            "count": 19,
+            "color": "muted",
+            "label": "the other outcomes"
+          }
+        ],
+        "accessibilityLabel": "Twenty dots, one highlighted: a one in twenty chance."
+      }
+    },
+    {
+      "id": "peer-review",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Before it's published",
+      "steps": [
+        {
+          "title": "Write it up",
+          "body": "Methods, results, limitations.",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "Submit to a journal",
+          "symbol": "envelope"
+        },
+        {
+          "title": "Peer review",
+          "body": "Several other scientists in the field read it critically.",
+          "symbol": "person.3"
+        },
+        {
+          "title": "Revise or reject",
+          "body": "The editor accepts it, asks for revisions, or rejects it.",
+          "symbol": "pencil"
+        },
+        {
+          "title": "Publish",
+          "body": "Then others can try to replicate it.",
+          "symbol": "book"
+        }
+      ]
+    },
+    {
+      "id": "replication-chart",
+      "type": "chart",
+      "sourceRefs": [
+        "s3"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "Will it happen again?",
+      "xLabel": "Psychology studies",
+      "yLabel": "Statistically significant results",
+      "unit": "%",
+      "series": [
+        {
+          "name": "Significant",
+          "points": [
+            {
+              "x": "Original studies",
+              "y": 97
+            },
+            {
+              "x": "Replications",
+              "y": 36
+            }
+          ]
+        }
+      ],
+      "dataNote": "Open Science Collaboration (2015): replications of 100 published psychology studies.",
+      "caption": "Teams redid 100 published psychology studies. 97% of the originals had significant results; only 36% of the replications did, and effects were on average half as large."
+    },
+    {
+      "id": "crisis",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s3"
+      ],
+      "symbol": "exclamationmark.bubble",
+      "contested": {
+        "note": "Researchers still debate what a failed replication means (a false original, a weaker real effect, or a difference in how the study was run) and how much reforms like preregistration and open data will help."
+      },
+      "statement": "The replication crisis: science checking itself.",
+      "body": "Results like these set off a reckoning across psychology and other fields. A single study is a clue, not a conclusion. Confidence should grow as independent teams get the same result."
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "heading": "How the method grew",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1620",
+          "sortKey": 1620,
+          "title": "Bacon's Novum Organum",
+          "detail": "builds knowledge from observation, not authority"
+        },
+        {
+          "date": "1847",
+          "sortKey": 1847,
+          "title": "Semmelweis's hand washing",
+          "detail": "a comparison that saved lives, and was ignored"
+        },
+        {
+          "date": "1962",
+          "sortKey": 1962,
+          "title": "Kuhn's Structure of Scientific Revolutions",
+          "detail": "science changes through paradigm shifts"
+        },
+        {
+          "date": "2015",
+          "sortKey": 2015,
+          "title": "Reproducibility Project",
+          "detail": "100 psychology studies redone"
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "In the 2015 project, most replications of published psychology studies produced statistically significant results.",
+          "answer": false,
+          "explanation": "Only 36% did, compared with 97% of the originals."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Which hypothesis is falsifiable?",
+          "choices": [
+            "\"This fertilizer makes tomato plants grow taller within a month\"",
+            "\"Everything happens for a reason\"",
+            "\"Invisible forces sometimes influence events\"",
+            "\"Something interesting will happen someday\""
+          ],
+          "answer": 0,
+          "explanation": "It makes a specific prediction that a measurement could prove wrong. The others can't fail any test."
+        }
+      ]
+    },
+    {
+      "id": "semmelweis",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "Real example: what Semmelweis did",
+      "steps": [
+        {
+          "title": "A natural comparison",
+          "body": "Two clinics, patients assigned on alternate days. The main difference was who delivered the babies: doctors and medical students, whose day began with postmortem examinations, or midwives.",
+          "symbol": "person.2"
+        },
+        {
+          "title": "A hypothesis",
+          "body": "Something from decomposing organic matter on doctors' hands was causing the fever.",
+          "symbol": "lightbulb"
+        },
+        {
+          "title": "A test",
+          "body": "From 1847, students had to wash their hands in chloride of lime before entering the ward.",
+          "symbol": "drop"
+        },
+        {
+          "title": "The result",
+          "body": "In 1848, deaths in the first clinic fell to 12.7 per 1,000 births, about the same as the midwives' clinic.",
+          "symbol": "chart.line.downtrend.xyaxis"
+        },
+        {
+          "title": "The resistance",
+          "body": "He had few supporters and his work changed little at the time. He died in 1865; bacteria's role in disease was not yet understood. Antisepsis entered obstetrics decades later, through Lister's methods.",
+          "symbol": "xmark.octagon"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Why it matters",
+      "body": "Medicines, public policy and the headlines you read all rest on studies. Asking the right questions (Was there a control group? Was it randomized? Has it been replicated?) is the fastest way to separate solid findings from flukes.",
+      "visual": {
+        "kind": "symbol",
+        "name": "magnifyingglass",
+        "caption": "Medicine, policy, reading the news",
+        "accessibilityLabel": "A magnifying glass, standing for scrutiny."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Science tests explanations against evidence; good hypotheses are falsifiable, and the process is a loop, not a recipe.",
+        "Controlled, randomized, double-blind experiments separate causation from correlation; statistics guard against flukes.",
+        "Peer review is a first filter; replication is the real test, and many famous findings haven't held up."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "In an experiment testing whether caffeine improves reaction time, what's the dependent variable?",
+      "choices": [
+        "Reaction time",
+        "Caffeine",
+        "The control group",
+        "The placebo"
+      ],
+      "answer": 0,
+      "explanation": "The dependent variable is what you measure. Caffeine is the independent variable you manipulate."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Why give the control group a placebo?",
+      "choices": [
+        "So expectations alone can't explain a difference between groups",
+        "To save money",
+        "To make the study double-blind on its own",
+        "Because placebos always work"
+      ],
+      "answer": 0,
+      "explanation": "Expectations can change people's experience. A placebo makes both groups expect the same."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "According to Karl Popper, what makes a theory scientific?",
+      "choices": [
+        "It could be proven wrong by an observation",
+        "It has been proven true",
+        "Most scientists believe it",
+        "It uses mathematics"
+      ],
+      "answer": 0,
+      "explanation": "Falsifiability: a scientific theory rules things out, so evidence could refute it."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Semmelweis's hand-washing results were quickly accepted by the medical profession.",
+      "answer": false,
+      "explanation": "He had few supporters, and his work had little effect on practice at the time."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "In the 2015 replication project, how large were the replicated effects compared with the originals, on average?",
+      "choices": [
+        "About half as large",
+        "About the same",
+        "Twice as large",
+        "Exactly zero"
+      ],
+      "answer": 0,
+      "explanation": "Replication effects were about half the magnitude of the original effects."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Psychology 2e",
+      "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "§2.2 Approaches to Research; §2.3 Analyzing Findings",
+      "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "encyclopedia",
+      "title": "Scientific Method",
+      "authors": "Hepburn, B., & Andersen, H.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": "2026",
+      "url": "https://plato.stanford.edu/entries/scientific-method/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "journal",
+      "title": "Estimating the reproducibility of psychological science",
+      "authors": "Open Science Collaboration",
+      "publisher": "Science 349(6251)",
+      "year": "2015",
+      "locator": "aac4716",
+      "url": "https://doi.org/10.1126/science.aac4716",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "journal",
+      "title": "Ignaz Phillip Semmelweis' studies of death in childbirth",
+      "authors": "Loudon, I.",
+      "publisher": "Journal of the Royal Society of Medicine 106(11)",
+      "year": "2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Correlation vs causation, independent/dependent variables, experimental/control groups, random assignment, placebo, double-blind, the 5% significance convention and peer review checked against OpenStax Psychology 2e §2.2–2.3. Bacon 1620, Kuhn 1962 and 'no fixed toolkit' checked against the SEP 'Scientific Method' entry; Popper's falsifiability checked against the SEP 'Popper' entry. OSC (2015): 100 studies, 97% vs 36%, half-size effects, checked against the accepted manuscript. Semmelweis: clinic staffing, alternate-day admission, 98.4 vs 36.2 per 1,000 (1840–46), chloride of lime from 1847, 12.7 per 1,000 in 1848, few supporters, death in 1865 and Lister's later role checked against Loudon (2013). Dropped: Bacon quote, Royal Society date, Kolletschka (not in these four sources)."
+  }
+}

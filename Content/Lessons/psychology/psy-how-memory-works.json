@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "id": "psy-how-memory-works",
+  "topic": "psychology",
+  "order": 2,
+  "title": "How Memory Works",
+  "goal": "Follow a memory from encoding to storage to retrieval, see why we forget and misremember, and study smarter.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "headline": "You've held this coin a thousand times.",
+      "body": "Could you pick the real one out of a lineup of near-copies? When researchers tried this with U.S. coins, most Americans couldn't. Seeing something often is not the same as remembering it.",
+      "visual": {
+        "kind": "symbol",
+        "name": "dollarsign.circle",
+        "caption": "Familiar, yet fuzzy",
+        "accessibilityLabel": "A large coin outline, standing for an everyday object we rarely remember in detail."
+      }
+    },
+    {
+      "id": "three-stages",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Three jobs: in, keep, out",
+      "body": "Memory is a set of processes used to **encode**, **store** and **retrieve** information. Encoding gets information in. Storage keeps it over time. Retrieval brings it back when you need it. A failure at any of the three looks the same from the inside: \"I forgot.\"",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "e",
+            "label": "Encoding",
+            "symbol": "arrow.down.circle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "s",
+            "label": "Storage",
+            "symbol": "archivebox",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "r",
+            "label": "Retrieval",
+            "symbol": "arrow.up.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "e",
+            "to": "s",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "s",
+            "to": "r",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three boxes in a row joined by arrows: encoding, then storage, then retrieval."
+      }
+    },
+    {
+      "id": "multi-store",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "A model with three stores",
+      "body": "In 1968, Richard Atkinson and Richard Shiffrin proposed that information passes through three stores. **Sensory memory** holds what you just saw or heard for up to a couple of seconds. What you pay attention to moves to **short-term memory**, which lasts about 15 to 30 seconds. Rehearsed or meaningful information can reach **long-term memory**. It's a simplified model, but a useful map.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "sm",
+            "label": "Sensory memory",
+            "detail": "up to a couple of seconds",
+            "symbol": "sparkles",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "st",
+            "label": "Short-term memory",
+            "detail": "about 15–30 seconds",
+            "symbol": "timer",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "lt",
+            "label": "Long-term memory",
+            "detail": "can last a lifetime",
+            "symbol": "books.vertical",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "sm",
+            "to": "st",
+            "label": "attention",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "st",
+            "to": "lt",
+            "label": "rehearsal",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A vertical flow: sensory memory, then short-term memory via attention, then long-term memory via rehearsal."
+      }
+    },
+    {
+      "id": "capacity",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Estimates of short-term capacity differ. George Miller's famous \"seven plus or minus two\" has given way, in more recent research, to a smaller figure of about four, and the number depends on how items are counted."
+      },
+      "heading": "How much fits at once?",
+      "body": "In the 1950s George Miller found that people can hold between 5 and 9 items, his \"magic number\" seven plus or minus two. More recent research puts working-memory capacity at about **4 plus or minus 1** (Cowan, 2010). Either way, it's small.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 9,
+        "columns": 9,
+        "symbol": "circle.fill",
+        "groups": [
+          {
+            "count": 4,
+            "color": "topic",
+            "label": "about 4 (recent estimate)"
+          },
+          {
+            "count": 3,
+            "color": "topicSoft",
+            "label": "up to 7 (Miller)"
+          },
+          {
+            "count": 2,
+            "color": "muted",
+            "label": "up to 9"
+          }
+        ],
+        "accessibilityLabel": "Nine dots in a row. Four are highlighted as the recent estimate, three more reach Miller's seven, and two more reach nine."
+      }
+    },
+    {
+      "id": "chunking",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Chunking: cheating the limit",
+      "body": "Ten loose digits are too many to hold. Group them into three familiar chunks, like a phone number, and they fit easily. You're still holding about three things, just bigger ones.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.7,
+        "items": [
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.22,
+            "text": "5205550467",
+            "textSize": "title",
+            "step": 1,
+            "w": 0.9
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.5,
+                0.36
+              ],
+              [
+                0.5,
+                0.5
+              ]
+            ],
+            "arrow": true,
+            "stroke": "muted",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.08,
+            "y": 0.6,
+            "w": 0.24,
+            "h": 0.24,
+            "corner": 0.03,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.2,
+            "y": 0.72,
+            "text": "520",
+            "textSize": "title",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.38,
+            "y": 0.6,
+            "w": 0.24,
+            "h": 0.24,
+            "corner": 0.03,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.72,
+            "text": "555",
+            "textSize": "title",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.68,
+            "y": 0.6,
+            "w": 0.24,
+            "h": 0.24,
+            "corner": 0.03,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.8,
+            "y": 0.72,
+            "text": "0467",
+            "textSize": "title",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Ten separate digits on top. An arrow points down to the same digits grouped into three boxes: 520, 555 and 0467."
+      }
+    },
+    {
+      "id": "kinds",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Two kinds of long-term memory",
+      "columns": [
+        {
+          "title": "Explicit",
+          "symbol": "text.bubble"
+        },
+        {
+          "title": "Implicit",
+          "symbol": "figure.walk"
+        }
+      ],
+      "rows": [
+        {
+          "label": "What it is",
+          "values": [
+            "Memories you deliberately bring to mind and can describe",
+            "Memories that shape behavior without conscious recall"
+          ]
+        },
+        {
+          "label": "Kinds",
+          "values": [
+            "**Episodic** (events you lived) and **semantic** (facts and knowledge)",
+            "**Procedural** (skills), **priming**, and conditioned emotional responses"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "Your last birthday; the capital of France",
+            "Riding a bike; feeling uneasy at a dentist's smell"
+          ]
+        }
+      ],
+      "takeaway": "Much of what you remember, you never \"remember\" at all: it shows up in what you can do."
+    },
+    {
+      "id": "hippocampus",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Where memories get filed",
+      "body": "The **hippocampus**, deep in the temporal lobe, plays a part in **consolidation**: turning new experiences into lasting memories. The patient known as H.M. had both hippocampi removed in surgery. Afterwards he could no longer form new long-term memories, a condition called **anterograde amnesia**.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.5,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.48,
+                0.6
+              ],
+              [
+                0.58,
+                0.6
+              ],
+              [
+                0.57,
+                0.9
+              ],
+              [
+                0.5,
+                0.9
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.6,
+                0.6
+              ],
+              [
+                0.76,
+                0.58
+              ],
+              [
+                0.87,
+                0.64
+              ],
+              [
+                0.84,
+                0.77
+              ],
+              [
+                0.7,
+                0.8
+              ],
+              [
+                0.6,
+                0.72
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.1,
+                0.5
+              ],
+              [
+                0.12,
+                0.34
+              ],
+              [
+                0.2,
+                0.2
+              ],
+              [
+                0.33,
+                0.11
+              ],
+              [
+                0.48,
+                0.08
+              ],
+              [
+                0.63,
+                0.1
+              ],
+              [
+                0.76,
+                0.17
+              ],
+              [
+                0.86,
+                0.29
+              ],
+              [
+                0.9,
+                0.43
+              ],
+              [
+                0.87,
+                0.56
+              ],
+              [
+                0.79,
+                0.64
+              ],
+              [
+                0.66,
+                0.68
+              ],
+              [
+                0.52,
+                0.68
+              ],
+              [
+                0.4,
+                0.7
+              ],
+              [
+                0.28,
+                0.68
+              ],
+              [
+                0.17,
+                0.62
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.42,
+                0.38
+              ],
+              [
+                0.56,
+                0.33
+              ]
+            ],
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.62,
+                0.22
+              ],
+              [
+                0.66,
+                0.4
+              ],
+              [
+                0.78,
+                0.45
+              ]
+            ],
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.47,
+            "y": 0.55,
+            "r": 0.045,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.43,
+                0.59
+              ],
+              [
+                0.25,
+                0.84
+              ]
+            ],
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.2,
+            "y": 0.91,
+            "text": "hippocampus",
+            "textSize": "body",
+            "w": 0.4,
+            "fill": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.2,
+            "y": 0.1,
+            "text": "front",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 1
+          }
+        ],
+        "accessibilityLabel": "A side view of a brain, front to the left, with the cerebellum and brainstem at the back. A highlighted spot deep inside is labeled hippocampus."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "You remember a phone number long enough to dial it, then it's gone. Which store held it?",
+          "choices": [
+            "Short-term memory",
+            "Sensory memory",
+            "Long-term memory",
+            "Procedural memory"
+          ],
+          "answer": 0,
+          "explanation": "Short-term memory holds information you're actively using for about 15 to 30 seconds. Without rehearsal, it fades."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Knowing how to ride a bike is an example of explicit memory.",
+          "answer": false,
+          "explanation": "It's implicit, specifically procedural memory: a skill you perform without consciously recalling the steps."
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Three ways to get it back",
+      "body": "**Recall** is pulling information out with no cues, like a fill-in-the-blank test. **Recognition** is identifying something when you see it again, like a multiple-choice test. **Relearning** is learning something a second time, which goes faster than the first. Recognition is usually easier than recall.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "rc",
+            "label": "Recall",
+            "detail": "no cues",
+            "symbol": "pencil",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "rg",
+            "label": "Recognition",
+            "detail": "pick it out",
+            "symbol": "checklist",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "rl",
+            "label": "Relearning",
+            "detail": "faster the 2nd time",
+            "symbol": "arrow.triangle.2.circlepath",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three ways of retrieving a memory: recall without cues, recognition, and relearning."
+      }
+    },
+    {
+      "id": "forgetting",
+      "type": "chart",
+      "sourceRefs": [
+        "s3"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "The forgetting curve",
+      "xLabel": "Time since learning",
+      "yLabel": "Original effort saved when relearning",
+      "unit": "%",
+      "series": [
+        {
+          "name": "Saved",
+          "points": [
+            {
+              "x": "1 hour",
+              "y": 50
+            },
+            {
+              "x": "1 day",
+              "y": 33
+            },
+            {
+              "x": "6 days",
+              "y": 25
+            },
+            {
+              "x": "1 month",
+              "y": 20
+            }
+          ]
+        }
+      ],
+      "dataNote": "Rounded from the fractions Hermann Ebbinghaus states in Memory (1885), ch. 7 §29: about one half, one third, one fourth and one fifth.",
+      "caption": "Ebbinghaus memorized lists of nonsense syllables and measured how much work it took to relearn them later. Forgetting was fastest at first, then slowed down."
+    },
+    {
+      "id": "ebbinghaus-quote",
+      "type": "quote",
+      "sourceRefs": [
+        "s3"
+      ],
+      "text": "After 24 hours about one third was always remembered; after 6 days about one fourth, and after a whole month fully one fifth of the first work persisted in effect.",
+      "speaker": "Hermann Ebbinghaus",
+      "work": "Memory: A Contribution to Experimental Psychology",
+      "year": "1885",
+      "translator": "Henry A. Ruger and Clara E. Bussenius (1913)",
+      "publicDomain": true
+    },
+    {
+      "id": "reconstructive",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Memory rebuilds, it doesn't replay",
+      "body": "In 1974, Elizabeth Loftus and John Palmer showed students film of a car crash, then asked how fast the cars were going when they \"smashed\" or \"contacted\" each other. \"Smashed\" produced faster estimates. Later, the \"smashed\" group was more than twice as likely to remember broken glass. None was shown.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "f",
+            "label": "Watch a crash",
+            "symbol": "photo",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "q",
+            "label": "\"…when they **smashed**?\"",
+            "detail": "one word changes",
+            "symbol": "text.bubble",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "m",
+            "label": "\"I saw broken glass\"",
+            "detail": "there was none",
+            "symbol": "exclamationmark.triangle",
+            "style": "outline",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "f",
+            "to": "q",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "q",
+            "to": "m",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A flow: watching a crash, then a question using the word smashed, then a false memory of broken glass that was never shown."
+      }
+    },
+    {
+      "id": "testing-effect",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "checkmark.circle",
+      "statement": "Testing yourself beats rereading.",
+      "body": "Pulling information out of memory strengthens it more than looking at it again. Roediger and Karpicke (2006) had students either restudy a prose passage or take a recall test on it. A week later, the tested group remembered **56%** of it and the restudy group **42%**."
+    },
+    {
+      "id": "testing-chart",
+      "type": "chart",
+      "sourceRefs": [
+        "s2"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "Restudy wins today, testing wins next week",
+      "xLabel": "Final test given after",
+      "yLabel": "Passage recalled",
+      "unit": "%",
+      "series": [
+        {
+          "name": "Restudied",
+          "points": [
+            {
+              "x": "5 minutes",
+              "y": 81
+            },
+            {
+              "x": "2 days",
+              "y": 54
+            },
+            {
+              "x": "1 week",
+              "y": 42
+            }
+          ]
+        },
+        {
+          "name": "Tested",
+          "points": [
+            {
+              "x": "5 minutes",
+              "y": 75
+            },
+            {
+              "x": "2 days",
+              "y": 68
+            },
+            {
+              "x": "1 week",
+              "y": 56
+            }
+          ]
+        }
+      ],
+      "dataNote": "Experiment 1 of Roediger & Karpicke (2006), proportion of idea units recalled.",
+      "caption": "Restudying looked better on a test five minutes later. After two days and a week, the students who had practiced recalling were well ahead."
+    },
+    {
+      "id": "spacing",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Cramming vs spacing",
+      "columns": [
+        {
+          "title": "Massed (cramming)",
+          "symbol": "flame"
+        },
+        {
+          "title": "Distributed (spaced)",
+          "symbol": "calendar"
+        }
+      ],
+      "rows": [
+        {
+          "label": "How",
+          "values": [
+            "One long session right before the test",
+            "Short sessions spread across days"
+          ]
+        },
+        {
+          "label": "Feels",
+          "values": [
+            "Productive: it's all fresh",
+            "Harder: you've half-forgotten each time"
+          ]
+        },
+        {
+          "label": "Lasts",
+          "values": [
+            "Fades quickly after the test",
+            "Holds up longer, which is why textbooks recommend it"
+          ]
+        }
+      ],
+      "takeaway": "The effort of retrieving something you've partly forgotten is part of what makes it stick."
+    },
+    {
+      "id": "this-app",
+      "type": "steps",
+      "style": "cycle",
+      "sourceRefs": [
+        "s2"
+      ],
+      "computed": "The box intervals are this app's own review settings, not research findings.",
+      "heading": "Real example: how this app's review works",
+      "steps": [
+        {
+          "title": "You answer a check",
+          "body": "Retrieval practice, not rereading.",
+          "symbol": "questionmark.circle"
+        },
+        {
+          "title": "It becomes a card",
+          "body": "Right answers start in box 2; misses in box 1.",
+          "symbol": "archivebox"
+        },
+        {
+          "title": "It waits",
+          "body": "Box 1 comes back in 1 day, then 3, 7, 14 and 30 days.",
+          "symbol": "calendar"
+        },
+        {
+          "title": "You retrieve again",
+          "body": "Right moves it up a box. Wrong sends it back to box 1.",
+          "symbol": "arrow.triangle.2.circlepath"
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "You have a test in one week. Which plan does the research favor?",
+          "choices": [
+            "Test yourself on the material, spread over several days",
+            "Reread your notes several times the night before",
+            "Highlight the textbook carefully once",
+            "Reread everything now, then rest"
+          ],
+          "answer": 0,
+          "explanation": "Retrieval practice and spacing both improve long-term retention. Rereading feels productive but fades faster."
+        },
+        {
+          "id": "c2q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "In the Loftus and Palmer study, people who heard \"smashed\" were more likely to remember broken glass that wasn't there.",
+          "answer": true,
+          "explanation": "The wording of a question changed the memory itself. Memory is rebuilt each time, and new information can slip in."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why it matters",
+      "body": "How you study decides what you'll still know next month. Eyewitness memories can be reshaped by a single leading question, which matters in courtrooms. And knowing that memory is reconstructive is a good reason for humility when you're sure you remember something exactly.",
+      "visual": {
+        "kind": "symbol",
+        "name": "brain.head.profile",
+        "caption": "Memory is rebuilt, not replayed",
+        "accessibilityLabel": "A head in profile with a brain, standing for memory."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Memory means encoding, storing and retrieving; short-term memory is brief and holds only a few items.",
+        "Forgetting is fast at first, and memories are rebuilt each time, so wording and later information can change them.",
+        "Testing yourself and spacing practice out beat rereading and cramming for anything you want to keep."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Turning 5205550467 into 520-555-0467 to remember it is called…",
+      "choices": [
+        "Chunking",
+        "Priming",
+        "Consolidation",
+        "Relearning"
+      ],
+      "answer": 0,
+      "explanation": "Chunking groups items into fewer, bigger units, so they fit in limited short-term memory."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "After surgery removed both of his hippocampi, H.M. could not…",
+      "choices": [
+        "Form new long-term memories",
+        "Remember anything from childhood",
+        "Speak or understand language",
+        "Learn to recognize faces he already knew"
+      ],
+      "answer": 0,
+      "explanation": "He had anterograde amnesia: new experiences no longer became lasting memories. The hippocampus plays a part in consolidation."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "Ebbinghaus found that forgetting happens at a steady rate: the same amount each day.",
+      "answer": false,
+      "explanation": "Forgetting was fastest at first, about half within an hour by his savings measure, and then slowed down."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "In Roediger and Karpicke's study, when did restudying beat testing?",
+      "choices": [
+        "On a test five minutes later",
+        "On a test one week later",
+        "On a test two days later",
+        "Never"
+      ],
+      "answer": 0,
+      "explanation": "Restudying won at five minutes (81% vs 75%), but testing won at two days and at one week (56% vs 42%)."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "A multiple-choice question mainly tests which kind of retrieval?",
+      "choices": [
+        "Recognition",
+        "Recall",
+        "Relearning",
+        "Encoding"
+      ],
+      "answer": 0,
+      "explanation": "You identify the right answer when you see it. A fill-in-the-blank question would test recall."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Psychology 2e",
+      "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "Ch. 8, Memory (§8.1–8.4)",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-introduction",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "journal",
+      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+      "authors": "Roediger, H. L., & Karpicke, J. D.",
+      "publisher": "Psychological Science 17(3)",
+      "year": "2006",
+      "locator": "pp. 249–255, Experiment 1",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "title": "Memory: A Contribution to Experimental Psychology",
+      "authors": "Ebbinghaus, H. (trans. H. A. Ruger & C. E. Bussenius)",
+      "publisher": "Teachers College, Columbia University (1913); Classics in the History of Psychology",
+      "year": "1885",
+      "locator": "Ch. 7, §29",
+      "url": "https://psychclassics.yorku.ca/Ebbinghaus/memory7.htm",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Stages, store durations, Miller and Cowan capacities, chunking example, memory types, H.M., recall/recognition/relearning, Loftus & Palmer and spacing advice checked against OpenStax §8.1–8.4. Ebbinghaus quote and fractions checked verbatim against ch. 7 §29 of the 1913 translation. Roediger & Karpicke percentages checked against the paper's Experiment 1 results. The penny study's original figures were not available, so the hook uses OpenStax's wording only."
+  }
+}

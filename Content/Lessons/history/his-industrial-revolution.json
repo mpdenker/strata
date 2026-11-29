@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "id": "his-industrial-revolution",
+  "topic": "history",
+  "order": 4,
+  "title": "The Industrial Revolution",
+  "goal": "Explain how steam, factories and railways changed work and life, why Britain went first, and the mixed results.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s3"
+      ],
+      "computed": "31,946 ÷ 2,412 ≈ 13.2, using Maddison Project GDP per person for the United Kingdom in 1700 and 2000.",
+      "headline": "For most of history, the average person barely got richer.",
+      "body": "In Britain, output per person grew only about 12% between 1700 and 1750. Then something changed. By 2000 it was about thirteen times its 1700 level.",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 13,
+        "suffix": "×",
+        "label": "UK output per person, 2000 vs 1700",
+        "countUp": true,
+        "dataKind": "computed",
+        "dataNote": "31,946 ÷ 2,412 (2011 international dollars, Maddison Project Database 2023).",
+        "accessibilityLabel": "Thirteen times: United Kingdom output per person in 2000 compared with 1700."
+      }
+    },
+    {
+      "id": "growth-chart",
+      "type": "chart",
+      "sourceRefs": [
+        "s3"
+      ],
+      "chartKind": "line",
+      "dataKind": "sourced",
+      "heading": "The hockey stick",
+      "xLabel": "Year",
+      "yLabel": "GDP per person (2011 int'l $)",
+      "series": [
+        {
+          "name": "United Kingdom",
+          "points": [
+            {
+              "x": 1700,
+              "y": 2412
+            },
+            {
+              "x": 1750,
+              "y": 2702
+            },
+            {
+              "x": 1820,
+              "y": 3306
+            },
+            {
+              "x": 1900,
+              "y": 7594
+            },
+            {
+              "x": 2000,
+              "y": 31946
+            }
+          ]
+        },
+        {
+          "name": "World",
+          "points": [
+            {
+              "x": 1820,
+              "y": 1128
+            },
+            {
+              "x": 1900,
+              "y": 2265
+            },
+            {
+              "x": 2000,
+              "y": 9904
+            }
+          ]
+        }
+      ],
+      "dataNote": "Maddison Project Database 2023 (Bolt & van Zanden), via Our World in Data. Values before 1820 are rough historical estimates.",
+      "caption": "After centuries of near-flat living standards, Britain's output per person took off, and the rest of the world followed later."
+    },
+    {
+      "id": "why-britain",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Historians disagree about why Europe, and Britain first, pulled ahead of the rest of the world (the \"Great Divergence\"), and about how much each factor mattered, including the role of profits from slavery and colonies."
+      },
+      "heading": "Why Britain first?",
+      "body": "Several advantages lined up. Britain had been through an agricultural revolution beginning in the mid-1600s. Profits from colonies, including sugar plantations worked by enslaved people, provided capital to invest. Colonies also supplied raw materials and markets, and Britain had abundant coal.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Agricultural revolution",
+            "symbol": "leaf",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "c",
+            "label": "Capital",
+            "detail": "including plantation profits",
+            "symbol": "banknote",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "m",
+            "label": "Colonial markets and materials",
+            "symbol": "globe",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "k",
+            "label": "Coal",
+            "symbol": "flame",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four advantages in a grid: an agricultural revolution, capital, colonial markets and materials, and coal."
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "A century and a half of change",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1698",
+          "sortKey": 1698,
+          "title": "Savery's steam pump",
+          "detail": "pumping water out of mines"
+        },
+        {
+          "date": "1776",
+          "sortKey": 1776,
+          "title": "Watt's engines in factories"
+        },
+        {
+          "date": "1807",
+          "sortKey": 1807,
+          "title": "Fulton's steamboat"
+        },
+        {
+          "date": "1812",
+          "sortKey": 1812,
+          "title": "First successful steam locomotive line"
+        },
+        {
+          "date": "1833",
+          "sortKey": 1833,
+          "title": "Factory Act",
+          "detail": "limits on child labor"
+        },
+        {
+          "date": "1850s",
+          "sortKey": 1855,
+          "title": "Bessemer process",
+          "detail": "cheap steel"
+        },
+        {
+          "date": "1882",
+          "sortKey": 1882,
+          "title": "First hydroelectric plant"
+        },
+        {
+          "date": "1886",
+          "sortKey": 1886,
+          "title": "Benz patents his automobile"
+        }
+      ]
+    },
+    {
+      "id": "steam",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "How steam does work",
+      "steps": [
+        {
+          "title": "Burn coal",
+          "body": "Chemical energy becomes heat.",
+          "symbol": "flame"
+        },
+        {
+          "title": "Boil water",
+          "body": "Water turns to steam, which takes up far more space.",
+          "symbol": "cloud"
+        },
+        {
+          "title": "Push a piston",
+          "body": "The expanding steam drives a piston.",
+          "symbol": "arrow.right.circle"
+        },
+        {
+          "title": "Do work",
+          "body": "Pump mines, spin machines, turn wheels. James Watt's improved engines were powering British factories by 1776.",
+          "symbol": "gearshape"
+        }
+      ]
+    },
+    {
+      "id": "factory",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The factory",
+      "body": "Before, much spinning and weaving happened in homes. Factories gathered workers in one place around machines that set the pace. The work was largely unskilled. Nineteenth-century workers commonly labored ten to twelve hours a day, six days a week.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "h",
+            "label": "Cottage work",
+            "detail": "at home, own pace",
+            "symbol": "house",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "f",
+            "label": "Factory",
+            "detail": "machines set the pace",
+            "symbol": "building.2",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "w",
+            "label": "10–12 hours a day",
+            "detail": "six days a week",
+            "symbol": "timer",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "h",
+            "to": "f",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "f",
+            "to": "w",
+            "style": "line",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Work moved from cottages to factories, where machines set the pace and shifts ran ten to twelve hours a day."
+      }
+    },
+    {
+      "id": "smith",
+      "type": "quote",
+      "sourceRefs": [
+        "s2"
+      ],
+      "text": "Those ten persons, therefore, could make among them upwards of forty-eight thousand pins in a day.",
+      "speaker": "Adam Smith",
+      "work": "The Wealth of Nations, Book I, ch. 1",
+      "year": "1776",
+      "publicDomain": true
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What does a steam engine fundamentally do?",
+          "choices": [
+            "Turns heat into motion, using expanding steam to push a piston",
+            "Turns motion into heat",
+            "Stores electricity",
+            "Pumps air into a furnace"
+          ],
+          "answer": 0,
+          "explanation": "Burning fuel boils water; the expanding steam drives a piston, which can pump, spin or pull."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Historians agree on a single main reason why Britain industrialized first.",
+          "answer": false,
+          "explanation": "They disagree about the causes of the \"Great Divergence\" and how much each factor mattered."
+        }
+      ]
+    },
+    {
+      "id": "city-air",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Life in the industrial city",
+      "body": "By the middle of the 1800s, more British people lived in cities and towns than in the countryside. Crowded cities struggled with waste and disease. Coal smoke filled the air: about a third of child deaths in nineteenth-century England were attributed to respiratory illness.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 30,
+        "columns": 10,
+        "symbol": "person.fill",
+        "groups": [
+          {
+            "count": 10,
+            "color": "topic",
+            "label": "about one in three child deaths: respiratory illness"
+          },
+          {
+            "count": 20,
+            "color": "muted",
+            "label": "other causes"
+          }
+        ],
+        "accessibilityLabel": "Thirty figures, ten highlighted: about one in three child deaths in nineteenth-century England were attributed to respiratory illness."
+      }
+    },
+    {
+      "id": "reforms",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Reining in child labor",
+      "steps": [
+        {
+          "title": "1819",
+          "body": "Factory Act limits children's work to twelve hours a day.",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "1833",
+          "body": "Children under nine banned from textile factories; under-fourteens limited to eight hours, plus two hours of school.",
+          "symbol": "graduationcap"
+        },
+        {
+          "title": "1891",
+          "body": "Britain sets eleven as the minimum age for factory work.",
+          "symbol": "checkmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "costs-gains",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Gains and costs",
+      "columns": [
+        {
+          "title": "Gains",
+          "symbol": "arrow.up.circle"
+        },
+        {
+          "title": "Costs",
+          "symbol": "arrow.down.circle"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Money",
+          "values": [
+            "By the end of the 1800s, real wages had risen enough for most people to buy consumer goods",
+            "Early factory work was long, dangerous and poorly paid"
+          ]
+        },
+        {
+          "label": "Health",
+          "values": [
+            "Eventually: sewers, clean water, vaccines",
+            "Crowding, cholera outbreaks, smoky air"
+          ]
+        },
+        {
+          "label": "Cities",
+          "values": [
+            "New jobs and opportunities",
+            "By 1858, waste had piled six feet high along the Thames"
+          ]
+        }
+      ],
+      "takeaway": "The benefits arrived over generations; many of the costs were paid by the first ones."
+    },
+    {
+      "id": "spread",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Industry spreads",
+      "body": "Britain was followed by the United States, France and Belgium, and in the first half of the 1800s by Germany. Canada began industrializing in the 1850s; Russia linked Moscow and St. Petersburg by rail by 1851; Japan, after 1868, modernized fast, finishing its first rail line by 1872; Italy industrialized from the 1890s.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "rect",
+            "x": 0.02,
+            "y": 0.05,
+            "w": 0.96,
+            "h": 0.9,
+            "corner": 0.03,
+            "fill": "paper",
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.45,
+            "y": 0.3,
+            "r": 0.032,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.45,
+            "y": 0.18,
+            "text": "Britain",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.52,
+            "y": 0.47,
+            "r": 0.024,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.66,
+            "y": 0.47,
+            "text": "Belgium, France, Germany",
+            "textSize": "caption",
+            "w": 0.22,
+            "step": 2
+          },
+          {
+            "shape": "circle",
+            "x": 0.2,
+            "y": 0.42,
+            "r": 0.024,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.2,
+            "y": 0.54,
+            "text": "United States",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 2
+          },
+          {
+            "shape": "circle",
+            "x": 0.18,
+            "y": 0.24,
+            "r": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.18,
+            "y": 0.13,
+            "text": "Canada",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 3
+          },
+          {
+            "shape": "circle",
+            "x": 0.7,
+            "y": 0.28,
+            "r": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.7,
+            "y": 0.17,
+            "text": "Russia",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 3
+          },
+          {
+            "shape": "circle",
+            "x": 0.48,
+            "y": 0.7,
+            "r": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.48,
+            "y": 0.81,
+            "text": "Italy",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 3
+          },
+          {
+            "shape": "circle",
+            "x": 0.88,
+            "y": 0.44,
+            "r": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.84,
+            "y": 0.33,
+            "text": "Japan",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A schematic world map: Britain first, then Belgium, France, Germany and the United States, then Canada, Russia, Italy and Japan. Positions are approximate."
+      }
+    },
+    {
+      "id": "second-wave",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The second wave",
+      "body": "From the mid-1800s into the early 1900s, a Second Industrial Revolution ran on new technologies: cheap steel from the Bessemer process (1850s), electricity (the first hydroelectric plant opened in 1882; Charles Parsons' steam turbine followed in 1884), synthetic chemicals such as aniline dyes, and the gasoline automobile, patented by Karl Benz in 1886.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Steel",
+            "symbol": "hammer",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "e",
+            "label": "Electricity",
+            "symbol": "bolt",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Chemicals",
+            "symbol": "testtube.2",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "a",
+            "label": "Automobiles",
+            "symbol": "car",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four technologies of the second wave: steel, electricity, chemicals and automobiles."
+      }
+    },
+    {
+      "id": "smoke",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The environmental bill",
+      "body": "Coal smoke plagued industrial cities as they grew, and factories released new pollutants. From the 1860s, governments began to respond: Britain's Alkali Act of 1863 targeted hydrogen chloride emissions, and American cities such as Chicago, Pittsburgh and Cincinnati passed ordinances to limit smoke.",
+      "visual": {
+        "kind": "symbol",
+        "name": "smoke",
+        "caption": "Coal powered the age, and filled the air",
+        "accessibilityLabel": "A cloud of smoke."
+      }
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What did Britain's Factory Act of 1833 do?",
+          "choices": [
+            "Banned children under nine from textile factories",
+            "Banned all child labor",
+            "Set an eight-hour day for adults",
+            "Created the first trade unions"
+          ],
+          "answer": 0,
+          "explanation": "It barred under-nines from textile factories and limited under-fourteens to eight hours, with two hours of schooling."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Which technology belongs to the Second Industrial Revolution?",
+          "choices": [
+            "Cheap steel from the Bessemer process",
+            "Savery's steam pump",
+            "The cottage spinning wheel",
+            "The water mill"
+          ],
+          "answer": 0,
+          "explanation": "Steel, electricity, chemicals and the automobile defined the second wave, from the mid-1800s on."
+        }
+      ]
+    },
+    {
+      "id": "pins",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s2"
+      ],
+      "computed": "48,000 pins ÷ 10 workers = 4,800 pins per worker per day.",
+      "heading": "Real example: Smith's pin factory",
+      "steps": [
+        {
+          "title": "One worker, every step",
+          "body": "Working alone, Smith wrote, a worker could make perhaps not one pin a day, and certainly not twenty.",
+          "symbol": "person"
+        },
+        {
+          "title": "Split the job",
+          "body": "Pin-making was divided into about eighteen distinct operations: drawing the wire, straightening, cutting, pointing, grinding the head…",
+          "symbol": "list.bullet"
+        },
+        {
+          "title": "Specialize",
+          "body": "Each worker repeats one or two steps and gets fast at them.",
+          "symbol": "person.3"
+        },
+        {
+          "title": "The result",
+          "body": "Ten workers made upwards of 48,000 pins a day: about 4,800 each.",
+          "symbol": "chart.line.uptrend.xyaxis"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Why it matters",
+      "body": "The world you live in, with its cities, jobs, cheap goods, long lives and smoke-filled skies, starts here. So do today's big questions: how to share the gains of new technology, and how to pay its environmental bill.",
+      "visual": {
+        "kind": "symbol",
+        "name": "gearshape",
+        "caption": "The modern world starts here",
+        "accessibilityLabel": "A gear, standing for industry."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Industrialization began in Britain, helped by farming gains, capital (including from slavery-based plantations), colonies and coal.",
+        "Steam power, factories and railways transformed work: higher output per person, but long hours, child labor and polluted cities.",
+        "Reforms followed slowly, industry spread worldwide, and a second wave brought steel, electricity, chemicals and cars."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "About how much did UK output per person grow between 1700 and 2000?",
+      "choices": [
+        "About thirteen times",
+        "About twice",
+        "About 12%",
+        "It stayed the same"
+      ],
+      "answer": 0,
+      "explanation": "From about 2,412 to 31,946 (2011 international dollars), according to the Maddison Project."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "What was Adam Smith's point about the pin factory?",
+      "choices": [
+        "Dividing work into specialized steps multiplies output",
+        "Machines replace all workers",
+        "Pins were too expensive",
+        "Factories should be small"
+      ],
+      "answer": 0,
+      "explanation": "Ten specialized workers made upwards of 48,000 pins a day; alone, each might not make twenty."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Nineteenth-century factory workers commonly worked ten to twelve hours a day, six days a week.",
+      "answer": true,
+      "explanation": "Long shifts were standard, which is why hour limits became a focus of reform."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which of these was a source of capital for British industry?",
+      "choices": [
+        "Profits from sugar plantations worked by enslaved people",
+        "Loans from Japan",
+        "Gold from Australia in the 1600s",
+        "Oil exports"
+      ],
+      "answer": 0,
+      "explanation": "Plantation profits were often invested in capitalist enterprises, including factories."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "By the middle of the 1800s, where did most British people live?",
+      "choices": [
+        "In cities and towns",
+        "On farms",
+        "In factory dormitories",
+        "Abroad in the colonies"
+      ],
+      "answer": 0,
+      "explanation": "By mid-century more British people lived in cities and towns than in rural areas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "World History, Volume 2: from 1400",
+      "authors": "Kordas, A. M., Lynch, R. J., Nelson, B., & Tatlock, J.",
+      "publisher": "OpenStax",
+      "year": "2022",
+      "locator": "§6.3, 9.1, 10.1, 10.2, 10.5",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/6-3-capitalism-and-the-first-industrial-revolution",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "primary",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "authors": "Smith, A.",
+      "publisher": "Wikisource",
+      "year": "1776",
+      "locator": "Book I, ch. 1",
+      "url": "https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_I/Chapter_1",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "organization",
+      "title": "GDP per capita (Maddison Project Database 2023)",
+      "authors": "Bolt, J., & van Zanden, J. L.; Our World in Data",
+      "publisher": "Groningen Growth and Development Centre; Our World in Data",
+      "year": "2024",
+      "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Agricultural revolution (mid-1600s), plantation profits as capital, colonies, coal, 'Historians disagree' (Great Divergence), Savery 1698, Watt engines by 1776, Fulton 1807, the 1812 locomotive line, steam engine mechanism, factory system, 10–12 hour days, Factory Acts (1819, 1833, 1891), urban majority by mid-century, one-third of child deaths respiratory, Thames 1858, real wages by century's end, spread of industry (US, France, Belgium, Germany, Canada 1850s, Russia 1851, Japan 1868/1872, Italy 1890s), Bessemer 1850s, hydro 1882, Parsons 1884, aniline dyes, Benz 1886, Alkali Act 1863 and U.S. smoke ordinances checked against OpenStax WH2 §6.3, 9.1, 10.1, 10.2, 10.5. Smith quote and eighteen operations checked against Wikisource. GDP values checked against the OWID Maddison CSV. Dropped: Newcomen, Arkwright, Hargreaves, the 1825/1830 railways, Engels, CO₂ (not in these sources)."
+  }
+}

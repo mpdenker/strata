@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": 1,
+  "id": "sci-evolution-and-genetics",
+  "topic": "science",
+  "order": 2,
+  "title": "Evolution & Genetics",
+  "goal": "Understand natural selection, how DNA carries inherited information, and how the two fit together.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s4"
+      ],
+      "headline": "Evolution is happening in hospitals right now.",
+      "body": "When antibiotics are used, most of the bacteria they target die. But any that happen to resist the drug survive, multiply and spread. Within a short time, an infection that once responded to treatment may no longer do so. That's natural selection, fast enough to watch.",
+      "visual": {
+        "kind": "symbol",
+        "name": "allergens",
+        "caption": "Selection in real time",
+        "accessibilityLabel": "A flask, standing for bacteria growing in a lab."
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1",
+        "s2"
+      ],
+      "heading": "From pea plants to the genome",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1856",
+          "sortKey": 1856,
+          "title": "Mendel starts his experiments",
+          "detail": "eventually settling on pea plants"
+        },
+        {
+          "date": "1858",
+          "sortKey": 1858,
+          "title": "Darwin and Wallace",
+          "detail": "present natural selection to the Linnean Society"
+        },
+        {
+          "date": "1859",
+          "sortKey": 1859,
+          "title": "On the Origin of Species"
+        },
+        {
+          "date": "1865–66",
+          "sortKey": 1865,
+          "title": "Mendel presents and publishes",
+          "detail": "results from nearly 30,000 pea plants"
+        },
+        {
+          "date": "1900",
+          "sortKey": 1900,
+          "title": "Mendel rediscovered"
+        },
+        {
+          "date": "1962",
+          "sortKey": 1962,
+          "title": "Nobel Prize for DNA's structure",
+          "detail": "Watson, Crick and Wilkins; built on Rosalind Franklin's data"
+        },
+        {
+          "date": "2003",
+          "sortKey": 2003,
+          "title": "Human Genome Project",
+          "detail": "an essentially complete sequence, after 13 years"
+        },
+        {
+          "date": "2022",
+          "sortKey": 2022,
+          "title": "Gap-free human genome",
+          "detail": "the remaining gaps filled"
+        }
+      ]
+    },
+    {
+      "id": "selection",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Natural selection in three principles",
+      "steps": [
+        {
+          "title": "Traits are inherited",
+          "body": "Offspring tend to resemble their parents.",
+          "symbol": "person.2"
+        },
+        {
+          "title": "More are born than can survive",
+          "body": "So individuals compete for limited resources.",
+          "symbol": "person.3"
+        },
+        {
+          "title": "Offspring vary",
+          "body": "And those variations are inherited.",
+          "symbol": "sparkles"
+        },
+        {
+          "title": "So…",
+          "body": "Individuals whose inherited traits suit the environment better tend to leave more offspring, and those traits become more common.",
+          "symbol": "arrow.up.circle"
+        }
+      ]
+    },
+    {
+      "id": "spread",
+      "type": "chart",
+      "sourceRefs": [
+        "s1"
+      ],
+      "chartKind": "line",
+      "dataKind": "illustrative",
+      "heading": "A helpful variant spreads",
+      "xLabel": "Generation",
+      "yLabel": "Share of population with the variant",
+      "unit": "%",
+      "series": [
+        {
+          "name": "With the variant",
+          "points": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 20,
+              "y": 9
+            },
+            {
+              "x": 30,
+              "y": 25
+            },
+            {
+              "x": 40,
+              "y": 52
+            },
+            {
+              "x": 50,
+              "y": 77
+            },
+            {
+              "x": 60,
+              "y": 91
+            },
+            {
+              "x": 70,
+              "y": 97
+            }
+          ]
+        }
+      ],
+      "dataNote": "Shape only, numbers made up: a variant with a reproductive advantage starts rare, spreads slowly, then quickly, then levels off.",
+      "caption": "Selection acts on populations over generations. No individual changes; the mix of individuals does."
+    },
+    {
+      "id": "darwin",
+      "type": "quote",
+      "sourceRefs": [
+        "s3"
+      ],
+      "text": "There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.",
+      "speaker": "Charles Darwin",
+      "work": "On the Origin of Species",
+      "year": "1859",
+      "publicDomain": true
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Which of these is NOT needed for natural selection?",
+          "choices": [
+            "Individuals trying to adapt",
+            "Variation among individuals",
+            "Traits that are inherited",
+            "More offspring than can survive"
+          ],
+          "answer": 0,
+          "explanation": "Selection needs inherited variation and competition. Nobody has to try: individuals that happen to fit better simply leave more offspring."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Darwin and Wallace presented their ideas on natural selection in 1858, a year before Origin of Species.",
+          "answer": true,
+          "explanation": "Their papers were presented to the Linnean Society in London in 1858; Darwin's book followed in 1859."
+        }
+      ]
+    },
+    {
+      "id": "punnett",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Mendel's peas and the Punnett square",
+      "body": "Gregor Mendel crossed pea plants and found that traits come in pairs of factors (alleles), one from each parent. Cross two plants that each carry one yellow (Y, dominant) and one green (y, recessive) allele, and the offspring come out about **3 yellow : 1 green**.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.2,
+        "items": [
+          {
+            "shape": "text",
+            "x": 0.45,
+            "y": 0.08,
+            "text": "Y",
+            "textSize": "title",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.75,
+            "y": 0.08,
+            "text": "y",
+            "textSize": "title",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.12,
+            "y": 0.35,
+            "text": "Y",
+            "textSize": "title",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.12,
+            "y": 0.75,
+            "text": "y",
+            "textSize": "title",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.3,
+            "h": 0.36,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.45,
+            "y": 0.36,
+            "text": "YY",
+            "textSize": "headline",
+            "fill": "paper",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.6,
+            "y": 0.18,
+            "w": 0.3,
+            "h": 0.36,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.75,
+            "y": 0.36,
+            "text": "Yy",
+            "textSize": "headline",
+            "fill": "paper",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.3,
+            "y": 0.54,
+            "w": 0.3,
+            "h": 0.36,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.45,
+            "y": 0.72,
+            "text": "Yy",
+            "textSize": "headline",
+            "fill": "paper",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.6,
+            "y": 0.54,
+            "w": 0.3,
+            "h": 0.36,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.75,
+            "y": 0.72,
+            "text": "yy",
+            "textSize": "headline",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A two-by-two Punnett square crossing Yy with Yy. Three squares, YY, Yy and Yy, are yellow; one square, yy, is green."
+      }
+    },
+    {
+      "id": "genotype",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The words that matter",
+      "columns": [
+        {
+          "title": "Genotype",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "Phenotype",
+          "symbol": "eye"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Means",
+          "values": [
+            "The underlying genetic makeup: which alleles you carry",
+            "The observable traits that result"
+          ]
+        },
+        {
+          "label": "Pea example",
+          "values": [
+            "YY, Yy or yy",
+            "Yellow or green"
+          ]
+        },
+        {
+          "label": "Dominant vs recessive",
+          "values": [
+            "Yy carries both alleles…",
+            "…but looks yellow, because Y is dominant over y"
+          ]
+        }
+      ],
+      "takeaway": "Different genotypes can produce the same phenotype. That's how a recessive trait can skip a generation."
+    },
+    {
+      "id": "central-dogma",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "From gene to protein",
+      "steps": [
+        {
+          "title": "DNA",
+          "body": "The gene: a sequence of bases.",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "Transcription",
+          "body": "Copied into messenger RNA (mRNA).",
+          "symbol": "doc.on.doc"
+        },
+        {
+          "title": "Translation",
+          "body": "mRNA is read to build a protein.",
+          "symbol": "gearshape"
+        },
+        {
+          "title": "Protein",
+          "body": "Does the work that shapes the trait.",
+          "symbol": "wrench"
+        }
+      ]
+    },
+    {
+      "id": "mutations",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Mutations: the raw material",
+      "body": "A **mutation** is a change to an organism's DNA, and mutations are an important source of variation. Many have no effect on fitness: they're neutral. Some are harmful. A few happen to help, and those are what selection can build on.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "m",
+            "label": "A mutation",
+            "symbol": "sparkles",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "n",
+            "label": "Neutral",
+            "detail": "no effect on fitness",
+            "symbol": "equal.circle",
+            "style": "muted",
+            "step": 2
+          },
+          {
+            "id": "h",
+            "label": "Harmful",
+            "detail": "selected against",
+            "symbol": "xmark.circle",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "b",
+            "label": "Helpful",
+            "detail": "may spread",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "m",
+            "to": "n",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "m",
+            "to": "h",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "m",
+            "to": "b",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "A mutation can be neutral, harmful or helpful."
+      }
+    },
+    {
+      "id": "other-forces",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Selection isn't the only force",
+      "body": "Populations also change through **genetic drift** (pure chance, which matters most in small populations), **gene flow** (alleles moving in and out as individuals migrate), **mutation**, and **nonrandom mating**, such as peahens choosing showy peacocks.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "d",
+            "label": "Genetic drift",
+            "detail": "chance",
+            "symbol": "dice",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "g",
+            "label": "Gene flow",
+            "detail": "migration",
+            "symbol": "arrow.left.arrow.right",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "m",
+            "label": "Mutation",
+            "detail": "new variation",
+            "symbol": "sparkles",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "n",
+            "label": "Nonrandom mating",
+            "detail": "mate choice",
+            "symbol": "heart",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four other forces of evolution in a grid: genetic drift, gene flow, mutation and nonrandom mating."
+      }
+    },
+    {
+      "id": "homology",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Evidence: the same bones, reused",
+      "body": "The bones in human, dog, bird and whale forelimbs share the same overall construction: one upper bone, two lower bones, then wrist and digit bones. They do very different jobs. The shared plan makes sense if they were inherited from a common ancestor.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 2,
+        "items": [
+          {
+            "shape": "rect",
+            "x": 0.06,
+            "y": 0.1,
+            "w": 0.06,
+            "h": 0.32,
+            "corner": 0.02,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.04,
+            "y": 0.45,
+            "w": 0.04,
+            "h": 0.25,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.1,
+            "y": 0.45,
+            "w": 0.04,
+            "h": 0.25,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.03,
+            "y": 0.73,
+            "w": 0.12,
+            "h": 0.12,
+            "corner": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.09,
+            "y": 0.94,
+            "text": "human",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.31,
+            "y": 0.1,
+            "w": 0.06,
+            "h": 0.28,
+            "corner": 0.02,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.29,
+            "y": 0.41,
+            "w": 0.04,
+            "h": 0.3,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.35,
+            "y": 0.41,
+            "w": 0.04,
+            "h": 0.3,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.29,
+            "y": 0.74,
+            "w": 0.1,
+            "h": 0.08,
+            "corner": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.34,
+            "y": 0.94,
+            "text": "dog",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.56,
+            "y": 0.1,
+            "w": 0.06,
+            "h": 0.24,
+            "corner": 0.02,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.54,
+            "y": 0.37,
+            "w": 0.04,
+            "h": 0.28,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.6,
+            "y": 0.37,
+            "w": 0.04,
+            "h": 0.28,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.555,
+            "y": 0.68,
+            "w": 0.07,
+            "h": 0.17,
+            "corner": 0.02,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.59,
+            "y": 0.94,
+            "text": "bird",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.82,
+            "y": 0.1,
+            "w": 0.07,
+            "h": 0.14,
+            "corner": 0.02,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.8,
+            "y": 0.27,
+            "w": 0.05,
+            "h": 0.14,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.86,
+            "y": 0.27,
+            "w": 0.05,
+            "h": 0.14,
+            "corner": 0.02,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.78,
+            "y": 0.44,
+            "w": 0.15,
+            "h": 0.41,
+            "corner": 0.04,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.855,
+            "y": 0.94,
+            "text": "whale",
+            "textSize": "caption",
+            "step": 1
+          }
+        ],
+        "accessibilityLabel": "Four simplified forelimbs side by side: human, dog, bird and whale. Each has one upper bone, two lower bones, then wrist and digit bones, in different proportions."
+      }
+    },
+    {
+      "id": "no-goal",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "scope",
+      "statement": "Evolution has no goal, and individuals don't evolve.",
+      "body": "Evolution isn't striving to make species faster, bigger, more complex or smarter. And when we say an organism \"evolved,\" it's shorthand for: a *population* evolved in response to a changing environment. Each individual keeps the genes it was born with."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Two Yy pea plants are crossed. About what share of the offspring will be green (yy)?",
+          "choices": [
+            "One in four",
+            "Half",
+            "None",
+            "Three in four"
+          ],
+          "answer": 0,
+          "explanation": "Only the yy square of the Punnett square is green: about 1 in 4, giving the 3:1 ratio."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "A storm wipes out most of a small island population at random, changing which alleles are common. That's…",
+          "choices": [
+            "Genetic drift",
+            "Natural selection",
+            "Gene flow",
+            "Transcription"
+          ],
+          "answer": 0,
+          "explanation": "Drift is change by chance, and it matters most in small populations. Selection would depend on which traits helped survival."
+        }
+      ]
+    },
+    {
+      "id": "resistance",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "Real example: how resistance takes over",
+      "steps": [
+        {
+          "title": "Variation",
+          "body": "In a large population of bacteria, a few happen to carry resistance.",
+          "symbol": "sparkles"
+        },
+        {
+          "title": "Antibiotic",
+          "body": "The drug kills the bacteria it can.",
+          "symbol": "pills"
+        },
+        {
+          "title": "Survivors multiply",
+          "body": "The resistant ones survive, multiply and spread.",
+          "symbol": "arrow.up.circle"
+        },
+        {
+          "title": "New normal",
+          "body": "Next time, the drug may not work. Using antibiotics only when they're needed slows this down.",
+          "symbol": "exclamationmark.triangle"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3",
+        "s1"
+      ],
+      "heading": "One family tree",
+      "body": "Darwin pictured the history of life as a branching tree. Species split from common ancestors, branch again and again, and some branches end. The shared genetic code, shared bones and shared genes we've seen are the family resemblance.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "free",
+        "aspectRatio": 1.4,
+        "nodes": [
+          {
+            "id": "root",
+            "label": "Common ancestor",
+            "x": 0.5,
+            "y": 0.9,
+            "symbol": "circle.fill",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "a",
+            "label": "Ancestor",
+            "x": 0.28,
+            "y": 0.55,
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "b",
+            "label": "Ancestor",
+            "x": 0.72,
+            "y": 0.55,
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "a1",
+            "label": "Species A",
+            "x": 0.12,
+            "y": 0.15,
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "a2",
+            "label": "Species B",
+            "x": 0.38,
+            "y": 0.15,
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "b1",
+            "label": "Species C",
+            "x": 0.62,
+            "y": 0.15,
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "b2",
+            "label": "Species D",
+            "x": 0.88,
+            "y": 0.15,
+            "style": "muted",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "root",
+            "to": "a",
+            "style": "line",
+            "step": 2
+          },
+          {
+            "from": "root",
+            "to": "b",
+            "style": "line",
+            "step": 2
+          },
+          {
+            "from": "a",
+            "to": "a1",
+            "style": "line",
+            "step": 3
+          },
+          {
+            "from": "a",
+            "to": "a2",
+            "style": "line",
+            "step": 3
+          },
+          {
+            "from": "b",
+            "to": "b1",
+            "style": "line",
+            "step": 3
+          },
+          {
+            "from": "b",
+            "to": "b2",
+            "style": "line",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A branching tree: one common ancestor at the bottom splits into two ancestors, each splitting into two living species."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2",
+        "s4"
+      ],
+      "heading": "Why it matters",
+      "body": "Antibiotic resistance is evolution working against medicine. Crop and animal breeding is selection by people. Reading genomes, a job the Human Genome Project began in 1990, now helps diagnose disease and protect endangered species.",
+      "visual": {
+        "kind": "symbol",
+        "name": "leaf",
+        "caption": "Medicine, agriculture, conservation",
+        "accessibilityLabel": "A leaf, standing for life and its evolution."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Natural selection: inherited variation plus competition means better-suited individuals leave more offspring.",
+        "Genes pass on in pairs of alleles (Mendel), and DNA is transcribed into RNA and translated into proteins.",
+        "Populations evolve, with no goal, through selection, drift, gene flow, mutation and mate choice."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "What is the flow of genetic information described by the central dogma?",
+      "choices": [
+        "DNA → mRNA → protein",
+        "Protein → DNA → mRNA",
+        "mRNA → DNA → protein",
+        "DNA → protein → mRNA"
+      ],
+      "answer": 0,
+      "explanation": "DNA is transcribed into messenger RNA, which is translated into protein."
+    },
+    {
+      "id": "f2",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "A giraffe that stretches its neck all its life will pass on a longer neck to its offspring.",
+      "answer": false,
+      "explanation": "Individuals don't evolve. Populations change as inherited variants that help survival and reproduction become more common."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "A pea plant with genotype Yy has which phenotype?",
+      "choices": [
+        "Yellow",
+        "Green",
+        "Half yellow, half green",
+        "It depends on the weather"
+      ],
+      "answer": 0,
+      "explanation": "Y is dominant, so one copy is enough for yellow seeds."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Similar bone structures in human, dog, bird and whale forelimbs are evidence of…",
+      "choices": [
+        "A common ancestor",
+        "The same lifestyle",
+        "Convergent design for the same task",
+        "Recent gene flow"
+      ],
+      "answer": 0,
+      "explanation": "The limbs do very different jobs but share one construction: inherited from a shared ancestor."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "When did the Human Genome Project announce an essentially complete human genome sequence?",
+      "choices": [
+        "2003",
+        "1953",
+        "1990",
+        "2022"
+      ],
+      "answer": 0,
+      "explanation": "It ran from 1990 to 2003. The last gaps were filled in 2022."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Biology 2e",
+      "authors": "Clark, M. A., Douglas, M., & Choi, J.",
+      "publisher": "OpenStax",
+      "year": "2018",
+      "locator": "§12.1–12.2, 14.2, 15.1, 18.1, 19.2",
+      "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "government",
+      "title": "Human Genome Project Fact Sheet",
+      "authors": "National Human Genome Research Institute",
+      "publisher": "U.S. National Institutes of Health",
+      "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "title": "On the Origin of Species",
+      "authors": "Darwin, C.",
+      "publisher": "John Murray (1st ed.); Wikisource",
+      "year": "1859",
+      "locator": "Ch. XIV, Recapitulation and Conclusion",
+      "url": "https://en.wikisource.org/wiki/On_the_Origin_of_Species_(1859)/Chapter_XIV",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "government",
+      "title": "About Antimicrobial Resistance",
+      "authors": "Centers for Disease Control and Prevention",
+      "publisher": "U.S. Department of Health and Human Services",
+      "url": "https://www.cdc.gov/antimicrobial-resistance/about/index.html",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Darwin–Wallace 1858, Origin 1859, the three principles, homologous forelimbs (human, dog, bird, whale), 'no goal' and populations evolving checked against OpenStax Biology 2e §18.1; drift, gene flow, mutation, nonrandom mating against §19.2; Mendel 1856/1865/1866/1900 and ~30,000 plants against §12.1; Punnett square and 3:1 against §12.2; Franklin and the 1962 Nobel against §14.2; central dogma against §15.1. HGP 1990–2003 and 2022 gap-free sequence checked against NHGRI. Resistance mechanism checked against CDC. Darwin's closing sentence checked against the 1859 text on Wikisource. The 1953 date for the double helix is not used (the source says 'the 1950s')."
+  }
+}

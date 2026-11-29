@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "id": "phi-free-will",
+  "topic": "philosophy",
+  "order": 4,
+  "title": "Free Will vs Determinism",
+  "goal": "Map the free-will debate (determinism, libertarianism, compatibilism) and what neuroscience does and doesn't show.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "headline": "Did you choose to open this lesson?",
+      "body": "It feels like it. But your choice came from your interests, your mood, a notification, your past: things you didn't choose. Trace those back far enough and you reach causes from before you were born. So where, exactly, was the choosing?",
+      "visual": {
+        "kind": "symbol",
+        "name": "arrow.triangle.branch",
+        "caption": "A fork in the road, or a single track?",
+        "accessibilityLabel": "A branching arrow, standing for a choice."
+      }
+    },
+    {
+      "id": "stakes",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "What's at stake",
+      "body": "We praise and blame people, feel gratitude and resentment, and punish crimes. All of this assumes people are responsible for what they do. If no one ever really chooses, it's not obvious that blame, or even gratitude, still makes sense.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "p",
+            "label": "Praise",
+            "symbol": "hand.thumbsup",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Blame",
+            "symbol": "exclamationmark.triangle",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "g",
+            "label": "Gratitude",
+            "symbol": "heart",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "u",
+            "label": "Punishment",
+            "symbol": "scale.3d",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four practices that seem to assume free will: praise, blame, gratitude and punishment."
+      }
+    },
+    {
+      "id": "determinism",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "arrow.right.circle",
+      "statement": "Determinism: everything that happens is fixed by what came before plus the laws of nature.",
+      "body": "If determinism is true, then given the exact state of the world at any moment, only one future is possible. Your choices are events too, so they'd be fixed as well. Whether our world actually works this way is itself an open question in physics."
+    },
+    {
+      "id": "laplace",
+      "type": "quote",
+      "sourceRefs": [
+        "s2"
+      ],
+      "text": "We ought then to regard the present state of the universe as the effect of its anterior state and as the cause of the one which is to follow.",
+      "speaker": "Pierre-Simon Laplace",
+      "work": "A Philosophical Essay on Probabilities",
+      "year": "1814",
+      "translator": "F. W. Truscott and F. L. Emory (1902)",
+      "publicDomain": true
+    },
+    {
+      "id": "map",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The map of positions",
+      "body": "The first question is whether free will is compatible with determinism. **Incompatibilists** say no: if determinism is true, we're not free. They split in two: those who conclude we lack free will, and **libertarians**, who say we're free, so determinism must be false. **Compatibilists** say free will and determinism can both be true.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "free",
+        "aspectRatio": 1.6,
+        "nodes": [
+          {
+            "id": "q",
+            "label": "Is free will compatible with determinism?",
+            "x": 0.5,
+            "y": 0.12,
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "n",
+            "label": "No: incompatibilism",
+            "x": 0.25,
+            "y": 0.48,
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "y",
+            "label": "Yes: compatibilism",
+            "x": 0.78,
+            "y": 0.48,
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "s",
+            "label": "No free will",
+            "detail": "hard determinism / skepticism",
+            "x": 0.12,
+            "y": 0.88,
+            "style": "muted",
+            "step": 3
+          },
+          {
+            "id": "l",
+            "label": "Libertarianism",
+            "detail": "free, so not determined",
+            "x": 0.42,
+            "y": 0.88,
+            "style": "muted",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "q",
+            "to": "n",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "q",
+            "to": "y",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "n",
+            "to": "s",
+            "style": "arrow",
+            "step": 3
+          },
+          {
+            "from": "n",
+            "to": "l",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A decision tree. Is free will compatible with determinism? No leads to incompatibilism, which splits into no free will and libertarianism. Yes leads to compatibilism."
+      }
+    },
+    {
+      "id": "no-free-will",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "No free will: rethink blame",
+      "body": "Some philosophers conclude that we lack the kind of free will needed for deep moral responsibility. They don't conclude that anything goes. Instead, they argue, practices built on desert, like blame and punishment, need rethinking around what actually protects people and changes behavior.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Retribution",
+            "detail": "they deserve it",
+            "symbol": "xmark.octagon",
+            "style": "muted",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Protection and repair",
+            "detail": "what helps?",
+            "symbol": "shield",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "From retribution, punishment because people deserve it, to protection and repair."
+      }
+    },
+    {
+      "id": "libertarian",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Libertarian free will",
+      "body": "Libertarians (no relation to the political party) hold that our free choices are not fixed in advance. When you decide, you are a genuine starting point: the same past could have led to a different choice. The challenge is explaining how that works in a physical brain.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "p",
+            "label": "Same past",
+            "symbol": "clock",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "a",
+            "label": "Choice A",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "b",
+            "label": "Choice B",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "p",
+            "to": "a",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "p",
+            "to": "b",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "The same past could lead to either choice A or choice B."
+      }
+    },
+    {
+      "id": "compatibilism",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Compatibilism: free means acting on your own reasons",
+      "body": "Classic compatibilists like Thomas Hobbes and David Hume argued that being free means acting on your own desires without being forced, not escaping causation. Harry Frankfurt (1969) went further: he built cases where someone couldn't have done otherwise, yet still seems responsible, challenging the idea that freedom requires alternatives.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "f",
+            "label": "Free",
+            "detail": "acting on your own desires",
+            "symbol": "person",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "n",
+            "label": "Not free",
+            "detail": "forced or coerced",
+            "symbol": "lock",
+            "style": "outline",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "For a compatibilist, the line between free and unfree runs between acting on your own desires and being forced, not between caused and uncaused."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Which view says free will and determinism can both be true?",
+          "choices": [
+            "Compatibilism",
+            "Libertarianism",
+            "Hard determinism",
+            "Incompatibilism"
+          ],
+          "answer": 0,
+          "explanation": "Compatibilists define freedom so that it doesn't require breaking the chain of causes."
+        },
+        {
+          "id": "c1q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "A libertarian about free will believes…",
+          "choices": [
+            "We are free, so determinism must be false",
+            "We are not free, because determinism is true",
+            "Freedom and determinism are compatible",
+            "Only governments limit freedom"
+          ],
+          "answer": 0,
+          "explanation": "Libertarians are incompatibilists who keep free will and reject determinism."
+        }
+      ]
+    },
+    {
+      "id": "randomness",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Does randomness help?",
+      "body": "Modern physics suggests some events may be genuinely random. Does that rescue free will? Not obviously. A choice produced by a random jolt in your brain isn't more yours than one fixed in advance; it's just luck. Philosophers have debated this since ancient times, when Epicurus proposed that atoms randomly \"swerve.\"",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "d",
+            "label": "Determined",
+            "detail": "fixed by the past",
+            "symbol": "arrow.right.circle",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "r",
+            "label": "Random",
+            "detail": "a roll of the dice",
+            "symbol": "dice",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "In control?",
+            "detail": "neither obviously gives it",
+            "symbol": "questionmark.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Neither a determined event nor a random one obviously amounts to being in control."
+      }
+    },
+    {
+      "id": "libet",
+      "type": "timeline",
+      "sourceRefs": [
+        "s4"
+      ],
+      "contested": {
+        "note": "What the Libet-style findings mean is disputed. One reinterpretation (Schurger and colleagues, 2012) argues the early brain signal reflects random background fluctuations crossing a threshold, not a decision already made."
+      },
+      "heading": "What neuroscience found, and what it means",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1983",
+          "sortKey": 1983,
+          "title": "Libet's experiment",
+          "detail": "a brain signal, the readiness potential, builds up before people report the urge to move"
+        },
+        {
+          "date": "Later work",
+          "sortKey": 2000,
+          "title": "Replications",
+          "detail": "the buildup can begin a second or more before movement"
+        },
+        {
+          "date": "2012",
+          "sortKey": 2012,
+          "title": "A different reading",
+          "detail": "the buildup may be spontaneous noise reaching a threshold, not a hidden decision"
+        }
+      ]
+    },
+    {
+      "id": "strawson",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Responsibility without metaphysics",
+      "body": "P. F. Strawson's 1962 essay \"Freedom and Resentment\" changed the question. Our **reactive attitudes**, like resentment, indignation, gratitude and pride, are a deep part of human relationships. Maybe responsibility is grounded in those practices, not in settling whether determinism is true.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Gratitude",
+            "symbol": "heart",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Resentment",
+            "symbol": "flame",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Indignation",
+            "symbol": "exclamationmark.triangle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three reactive attitudes: gratitude, resentment and indignation."
+      }
+    },
+    {
+      "id": "positions",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1",
+        "s3"
+      ],
+      "heading": "Three answers, side by side",
+      "columns": [
+        {
+          "title": "No free will"
+        },
+        {
+          "title": "Libertarian"
+        },
+        {
+          "title": "Compatibilist"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Is determinism true?",
+          "values": [
+            "Probably, or randomness wouldn't help anyway",
+            "No, not for free choices",
+            "Doesn't matter for freedom"
+          ]
+        },
+        {
+          "label": "Are we free?",
+          "values": [
+            "Not in the deep sense",
+            "Yes",
+            "Yes, when acting on our own reasons"
+          ]
+        },
+        {
+          "label": "Blame",
+          "values": [
+            "Rethink it",
+            "Deserved",
+            "Deserved, if not coerced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unresolved",
+      "type": "keyIdea",
+      "symbol": "exclamationmark.bubble",
+      "contested": {
+        "note": "The free-will debate is unresolved: each position has serious defenders and serious objections, and new arguments from philosophy, physics and neuroscience keep reshaping it."
+      },
+      "statement": "After two thousand years, still open.",
+      "body": "That's not a failure. Working through the debate clarifies what we mean by choice, responsibility and control, and what we should want from punishment."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s4"
+          ],
+          "prompt": "Libet's experiments conclusively proved that free will is an illusion.",
+          "answer": false,
+          "explanation": "Their meaning is disputed; one 2012 reinterpretation argues the early signal may be random fluctuation, not a decision."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "Which are examples of Strawson's \"reactive attitudes\"?",
+          "choices": [
+            "Resentment and gratitude",
+            "Logic and probability",
+            "Hunger and thirst",
+            "Determinism and randomness"
+          ],
+          "answer": 0,
+          "explanation": "Reactive attitudes are emotions we direct at people as responsible agents."
+        }
+      ]
+    },
+    {
+      "id": "two-thefts",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Real example: two identical thefts",
+      "steps": [
+        {
+          "title": "Case 1",
+          "body": "Sam takes money from the register because a robber is holding a gun to Sam's head.",
+          "symbol": "exclamationmark.triangle"
+        },
+        {
+          "title": "Case 2",
+          "body": "Alex takes the same money because Alex wants a new phone.",
+          "symbol": "iphone"
+        },
+        {
+          "title": "The compatibilist verdict",
+          "body": "Sam was coerced; Alex acted on Alex's own desires. Only Alex acted freely and is to blame, even if both acts were causally determined.",
+          "symbol": "scale.3d"
+        },
+        {
+          "title": "The incompatibilist reply",
+          "body": "If Alex's desires themselves were fixed by causes Alex didn't choose, is Alex's freedom really so different from Sam's?",
+          "symbol": "questionmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "heading": "Why it matters",
+      "body": "Courts decide punishments, schools decide discipline, and you decide how hard to be on yourself after a mistake. Each depends on some view of responsibility. Thinking it through makes those judgments more deliberate, and often more humane.",
+      "visual": {
+        "kind": "symbol",
+        "name": "scale.3d",
+        "caption": "Law, punishment, self-compassion",
+        "accessibilityLabel": "A balance scale, standing for justice."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Determinism says the past and the laws of nature fix the future, which seems to threaten free will and responsibility.",
+        "Incompatibilists either deny free will or deny determinism (libertarians); compatibilists say freedom means acting on your own reasons.",
+        "Randomness doesn't obviously help, neuroscience hasn't settled it, and Strawson grounds responsibility in our reactive attitudes."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Hobbes and Hume are classic examples of…",
+      "choices": [
+        "Compatibilists",
+        "Libertarians",
+        "Free-will skeptics",
+        "Determinism's opponents"
+      ],
+      "answer": 0,
+      "explanation": "They argued freedom is acting on your own desires without coercion, which is compatible with causation."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "What did Harry Frankfurt's 1969 cases challenge?",
+      "choices": [
+        "The idea that responsibility requires being able to do otherwise",
+        "The existence of determinism",
+        "The laws of physics",
+        "Strawson's reactive attitudes"
+      ],
+      "answer": 0,
+      "explanation": "He described cases where someone couldn't have done otherwise yet still seems responsible."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "If our choices were purely random, that would clearly give us free will.",
+      "answer": false,
+      "explanation": "Randomness looks like luck, not control. A random choice isn't obviously more yours than a determined one."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Laplace described the present state of the universe as…",
+      "choices": [
+        "The effect of its past state and the cause of its future one",
+        "Completely random",
+        "Created anew each moment",
+        "Unknowable in principle"
+      ],
+      "answer": 0,
+      "explanation": "His famous passage pictures a fully determined universe, where a vast enough intellect could know past and future."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which view is a form of incompatibilism?",
+      "choices": [
+        "Libertarianism",
+        "Compatibilism",
+        "Both",
+        "Neither"
+      ],
+      "answer": 0,
+      "explanation": "Libertarians think freedom and determinism can't both be true, and keep freedom."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "encyclopedia",
+      "title": "Compatibilism",
+      "authors": "McKenna, M., & Coates, D. J.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/compatibilism/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s2",
+      "kind": "primary",
+      "title": "A Philosophical Essay on Probabilities",
+      "authors": "Laplace, P.-S. (trans. F. W. Truscott & F. L. Emory)",
+      "publisher": "John Wiley & Sons (1902); Wikisource",
+      "locator": "Ch. 2",
+      "url": "https://en.wikisource.org/wiki/A_Philosophical_Essay_on_Probabilities/Chapter_2",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s3",
+      "kind": "encyclopedia",
+      "title": "Free Will",
+      "authors": "O'Connor, T., & Franklin, C.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/freewill/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s4",
+      "kind": "journal",
+      "title": "An accumulator model for spontaneous neural activity prior to self-initiated movement",
+      "authors": "Schurger, A., Sitt, J. D., & Dehaene, S.",
+      "publisher": "PNAS 109(42)",
+      "year": "2012",
+      "locator": "E2904–E2913",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479453/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-26",
+    "notes": "Compatibilism and incompatibilism definitions, Hobbes and Hume, and Frankfurt (1969) against the principle of alternative possibilities checked against SEP 'Compatibilism'. Laplace passage checked verbatim against the 1902 Truscott & Emory translation on Wikisource; 1814 is the first edition's date (the translation is of the sixth edition). Libertarian accounts, reactive attitudes (gratitude, resentment, indignation, pride), Epicurus's swerve and the luck worry checked against SEP 'Free Will'; Strawson's 1962 'Freedom and Resentment' against SEP 'Moral Responsibility'. Libet's findings and their reinterpretation checked against Schurger et al. (2012), which reports neural events preceding the urge by 300 ms or more and buildup beginning a second or more before movement; Libet's own 1983 figures were not checked, so none are given. Dropped: the brain-tumor case (source unavailable) and the PhilPapers survey (blocked)."
+  }
+}

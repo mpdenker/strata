@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "phi-socratic-method",
+  "topic": "philosophy",
+  "order": 1,
+  "title": "What Philosophy Is & the Socratic Method",
+  "goal": "Learn what philosophy studies, and use Socratic questioning and basic logic to test ideas.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    { "id": "hook", "type": "hook",
+      "headline": "What is justice? Give an answer. Now defend it.",
+      "body": "\"Justice is giving people what they deserve.\" Fine, but who decides what they deserve? \"Justice is following the law.\" What about unjust laws? Every quick answer opens a harder question. That uncomfortable feeling is where philosophy starts.",
+      "visual": { "kind": "symbol", "name": "questionmark.circle", "caption": "One question leads to the next",
+        "accessibilityLabel": "A question mark." } },
+
+    { "id": "branches", "type": "textVisual",
+      "heading": "The big questions",
+      "body": "Philosophy asks fundamental questions that don't have settled answers. It's usually divided into branches: **metaphysics** (what exists?), **epistemology** (what can we know?), **ethics** (how should we live?), **logic** (what makes reasoning good?), **aesthetics** (what is beauty?) and **political philosophy** (what makes power legitimate?).",
+      "visual": { "kind": "diagram", "layout": "grid",
+        "nodes": [
+          { "id": "m", "label": "Metaphysics", "detail": "what exists?", "symbol": "atom", "style": "filled", "step": 1 },
+          { "id": "e", "label": "Epistemology", "detail": "what can we know?", "symbol": "brain", "style": "filled", "step": 2 },
+          { "id": "t", "label": "Ethics", "detail": "how should we live?", "symbol": "heart", "style": "filled", "step": 3 },
+          { "id": "l", "label": "Logic", "detail": "what is good reasoning?", "symbol": "function", "style": "filled", "step": 4 },
+          { "id": "a", "label": "Aesthetics", "detail": "what is beauty?", "symbol": "paintpalette", "style": "filled", "step": 5 },
+          { "id": "p", "label": "Political", "detail": "what makes power legitimate?", "symbol": "building.columns", "style": "filled", "step": 6 } ],
+        "accessibilityLabel": "Six branches of philosophy in a grid: metaphysics, epistemology, ethics, logic, aesthetics and political philosophy." } },
+
+    { "id": "vs-science", "type": "comparison",
+      "heading": "Philosophy and science",
+      "columns": [ { "title": "Science", "symbol": "testtube.2" }, { "title": "Philosophy", "symbol": "building.columns" } ],
+      "rows": [
+        { "label": "Typical question", "values": ["How does memory work?", "What would make a memory *yours*?"] },
+        { "label": "Main tool", "values": ["Experiments and observation", "Careful argument and analysis"] },
+        { "label": "Example", "values": ["Does this drug reduce pain?", "Is it ever right to cause pain?"] } ],
+      "takeaway": "They overlap more than people think: science rests on philosophical ideas about evidence, and philosophy draws on science's results." },
+
+    { "id": "socrates", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Socrates (469–399 BCE)",
+      "body": "Socrates of Athens is one of the most influential philosophers in history, despite having written nothing. We know him through others: the comic playwright Aristophanes, the soldier and writer Xenophon, and above all his student Plato, whose dialogues show Socrates questioning everyone he met.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "a", "label": "Aristophanes", "detail": "comedy", "symbol": "theatermasks", "style": "outline", "step": 1 },
+          { "id": "s", "label": "Socrates", "detail": "wrote nothing", "symbol": "person", "style": "filled", "step": 2 },
+          { "id": "x", "label": "Xenophon", "detail": "memoirs", "symbol": "book", "style": "outline", "step": 1 },
+          { "id": "p", "label": "Plato", "detail": "dialogues", "symbol": "books.vertical", "style": "outline", "step": 1 } ],
+        "edges": [ { "from": "a", "to": "s", "style": "dashed", "step": 2 }, { "from": "x", "to": "s", "style": "dashed", "step": 2 }, { "from": "p", "to": "s", "style": "dashed", "step": 2 } ],
+        "accessibilityLabel": "Socrates in the middle, known only through three sources: Aristophanes, Xenophon and Plato." } },
+
+    { "id": "method", "type": "steps", "style": "cycle", "sourceRefs": ["s1"],
+      "heading": "The Socratic method",
+      "steps": [
+        { "title": "A claim", "body": "Someone confidently defines a big idea.", "symbol": "text.bubble" },
+        { "title": "Questions", "body": "Do you also believe this? And this?", "symbol": "questionmark.circle" },
+        { "title": "A contradiction", "body": "Their own answers clash with the claim.", "symbol": "exclamationmark.triangle" },
+        { "title": "A better claim", "body": "Revise, and start again.", "symbol": "arrow.triangle.2.circlepath" } ] },
+
+    { "id": "unexamined", "type": "quote", "sourceRefs": ["s2"],
+      "text": "…daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and that the unexamined life is not worth living…",
+      "speaker": "Socrates, in Plato's Apology", "work": "Apology 38a", "year": "c. 399 BCE",
+      "translator": "Benjamin Jowett", "publicDomain": true },
+
+    { "id": "check-1", "type": "check", "questions": [
+      { "id": "c1q1", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "How do we know about Socrates' ideas?",
+        "choices": ["Through others, mainly Plato, Xenophon and Aristophanes", "From his own books", "From his letters", "From court transcripts he edited"], "answer": 0,
+        "explanation": "Socrates wrote nothing. Everything comes from people who knew or wrote about him." },
+      { "id": "c1q2", "kind": "multipleChoice",
+        "prompt": "\"Can we ever know anything for certain?\" belongs to which branch?",
+        "choices": ["Epistemology", "Aesthetics", "Political philosophy", "Ethics"], "answer": 0,
+        "explanation": "Epistemology is the study of knowledge: what it is and how we can get it." } ] },
+
+    { "id": "euthyphro", "type": "textVisual", "sourceRefs": ["s2"],
+      "heading": "The Euthyphro dilemma",
+      "body": "In Plato's *Euthyphro*, Socrates asks \"whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.\" Put more generally: is something good because a higher authority approves of it, or does the authority approve because it's already good? Either answer has awkward consequences.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "a", "label": "Good because approved", "detail": "then goodness seems arbitrary", "symbol": "crown", "style": "outline", "step": 1 },
+          { "id": "q", "label": "?", "style": "filled", "step": 2 },
+          { "id": "b", "label": "Approved because good", "detail": "then goodness is independent of the authority", "symbol": "checkmark.circle", "style": "outline", "step": 1 } ],
+        "edges": [ { "from": "q", "to": "a", "style": "arrow", "step": 2 }, { "from": "q", "to": "b", "style": "arrow", "step": 2 } ],
+        "accessibilityLabel": "A dilemma with two branches: good because approved, which makes goodness seem arbitrary; or approved because good, which makes goodness independent of the authority." } },
+
+    { "id": "arguments", "type": "textVisual",
+      "heading": "What an argument is",
+      "body": "In philosophy, an **argument** isn't a fight. It's a set of reasons, called **premises**, offered in support of a **conclusion**. To test an argument, ask two separate questions: do the premises really lead to the conclusion? And are the premises actually true?",
+      "visual": { "kind": "diagram", "layout": "column",
+        "nodes": [
+          { "id": "p1", "label": "Premise", "symbol": "doc.text", "style": "outline", "step": 1 },
+          { "id": "p2", "label": "Premise", "symbol": "doc.text", "style": "outline", "step": 1 },
+          { "id": "c", "label": "Conclusion", "symbol": "checkmark.circle", "style": "filled", "step": 2 } ],
+        "edges": [ { "from": "p1", "to": "c", "style": "arrow", "step": 2 }, { "from": "p2", "to": "c", "style": "arrow", "step": 2 } ],
+        "accessibilityLabel": "Two premises leading to a conclusion." } },
+
+    { "id": "valid-sound", "type": "comparison", "sourceRefs": ["s4"],
+      "heading": "Valid vs sound",
+      "columns": [ { "title": "Valid", "symbol": "function" }, { "title": "Sound", "symbol": "checkmark.shield" } ],
+      "rows": [
+        { "label": "Means", "values": ["Its form makes it impossible for the premises to be true and the conclusion false", "Valid, and all its premises are actually true"] },
+        { "label": "Example", "values": ["All fish can fly; a salmon is a fish; so a salmon can fly (valid, but false premise)", "All humans are mortal; Socrates is human; so Socrates is mortal"] } ],
+      "takeaway": "Validity is about structure; soundness adds truth. Only a sound argument guarantees its conclusion." },
+
+    { "id": "modus-ponens", "type": "steps", "style": "flow", "sourceRefs": ["s3"],
+      "heading": "A valid form: modus ponens",
+      "steps": [
+        { "title": "If P, then Q", "body": "If it's raining, the street is wet.", "symbol": "arrow.right.circle" },
+        { "title": "P", "body": "It's raining.", "symbol": "cloud.rain" },
+        { "title": "Therefore, Q", "body": "The street is wet.", "symbol": "checkmark.circle" } ] },
+
+    { "id": "fallacies", "type": "textVisual", "sourceRefs": ["s3"],
+      "heading": "Three common fallacies",
+      "body": "**Straw man**: attributing an easily refuted position to your opponent, then knocking it down. **Ad hominem**: an irrelevant attack on the person arguing, as if it undermined the argument. **False dilemma**: unfairly presenting too few choices, often just two.",
+      "visual": { "kind": "diagram", "layout": "column",
+        "nodes": [
+          { "id": "s", "label": "Straw man", "detail": "\"So you want no rules at all?\"", "symbol": "person", "style": "outline", "step": 1 },
+          { "id": "a", "label": "Ad hominem", "detail": "\"You failed math, so your budget plan is wrong.\"", "symbol": "xmark.octagon", "style": "outline", "step": 2 },
+          { "id": "f", "label": "False dilemma", "detail": "\"Either you're with us or against us.\"", "symbol": "arrow.left.arrow.right", "style": "outline", "step": 3 } ],
+        "accessibilityLabel": "Three fallacies with examples: straw man, ad hominem and false dilemma." } },
+
+    { "id": "wisdom", "type": "textVisual", "sourceRefs": ["s1", "s2"],
+      "heading": "Socratic wisdom, and its price",
+      "body": "According to Plato's *Apology*, the oracle of Apollo at Delphi said no one was wiser than Socrates. Puzzled, he questioned people reputed to be wise and found they thought they knew things they didn't. He, at least, did not think he knew what he didn't know. In 399 BCE, Athens tried him for impiety and corrupting the young, convicted him and executed him.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "o", "label": "The oracle", "detail": "no one is wiser", "symbol": "sun.max", "style": "outline", "step": 1 },
+          { "id": "q", "label": "Questioning", "detail": "the \"wise\" don't know", "symbol": "questionmark.circle", "style": "filled", "step": 2 },
+          { "id": "t", "label": "Trial", "detail": "399 BCE", "symbol": "scale.3d", "style": "filled", "step": 3 } ],
+        "edges": [ { "from": "o", "to": "q", "style": "arrow", "step": 2 }, { "from": "q", "to": "t", "style": "arrow", "step": 3 } ],
+        "accessibilityLabel": "The oracle's claim leads Socrates to question people, which eventually leads to his trial in 399 BCE." } },
+
+    { "id": "check-2", "type": "check", "questions": [
+      { "id": "c2q1", "kind": "multipleChoice", "sourceRefs": ["s4"],
+        "prompt": "\"All cats can fly. Tom is a cat. So Tom can fly.\" This argument is…",
+        "choices": ["Valid but not sound", "Sound", "Neither valid nor sound", "Sound but not valid"], "answer": 0,
+        "explanation": "The form is valid: if the premises were true, the conclusion would be too. But the first premise is false, so it isn't sound." },
+      { "id": "c2q2", "kind": "multipleChoice", "sourceRefs": ["s3"],
+        "prompt": "\"You can't trust her argument for the new park; she doesn't even own a car.\" Which fallacy?",
+        "choices": ["Ad hominem", "Straw man", "False dilemma", "Modus ponens"], "answer": 0,
+        "explanation": "It attacks the person rather than the argument." } ] },
+
+    { "id": "passion", "type": "steps", "style": "numbered",
+      "heading": "Real example: \"Always follow your passion\"",
+      "steps": [
+        { "title": "The claim", "body": "\"You should always follow your passion when choosing a career.\"", "symbol": "text.bubble" },
+        { "title": "Question", "body": "What if your passion can't pay the rent? Should you still follow it, always?", "symbol": "questionmark.circle" },
+        { "title": "Question", "body": "Can passion grow from getting good at something, rather than coming first?", "symbol": "questionmark.circle" },
+        { "title": "Contradiction", "body": "If passion can grow from skill, then \"follow it\" can't be the only route to a passionate career.", "symbol": "exclamationmark.triangle" },
+        { "title": "Better claim", "body": "\"Look for work you can grow to care about, and that you can sustain.\" Then keep questioning.", "symbol": "arrow.triangle.2.circlepath" } ] },
+
+    { "id": "why", "type": "textVisual",
+      "heading": "Why it matters",
+      "body": "Every field depends on the skills philosophy trains: spotting hidden assumptions, telling a valid argument from a persuasive one, and admitting what you don't know. Socrates' habit of questioning is a tool you can take into any classroom, job or conversation.",
+      "visual": { "kind": "symbol", "name": "building.columns", "caption": "Clearer thinking, everywhere",
+        "accessibilityLabel": "A building with columns, standing for philosophy." } },
+
+    { "id": "recap", "type": "recap", "bullets": [
+      "Philosophy asks fundamental questions (what exists, what we can know, how to live) through careful argument.",
+      "Socrates tested beliefs by questioning until contradictions appeared, and claimed only to know that he didn't know.",
+      "A valid argument's form guarantees its conclusion if the premises are true; a sound one has true premises too; watch for fallacies."
+    ] }
+  ],
+  "finalQuiz": [
+    { "id": "f1", "kind": "multipleChoice", "sourceRefs": ["s4"],
+      "prompt": "What makes an argument sound?",
+      "choices": ["It's valid and all its premises are true", "It's persuasive", "Its conclusion is popular", "It uses modus ponens"], "answer": 0,
+      "explanation": "Soundness = validity + true premises." },
+    { "id": "f2", "kind": "multipleChoice", "sourceRefs": ["s2"],
+      "prompt": "What does the Euthyphro dilemma ask?",
+      "choices": ["Is something good because the gods love it, or do they love it because it's good?", "Can we know anything for certain?", "Is the unexamined life worth living?", "Does justice require equality?"], "answer": 0,
+      "explanation": "Socrates asks whether the holy is loved because it's holy, or holy because it's loved." },
+    { "id": "f3", "kind": "trueFalse", "sourceRefs": ["s1"],
+      "prompt": "Socrates wrote several books explaining his philosophy.", "answer": false,
+      "explanation": "He wrote nothing; we know him through Plato, Xenophon and Aristophanes." },
+    { "id": "f4", "kind": "multipleChoice", "sourceRefs": ["s3"],
+      "prompt": "\"You either support this exact plan or you don't care about the environment.\" Which fallacy?",
+      "choices": ["False dilemma", "Ad hominem", "Straw man", "No fallacy"], "answer": 0,
+      "explanation": "It presents only two options when there are many others." },
+    { "id": "f5", "kind": "multipleChoice", "sourceRefs": ["s1", "s2"],
+      "prompt": "What were the charges against Socrates in 399 BCE?",
+      "choices": ["Impiety and corrupting the young", "Theft and fraud", "Treason against Sparta", "Writing banned books"], "answer": 0,
+      "explanation": "He was convicted of irreverence toward the gods and corrupting the youth, and executed." }
+  ],
+  "sources": [
+    { "id": "s1", "kind": "encyclopedia", "title": "Socrates", "authors": "Nails, D., & Monoson, S. S.",
+      "publisher": "Stanford Encyclopedia of Philosophy", "year": "2022",
+      "url": "https://plato.stanford.edu/entries/socrates/", "accessed": "2026-11-26" },
+    { "id": "s2", "kind": "primary", "title": "Apology; Euthyphro", "authors": "Plato (trans. B. Jowett)",
+      "publisher": "Wikisource", "locator": "Apology 20e–23b, 38a; Euthyphro 10a",
+      "url": "https://en.wikisource.org/wiki/Apology_(Jowett)", "accessed": "2026-11-26" },
+    { "id": "s3", "kind": "encyclopedia", "title": "Fallacies", "authors": "Dowden, B.",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/fallacy/", "accessed": "2026-11-26" },
+    { "id": "s4", "kind": "encyclopedia", "title": "Validity and Soundness",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/val-snd/", "accessed": "2026-11-26" }
+  ],
+  "factCheck": { "checkedOn": "2026-11-26",
+    "notes": "Socrates 469–399 BCE, wrote nothing, three primary sources, his 'preferred method of questioning', the Delphic oracle and the 399 conviction and execution checked against SEP 'Socrates'. Apology quote and Euthyphro question checked verbatim against Jowett on Wikisource; 'neither know nor think that I know' and the charges (impiety, corrupting the youth) from the same texts. Straw man, ad hominem, false dilemma and modus ponens as a valid form checked against IEP 'Fallacies'; valid and sound definitions against IEP 'Validity and Soundness'. The branches, the science comparison and the 'follow your passion' example are the lesson's own framing, not sourced claims. Dropped: hemlock (not confirmed in the text read)." }
+}

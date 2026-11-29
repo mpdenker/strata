@@ -71,7 +71,7 @@ private struct ShapeItemView: View {
                 .font(font(item.textSize ?? .caption))
                 .foregroundStyle(item.fill.map(theme.color) ?? Color.ink)
                 .multilineTextAlignment(.center)
-                .frame(maxWidth: W * 0.45)
+                .frame(maxWidth: W * (item.w ?? 0.45))   // optional w widens a label
                 .fixedSize(horizontal: false, vertical: true)
                 .position(x: (item.x ?? 0.5) * W, y: (item.y ?? 0.5) * H)
                 .opacity(visible ? 1 : 0)

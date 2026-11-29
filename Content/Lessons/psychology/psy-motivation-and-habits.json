@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "id": "psy-motivation-and-habits",
+  "topic": "psychology",
+  "order": 3,
+  "title": "Motivation & Habits",
+  "goal": "Understand what drives behavior, how habits form as context-cued routines, and what helps one stick.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s3"
+      ],
+      "headline": "Much of your day runs on autopilot.",
+      "body": "Students kept hourly diaries of what they were doing. Between a third and a half of the behaviors they listed were done almost every day, usually in the same place.",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 43,
+        "suffix": "%",
+        "label": "of listed behaviors were habits (second diary study)",
+        "countUp": true,
+        "dataKind": "sourced",
+        "dataNote": "Wood, Quinn & Kashy (2002): 35% in Study 1 and 43% in Study 2.",
+        "accessibilityLabel": "Forty-three percent of behaviors were habits in the second diary study."
+      }
+    },
+    {
+      "id": "theories",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why do we do anything?",
+      "body": "Psychologists have offered several answers. **Drive theory**: being out of balance (hungry, thirsty) creates a need you act to fix. **Arousal theory**: we seek a comfortable level of stimulation. **Self-efficacy**: we try things we believe we can do. Each explains some behavior well and some poorly.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "i",
+            "label": "Instincts",
+            "detail": "built-in patterns",
+            "symbol": "leaf",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "d",
+            "label": "Drives",
+            "detail": "restore balance",
+            "symbol": "scale.3d",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "a",
+            "label": "Arousal",
+            "detail": "the right level of stimulation",
+            "symbol": "bolt",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "s",
+            "label": "Self-efficacy",
+            "detail": "\"I can do this\"",
+            "symbol": "person",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A grid of four explanations of motivation: instincts, drives, arousal and self-efficacy."
+      }
+    },
+    {
+      "id": "intrinsic",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Two sources of motivation",
+      "columns": [
+        {
+          "title": "Intrinsic",
+          "symbol": "heart"
+        },
+        {
+          "title": "Extrinsic",
+          "symbol": "dollarsign.circle"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Comes from",
+          "values": [
+            "The activity itself: it's interesting or satisfying",
+            "Outside rewards or pressure: grades, pay, praise"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "Reading a book because you love the story",
+            "Reading a book because it's assigned"
+          ]
+        },
+        {
+          "label": "Lasts when",
+          "values": [
+            "You keep enjoying it",
+            "The reward keeps coming"
+          ]
+        }
+      ],
+      "takeaway": "Most real behavior mixes both. The interesting question is how they interact."
+    },
+    {
+      "id": "maslow",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Maslow's hierarchy is widely taught but has been criticized for its subjective nature and for failing to account for how people actually behave in the real world."
+      },
+      "heading": "Maslow's famous pyramid",
+      "body": "Abraham Maslow proposed in 1943 that needs come in layers, from physiological needs at the base up to self-actualization: becoming the most complete version of yourself. Lower needs, he argued, must be met before higher ones motivate us much.",
+      "visual": {
+        "kind": "layers",
+        "direction": "up",
+        "layers": [
+          {
+            "label": "Physiological",
+            "detail": "food, water, rest",
+            "symbol": "leaf"
+          },
+          {
+            "label": "Security",
+            "detail": "safety, stability",
+            "symbol": "shield"
+          },
+          {
+            "label": "Social",
+            "detail": "belonging, love",
+            "symbol": "person.2"
+          },
+          {
+            "label": "Esteem",
+            "detail": "respect, achievement",
+            "symbol": "crown"
+          },
+          {
+            "label": "Self-actualization",
+            "detail": "reaching your potential",
+            "symbol": "sparkles"
+          }
+        ],
+        "accessibilityLabel": "A stack of five layers from bottom to top: physiological, security, social, esteem and self-actualization."
+      }
+    },
+    {
+      "id": "overjustification",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "contested": {
+        "note": "Researchers have disagreed about how general this effect is: some studies find that praise and other rewards can increase intrinsic motivation instead."
+      },
+      "heading": "When rewards backfire",
+      "body": "The **overjustification effect**: paying people for something they already enjoy can reduce their intrinsic motivation. The effect is strongest for tangible rewards that are expected. A surprise reward, or verbal praise, tends to do much less harm.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.8,
+        "items": [
+          {
+            "shape": "rect",
+            "x": 0.05,
+            "y": 0.2,
+            "w": 0.4,
+            "h": 0.6,
+            "corner": 0.04,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 1
+          },
+          {
+            "shape": "symbol",
+            "x": 0.25,
+            "y": 0.42,
+            "name": "heart.fill",
+            "size": 0.1,
+            "fill": "topic",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.25,
+            "y": 0.68,
+            "text": "\"I do it for fun\"",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.48,
+                0.5
+              ],
+              [
+                0.52,
+                0.5
+              ]
+            ],
+            "arrow": true,
+            "stroke": "muted",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.55,
+            "y": 0.2,
+            "w": 0.4,
+            "h": 0.6,
+            "corner": 0.04,
+            "fill": "paper",
+            "stroke": "muted",
+            "step": 2
+          },
+          {
+            "shape": "symbol",
+            "x": 0.75,
+            "y": 0.42,
+            "name": "dollarsign.circle",
+            "size": 0.1,
+            "fill": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.75,
+            "y": 0.68,
+            "text": "\"I do it for the pay\"",
+            "textSize": "caption",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Two panels. Left: a heart and the words I do it for fun. An arrow leads to the right panel: a coin and the words I do it for the pay."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Maya loves drawing. Her parents start paying her for every drawing, and then stop. What does the overjustification effect predict?",
+          "choices": [
+            "She may draw less than she did before the payments",
+            "She'll draw more, because she's practiced",
+            "No change, because she already loved it",
+            "She'll only draw if praised"
+          ],
+          "answer": 0,
+          "explanation": "An expected, tangible reward can shift the reason for an activity from enjoyment to payment. When the pay stops, so may the drawing."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Maslow's hierarchy of needs is supported by strong evidence and isn't seriously criticized.",
+          "answer": false,
+          "explanation": "It's influential, but it has been criticized as subjective and as failing to explain how people really behave."
+        }
+      ]
+    },
+    {
+      "id": "habit-loop",
+      "type": "steps",
+      "style": "cycle",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "How a habit forms",
+      "steps": [
+        {
+          "title": "Same context",
+          "body": "A time, place or preceding action.",
+          "symbol": "house"
+        },
+        {
+          "title": "Same action",
+          "body": "You do the behavior there.",
+          "symbol": "figure.walk"
+        },
+        {
+          "title": "Repeat",
+          "body": "Again and again, in the same setting.",
+          "symbol": "arrow.triangle.2.circlepath"
+        },
+        {
+          "title": "Context cues action",
+          "body": "Now the setting alone starts it, with little thought.",
+          "symbol": "bolt"
+        }
+      ]
+    },
+    {
+      "id": "schedules",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why unpredictable rewards are so sticky",
+      "body": "In operant conditioning, behavior followed by reinforcement becomes more likely. How rewards are scheduled matters. A **variable ratio** schedule rewards after an unpredictable number of responses, like a slot machine. It produces the most responding and is the hardest to extinguish: the next pull could always be the one.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "fr",
+            "label": "Fixed ratio",
+            "detail": "every Nth response",
+            "symbol": "number",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "vr",
+            "label": "Variable ratio",
+            "detail": "unpredictable count: slot machines",
+            "symbol": "dice",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "fi",
+            "label": "Fixed interval",
+            "detail": "after a set time",
+            "symbol": "timer",
+            "style": "outline",
+            "step": 3
+          },
+          {
+            "id": "vi",
+            "label": "Variable interval",
+            "detail": "after unpredictable time",
+            "symbol": "hourglass",
+            "style": "outline",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four reinforcement schedules in a grid. Variable ratio, the slot-machine schedule, is highlighted."
+      }
+    },
+    {
+      "id": "how-long",
+      "type": "chart",
+      "sourceRefs": [
+        "s4"
+      ],
+      "chartKind": "line",
+      "dataKind": "illustrative",
+      "heading": "Not 21 days",
+      "xLabel": "Days of daily repetition",
+      "yLabel": "How automatic it feels",
+      "series": [
+        {
+          "name": "Automaticity",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 30
+            },
+            {
+              "x": 20,
+              "y": 50
+            },
+            {
+              "x": 30,
+              "y": 64
+            },
+            {
+              "x": 45,
+              "y": 78
+            },
+            {
+              "x": 66,
+              "y": 90
+            },
+            {
+              "x": 84,
+              "y": 94
+            }
+          ]
+        }
+      ],
+      "dataNote": "Shape only: automaticity rises quickly, then levels off. The day numbers come from the study; the curve's heights are made up.",
+      "caption": "In a study by Phillippa Lally and colleagues, 96 volunteers set out to repeat a new daily behavior for 84 days. Reaching peak automaticity took 66 days on average, ranging from 18 days to a predicted 254."
+    },
+    {
+      "id": "context",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s3"
+      ],
+      "symbol": "house",
+      "statement": "Habits run on context, not willpower.",
+      "body": "In the diary studies, when people were doing a habit, their thoughts were usually about something else: the setting was steering the action. Non-habitual actions needed their attention. So the practical lever is the context you set up, not how hard you try."
+    },
+    {
+      "id": "ego-depletion",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "exclamationmark.bubble",
+      "contested": {
+        "note": "A large preregistered replication found almost no effect. Researchers still debate whether a smaller depletion effect exists under other conditions or tasks."
+      },
+      "statement": "Willpower as a fuel tank? The evidence is shaky.",
+      "body": "A popular idea, \"ego depletion,\" says self-control runs out with use. In 2016, 23 labs ran the same preregistered test with 2,141 participants. The average effect was tiny (d = 0.04), with a confidence range that included zero."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Why are slot machines so hard to walk away from?",
+          "choices": [
+            "They pay out on a variable ratio schedule",
+            "They pay out on a fixed interval schedule",
+            "They pay every time",
+            "They never pay out"
+          ],
+          "answer": 0,
+          "explanation": "Rewards come after an unpredictable number of plays, the schedule that's most resistant to extinction."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s4"
+          ],
+          "prompt": "In Lally's study, about how long did it take on average for a daily behavior to become as automatic as it would get?",
+          "choices": [
+            "About 66 days",
+            "Exactly 21 days",
+            "About a week",
+            "About a year for everyone"
+          ],
+          "answer": 0,
+          "explanation": "The average was 66 days, with a wide range: from 18 days to a predicted 254."
+        }
+      ]
+    },
+    {
+      "id": "study-habit",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s3",
+        "s4"
+      ],
+      "heading": "Real example: a daily 15-minute study habit",
+      "steps": [
+        {
+          "title": "Pick a fixed cue",
+          "body": "\"Right after breakfast.\" Participants in Lally's study tied their new behavior to a daily cue.",
+          "symbol": "bell"
+        },
+        {
+          "title": "Same place every time",
+          "body": "Habits form in stable contexts. Same desk, same chair.",
+          "symbol": "house"
+        },
+        {
+          "title": "Make it small",
+          "body": "Fifteen minutes is easier to repeat daily than an hour, and repetition is what builds the habit.",
+          "symbol": "timer"
+        },
+        {
+          "title": "Expect weeks, not days",
+          "body": "Average time to automaticity was 66 days. If it still feels effortful at day 21, that's normal.",
+          "symbol": "calendar"
+        },
+        {
+          "title": "Don't panic over a missed day",
+          "body": "One miss had little effect on progress. Many misses add up.",
+          "symbol": "checkmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "missed-day",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "One missed day isn't failure",
+      "body": "In Lally's study, a single missed day had little impact on later gains in automaticity. What hurt was missing many times. That's also why this app's streak includes a weekly freeze: one off day shouldn't erase your progress.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Day 12",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "Day 13",
+            "detail": "missed",
+            "symbol": "xmark.circle",
+            "style": "muted",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Day 14",
+            "detail": "back on track",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "style": "dashed",
+            "step": 2
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three days in a row: done, missed, then done again. The habit continues."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Why it matters",
+      "body": "If a third to a half of your actions are habits, then changing your life is largely about changing your routines and the settings that trigger them. Motivation gets you started; context and repetition keep you going.",
+      "visual": {
+        "kind": "symbol",
+        "name": "arrow.triangle.2.circlepath",
+        "caption": "Routines shape a life",
+        "accessibilityLabel": "Circular arrows, standing for repeated routines."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Motivation can come from inside (enjoyment) or outside (rewards), and expected rewards can crowd out enjoyment.",
+        "Habits are actions repeated in a stable context until the context triggers them with little thought.",
+        "Building one takes weeks of daily repetition; tie it to a fixed cue, and don't let one missed day stop you."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "In Wood and colleagues' diary studies, what made a behavior count as a habit?",
+      "choices": [
+        "Done almost daily, usually in the same place",
+        "Done with strong willpower",
+        "Rewarded every time",
+        "Planned the night before"
+      ],
+      "answer": 0,
+      "explanation": "Habits were defined by frequency and a stable context, and while doing them people tended to think about other things."
+    },
+    {
+      "id": "f2",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Research shows it takes 21 days to form a habit.",
+      "answer": false,
+      "explanation": "In Lally's study the average was 66 days, with a range from 18 to a predicted 254, depending on the person and the behavior."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which reward is least likely to undermine someone's intrinsic motivation?",
+      "choices": [
+        "Unexpected verbal praise",
+        "A promised cash payment",
+        "A promised prize",
+        "A paycheck for a former hobby"
+      ],
+      "answer": 0,
+      "explanation": "Expected, tangible rewards do the most harm. Praise may even increase intrinsic motivation."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "What did the 2016 multi-lab replication of ego depletion find?",
+      "choices": [
+        "An effect so small its range included zero",
+        "A large, reliable effect",
+        "That glucose restores willpower",
+        "That only some countries show it"
+      ],
+      "answer": 0,
+      "explanation": "Across 23 labs and 2,141 participants, the average effect was d = 0.04, not reliably different from zero."
+    },
+    {
+      "id": "f5",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Missing a single day badly sets back habit formation.",
+      "answer": false,
+      "explanation": "A single missed day had little impact. Repeated misses are what slow things down."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Psychology 2e",
+      "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "§6.3 Operant Conditioning; §10.1 Motivation",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "journal",
+      "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+      "authors": "Hagger, M. S., Chatzisarantis, N. L. D., et al.",
+      "publisher": "Perspectives on Psychological Science 11(4)",
+      "year": "2016",
+      "locator": "pp. 546–573",
+      "url": "https://doi.org/10.1177/1745691616652873",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "journal",
+      "title": "Habits in Everyday Life: Thought, Emotion, and Action",
+      "authors": "Wood, W., Quinn, J. M., & Kashy, D. A.",
+      "publisher": "Journal of Personality and Social Psychology 83(6)",
+      "year": "2002",
+      "locator": "pp. 1281–1297",
+      "url": "https://doi.org/10.1037/0022-3514.83.6.1281",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "organization",
+      "title": "How to form a habit (on Lally et al., 2010, European Journal of Social Psychology)",
+      "authors": "Jarrett, C.",
+      "publisher": "British Psychological Society, Research Digest",
+      "year": "2010",
+      "url": "https://www.bps.org.uk/research-digest/how-form-habit",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Motivation theories, intrinsic/extrinsic, Maslow (levels and criticism) and overjustification checked against OpenStax §10.1; reinforcement schedules against §6.3. Habit percentages and definition checked against Wood et al. (2002) pp. 1281, 1285. Lally figures (96 participants, 84 days, average 66, range 18 to a predicted 254, missed days) checked against the BPS Research Digest summary and a UCL blog; the paper itself was paywalled. Ego-depletion figures (23 labs, N = 2,141, d = 0.04, CI −0.07 to 0.15) checked against the Hagger et al. (2016) manuscript."
+  }
+}

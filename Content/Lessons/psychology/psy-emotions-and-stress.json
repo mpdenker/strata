@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "id": "psy-emotions-and-stress",
+  "topic": "psychology",
+  "order": 4,
+  "title": "Emotions & Stress",
+  "goal": "Learn what emotions are made of, how the stress response works in brain and body, and which coping methods help.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "headline": "Your heart is pounding. Is it fear, or excitement?",
+      "body": "Before an exam, a race or a first date, your body does much the same thing: faster heartbeat, sweaty palms, quick breathing. What you *feel* depends partly on how you read those signals.",
+      "visual": {
+        "kind": "symbol",
+        "name": "heart",
+        "caption": "Same body, different feelings",
+        "accessibilityLabel": "A heart, standing for a racing pulse."
+      }
+    },
+    {
+      "id": "parts",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "What an emotion is made of",
+      "body": "An emotion isn't one thing. Psychologists describe several parts: **physiological responses** (heart rate, breathing), **cognitive appraisal** (what you think the situation means), **expression** (face, voice, posture) and **subjective experience** (how it feels to you). Which part comes first is still argued over.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "cycle",
+        "nodes": [
+          {
+            "id": "b",
+            "label": "Body",
+            "detail": "arousal",
+            "symbol": "heart",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "a",
+            "label": "Appraisal",
+            "detail": "what it means",
+            "symbol": "brain",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "e",
+            "label": "Expression",
+            "detail": "face, voice",
+            "symbol": "face.smiling",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "f",
+            "label": "Feeling",
+            "detail": "your experience",
+            "symbol": "sparkles",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four parts of an emotion arranged in a circle: body, appraisal, expression and feeling."
+      }
+    },
+    {
+      "id": "theories",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Which comes first, body or feeling?",
+      "columns": [
+        {
+          "title": "James–Lange"
+        },
+        {
+          "title": "Cannon–Bard"
+        },
+        {
+          "title": "Schachter–Singer"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Order",
+          "values": [
+            "Body first, then the feeling",
+            "Body and feeling at the same time, independently",
+            "Body, then a label from context"
+          ]
+        },
+        {
+          "label": "In short",
+          "values": [
+            "\"I'm trembling, so I'm afraid\"",
+            "\"I tremble and feel afraid at once\"",
+            "\"I'm aroused, and given where I am, it must be fear\""
+          ]
+        }
+      ],
+      "takeaway": "Each theory captures something. Modern views give appraisal, the meaning you assign, a central role."
+    },
+    {
+      "id": "two-factor",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The two-factor experiment",
+      "body": "In 1962, Stanley Schachter and Jerome Singer injected men with epinephrine (adrenaline). Some were told to expect a racing heart; others weren't. Each then waited with an actor behaving either euphoric or angry. Men who weren't expecting the arousal tended to read it as the emotion around them. Men who knew to expect it didn't.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "ar",
+            "label": "Arousal",
+            "detail": "from adrenaline",
+            "symbol": "bolt",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "cx",
+            "label": "Context",
+            "detail": "a happy or angry companion",
+            "symbol": "person.2",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "em",
+            "label": "Emotion",
+            "detail": "the label you settle on",
+            "symbol": "face.smiling",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "ar",
+            "to": "em",
+            "style": "arrow",
+            "step": 3
+          },
+          {
+            "from": "cx",
+            "to": "em",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Arousal and context both point to the emotion a person ends up feeling."
+      }
+    },
+    {
+      "id": "faces",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1",
+        "s3"
+      ],
+      "contested": {
+        "note": "Textbooks often present a set of universal facial expressions. A major 2019 review argued that facial movements are not reliable or specific enough signals of emotion across contexts, people and cultures to read emotions from faces."
+      },
+      "heading": "Are emotional faces universal?",
+      "body": "A long research tradition, associated with Paul Ekman, holds that a set of emotions has universal facial expressions: happiness, surprise, sadness, fright, disgust, contempt and anger. Cultures still differ in **display rules**: when it's acceptable to show them.",
+      "visual": {
+        "kind": "iconArray",
+        "total": 7,
+        "columns": 7,
+        "symbol": "face.smiling",
+        "groups": [
+          {
+            "count": 7,
+            "color": "topic",
+            "label": "the seven proposed universal expressions"
+          }
+        ],
+        "accessibilityLabel": "Seven faces in a row, one for each proposed universal expression."
+      }
+    },
+    {
+      "id": "amygdala",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The brain's alarm",
+      "body": "The **amygdala**, a small structure deep in each temporal lobe, helps process emotional information. Joseph LeDoux's research showed its central role in fear, including learning to fear a signal that predicts danger.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.5,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.48,
+                0.6
+              ],
+              [
+                0.58,
+                0.6
+              ],
+              [
+                0.57,
+                0.9
+              ],
+              [
+                0.5,
+                0.9
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.6,
+                0.6
+              ],
+              [
+                0.76,
+                0.58
+              ],
+              [
+                0.87,
+                0.64
+              ],
+              [
+                0.84,
+                0.77
+              ],
+              [
+                0.7,
+                0.8
+              ],
+              [
+                0.6,
+                0.72
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.1,
+                0.5
+              ],
+              [
+                0.12,
+                0.34
+              ],
+              [
+                0.2,
+                0.2
+              ],
+              [
+                0.33,
+                0.11
+              ],
+              [
+                0.48,
+                0.08
+              ],
+              [
+                0.63,
+                0.1
+              ],
+              [
+                0.76,
+                0.17
+              ],
+              [
+                0.86,
+                0.29
+              ],
+              [
+                0.9,
+                0.43
+              ],
+              [
+                0.87,
+                0.56
+              ],
+              [
+                0.79,
+                0.64
+              ],
+              [
+                0.66,
+                0.68
+              ],
+              [
+                0.52,
+                0.68
+              ],
+              [
+                0.4,
+                0.7
+              ],
+              [
+                0.28,
+                0.68
+              ],
+              [
+                0.17,
+                0.62
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.42,
+                0.38
+              ],
+              [
+                0.56,
+                0.33
+              ]
+            ],
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.4,
+            "y": 0.57,
+            "r": 0.04,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.37,
+                0.61
+              ],
+              [
+                0.25,
+                0.84
+              ]
+            ],
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.2,
+            "y": 0.91,
+            "text": "amygdala",
+            "textSize": "body",
+            "w": 0.4,
+            "fill": "topic",
+            "step": 2
+          },
+          {
+            "shape": "symbol",
+            "x": 0.66,
+            "y": 0.38,
+            "name": "bell",
+            "size": 0.08,
+            "fill": "topic",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.2,
+            "y": 0.1,
+            "text": "front",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 1
+          }
+        ],
+        "accessibilityLabel": "A side view of a brain, front to the left. A small highlighted spot deep inside is labeled amygdala, next to an alarm bell."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "\"I notice my heart racing at a party, so I decide I must be excited.\" Which theory fits best?",
+          "choices": [
+            "Schachter–Singer two-factor theory",
+            "Cannon–Bard theory",
+            "Display rules",
+            "General adaptation syndrome"
+          ],
+          "answer": 0,
+          "explanation": "Arousal plus a label taken from the situation: the two factors."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "Researchers fully agree that emotions can be read reliably from facial expressions in every culture.",
+          "answer": false,
+          "explanation": "A 2019 review argued facial movements aren't reliable or specific enough across contexts and cultures. The question is debated."
+        }
+      ]
+    },
+    {
+      "id": "stress-response",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Stress: two systems, two speeds",
+      "body": "Facing a threat, the body responds on two tracks. The **sympathetic nervous system** acts in seconds, releasing adrenaline from the adrenal glands: fight or flight. The **HPA axis** works much more slowly, ending in the release of cortisol, which helps the body sustain its response.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "t",
+            "label": "Threat appraised",
+            "symbol": "exclamationmark.triangle",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "s",
+            "label": "Sympathetic system",
+            "detail": "fast: adrenaline",
+            "symbol": "bolt",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "h",
+            "label": "HPA axis",
+            "detail": "slower: cortisol",
+            "symbol": "hourglass",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "t",
+            "to": "s",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "t",
+            "to": "h",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A threat leads to two responses: the fast sympathetic system releasing adrenaline, and the slower HPA axis releasing cortisol."
+      }
+    },
+    {
+      "id": "hpa",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "The HPA axis, step by step",
+      "steps": [
+        {
+          "title": "Hypothalamus",
+          "body": "Releases corticotropin-releasing factor (CRF).",
+          "symbol": "brain"
+        },
+        {
+          "title": "Pituitary gland",
+          "body": "Responds by releasing ACTH into the blood.",
+          "symbol": "arrow.down.circle"
+        },
+        {
+          "title": "Adrenal glands",
+          "body": "ACTH prompts them to release cortisol.",
+          "symbol": "drop"
+        },
+        {
+          "title": "Cortisol",
+          "body": "Mobilizes energy and keeps the stress response going.",
+          "symbol": "bolt"
+        }
+      ]
+    },
+    {
+      "id": "gas",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Selye's general adaptation syndrome",
+      "steps": [
+        {
+          "title": "Alarm reaction",
+          "body": "The body recognizes the threat and mobilizes.",
+          "symbol": "bell"
+        },
+        {
+          "title": "Resistance",
+          "body": "It adapts and copes while the stressor continues.",
+          "symbol": "shield"
+        },
+        {
+          "title": "Exhaustion",
+          "body": "If stress goes on long enough, resources run down and illness becomes more likely.",
+          "symbol": "hourglass"
+        }
+      ]
+    },
+    {
+      "id": "inverted-u",
+      "type": "chart",
+      "sourceRefs": [
+        "s2"
+      ],
+      "chartKind": "line",
+      "dataKind": "illustrative",
+      "heading": "A little stress can help",
+      "xLabel": "Stress or arousal (low → high)",
+      "yLabel": "Performance",
+      "series": [
+        {
+          "name": "Performance",
+          "points": [
+            {
+              "x": 0,
+              "y": 20
+            },
+            {
+              "x": 1,
+              "y": 45
+            },
+            {
+              "x": 2,
+              "y": 68
+            },
+            {
+              "x": 3,
+              "y": 82
+            },
+            {
+              "x": 4,
+              "y": 86
+            },
+            {
+              "x": 5,
+              "y": 80
+            },
+            {
+              "x": 6,
+              "y": 64
+            },
+            {
+              "x": 7,
+              "y": 42
+            },
+            {
+              "x": 8,
+              "y": 22
+            }
+          ]
+        }
+      ],
+      "dataNote": "Shape only, numbers made up. It follows the curve shown in OpenStax: performance peaks at a moderate level of stress.",
+      "caption": "Too little arousal and you're flat; too much and you fall apart. The best performance tends to come somewhere in the middle. Treat it as a rough picture, not a precise law."
+    },
+    {
+      "id": "acute-chronic",
+      "type": "comparison",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Short bursts vs the long haul",
+      "columns": [
+        {
+          "title": "Acute stress",
+          "symbol": "bolt"
+        },
+        {
+          "title": "Chronic stress",
+          "symbol": "calendar"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Lasts",
+          "values": [
+            "Minutes to hours",
+            "Weeks, months or longer"
+          ]
+        },
+        {
+          "label": "Immune system",
+          "values": [
+            "Can briefly boost it",
+            "Can significantly weaken it"
+          ]
+        },
+        {
+          "label": "Example finding",
+          "values": [
+            "Short bursts of cortisol support the body",
+            "Stressors lasting over a month raised the rate of catching a cold to about 50%, from about 35%"
+          ]
+        },
+        {
+          "label": "Heart",
+          "values": [
+            "Usually harmless",
+            "Implicated in high blood pressure and coronary artery disease"
+          ]
+        }
+      ],
+      "takeaway": "Stress itself isn't the enemy. Stress that never switches off is."
+    },
+    {
+      "id": "appraisal",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s2"
+      ],
+      "symbol": "brain",
+      "statement": "Stress starts with an appraisal.",
+      "body": "Richard Lazarus described two judgments. **Primary appraisal**: how much harm or threat does this pose? **Secondary appraisal**: what can I do about it, and will it work? The same exam can be a threat to one student and a challenge to another."
+    },
+    {
+      "id": "coping-types",
+      "type": "comparison",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Two ways to cope",
+      "columns": [
+        {
+          "title": "Problem-focused",
+          "symbol": "wrench"
+        },
+        {
+          "title": "Emotion-focused",
+          "symbol": "heart"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Aims to",
+          "values": [
+            "Change or fix the cause of stress",
+            "Reduce the bad feelings it causes"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "Make a study plan; ask for an extension",
+            "Go for a run; talk it through with a friend"
+          ]
+        },
+        {
+          "label": "Best when",
+          "values": [
+            "You can change the situation",
+            "You can't, at least not right now"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s2",
+        "s4"
+      ],
+      "heading": "Coping methods with evidence",
+      "steps": [
+        {
+          "title": "Exercise",
+          "body": "Its benefit for stress is well established.",
+          "symbol": "figure.walk"
+        },
+        {
+          "title": "Social support",
+          "body": "A review of 148 studies linked strong social ties to a 50% greater likelihood of survival.",
+          "symbol": "person.2"
+        },
+        {
+          "title": "Relaxation",
+          "body": "Herbert Benson's relaxation response has been used effectively for high blood pressure.",
+          "symbol": "leaf"
+        },
+        {
+          "title": "Sleep routine",
+          "body": "The National Institute of Mental Health recommends sticking to one.",
+          "symbol": "moon"
+        },
+        {
+          "title": "Reach out",
+          "body": "Talk to friends or family, and seek professional help if stress feels overwhelming.",
+          "symbol": "text.bubble"
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Which part of the stress response acts fastest?",
+          "choices": [
+            "The sympathetic nervous system releasing adrenaline",
+            "The HPA axis releasing cortisol",
+            "The exhaustion stage",
+            "Secondary appraisal"
+          ],
+          "answer": 0,
+          "explanation": "The sympathetic system works within seconds. The HPA axis, ending in cortisol, works much more slowly."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "You can't change tomorrow's exam date, so you go for a run to calm down. That's…",
+          "choices": [
+            "Emotion-focused coping",
+            "Problem-focused coping",
+            "Primary appraisal",
+            "The alarm reaction"
+          ],
+          "answer": 0,
+          "explanation": "You're reducing the feelings, not changing the stressor itself."
+        }
+      ]
+    },
+    {
+      "id": "exam-week",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Real example: exam week",
+      "steps": [
+        {
+          "title": "Appraisal",
+          "body": "\"Four exams in five days. Can I handle this?\" That judgment starts the response.",
+          "symbol": "brain"
+        },
+        {
+          "title": "Alarm",
+          "body": "Racing heart in the exam hall: adrenaline at work, and at moderate levels it can sharpen focus.",
+          "symbol": "bolt"
+        },
+        {
+          "title": "Resistance",
+          "body": "Days of late nights keep cortisol up. You cope, but it costs you.",
+          "symbol": "shield"
+        },
+        {
+          "title": "Problem-focused",
+          "body": "Make a schedule and start with the subject you can still change most.",
+          "symbol": "calendar"
+        },
+        {
+          "title": "Emotion-focused",
+          "body": "A walk, a call home, a proper night's sleep before the hardest exam.",
+          "symbol": "moon"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Why it matters",
+      "body": "Heart disease causes about one in three deaths in the United States, and prolonged stress is one of its contributors. Knowing how stress works helps you tell useful pressure from harmful strain, and pick a coping method that fits.",
+      "visual": {
+        "kind": "symbol",
+        "name": "heart.text.square",
+        "caption": "Health, performance, relationships",
+        "accessibilityLabel": "A heart, standing for health."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Emotions combine body signals, appraisal, expression and feeling; theories disagree about the order.",
+        "Stress runs on two tracks: fast adrenaline and slower cortisol. Short bursts can help, chronic stress harms.",
+        "Your appraisal shapes the response, and coping can target the problem or the feelings."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "According to the James–Lange theory, which comes first?",
+      "choices": [
+        "The body's arousal",
+        "The feeling",
+        "Both at once",
+        "A label from context"
+      ],
+      "answer": 0,
+      "explanation": "James–Lange: you notice your body's reaction, and the feeling follows from it."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "What are the three stages of Selye's general adaptation syndrome, in order?",
+      "choices": [
+        "Alarm, resistance, exhaustion",
+        "Resistance, alarm, exhaustion",
+        "Appraisal, coping, recovery",
+        "Alarm, exhaustion, recovery"
+      ],
+      "answer": 0,
+      "explanation": "The body mobilizes, then adapts while the stressor continues, then runs down if it lasts too long."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Brief bursts of cortisol always weaken the immune system.",
+      "answer": false,
+      "explanation": "Short bursts can temporarily improve immune function. It's long-term, chronic elevation that weakens it."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "\"How much harm could this do to me?\" is an example of…",
+      "choices": [
+        "Primary appraisal",
+        "Secondary appraisal",
+        "Emotion-focused coping",
+        "A display rule"
+      ],
+      "answer": 0,
+      "explanation": "Primary appraisal judges the threat. Secondary appraisal judges your options for dealing with it."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Which brain structure is most closely tied to fear?",
+      "choices": [
+        "The amygdala",
+        "The hippocampus",
+        "The cerebellum",
+        "The pituitary gland"
+      ],
+      "answer": 0,
+      "explanation": "LeDoux's research showed the amygdala's central role in fear."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "textbook",
+      "title": "Psychology 2e",
+      "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "§10.4 Emotion",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "textbook",
+      "title": "Psychology 2e",
+      "authors": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "Ch. 14, Stress, Lifestyle, and Health (§14.1, 14.3, 14.4)",
+      "url": "https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "journal",
+      "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements",
+      "authors": "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D.",
+      "publisher": "Psychological Science in the Public Interest 20(1)",
+      "year": "2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "government",
+      "title": "I'm So Stressed Out! Fact Sheet",
+      "authors": "National Institute of Mental Health",
+      "publisher": "U.S. National Institutes of Health",
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Emotion components, the three theories, Schachter & Singer (1962), amygdala/LeDoux and the seven universal expressions checked against OpenStax §10.4. Stress pathways (adrenaline; CRF → ACTH → cortisol), Selye's stages, the inverted-U figure, acute vs chronic effects (cold rates ~50% vs ~35%), Lazarus appraisal, coping types, exercise, relaxation, social support (148 studies, 50%) and heart disease (about one in three U.S. deaths) checked against OpenStax §14.1, 14.3, 14.4. Barrett et al. (2019) conclusion checked against its abstract and executive summary. NIMH tips checked against the fact sheet. Dropped: Yerkes–Dodson name and date, prefrontal cortex, stress-reappraisal studies (not in the sources read)."
+  }
+}

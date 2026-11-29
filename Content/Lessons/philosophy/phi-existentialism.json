@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "id": "phi-existentialism",
+  "topic": "philosophy",
+  "order": 5,
+  "title": "Existentialism",
+  "goal": "Understand existentialism's core ideas: existence before essence, radical freedom, bad faith, authenticity, the absurd.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "headline": "No one hands you a meaning. Now what?",
+      "body": "No rulebook came with your life telling you what it's for. Your family, school and culture offer suggestions, but you decide which to accept. For existentialists, that isn't a tragedy to escape. It's the basic fact of being human, and the starting point for living well.",
+      "visual": {
+        "kind": "symbol",
+        "name": "questionmark.circle",
+        "caption": "Meaning isn't given; it's made",
+        "accessibilityLabel": "A question mark."
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "sourceRefs": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "heading": "Key works",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1927",
+          "sortKey": 1927,
+          "title": "Heidegger, Being and Time"
+        },
+        {
+          "date": "1942",
+          "sortKey": 1942.8,
+          "title": "Camus, The Myth of Sisyphus"
+        },
+        {
+          "date": "1943",
+          "sortKey": 1943,
+          "title": "Sartre, Being and Nothingness"
+        },
+        {
+          "date": "1945",
+          "sortKey": 1945.9,
+          "title": "Sartre's lecture \"Existentialism Is a Humanism\"",
+          "detail": "published 1946"
+        },
+        {
+          "date": "1949",
+          "sortKey": 1949,
+          "title": "Beauvoir, The Second Sex"
+        }
+      ]
+    },
+    {
+      "id": "existence-essence",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "person",
+      "statement": "Existence precedes essence.",
+      "body": "Jean-Paul Sartre called this \"the first principle of existentialism.\" Humans first exist, and only afterwards define what they are, through their choices and actions. There's no fixed human nature or purpose handed to you in advance."
+    },
+    {
+      "id": "tool-vs-human",
+      "type": "comparison",
+      "heading": "A tool vs a person",
+      "columns": [
+        {
+          "title": "A designed object",
+          "symbol": "wrench"
+        },
+        {
+          "title": "A human being",
+          "symbol": "person"
+        }
+      ],
+      "rows": [
+        {
+          "label": "What comes first",
+          "values": [
+            "Its purpose: someone designs it to do a job",
+            "Existence: you're here before any purpose"
+          ]
+        },
+        {
+          "label": "What it is",
+          "values": [
+            "Fixed by the design",
+            "Shaped by what you choose and do"
+          ]
+        },
+        {
+          "label": "If it doesn't fit its purpose",
+          "values": [
+            "It's defective",
+            "There was no preset purpose to fail"
+          ]
+        }
+      ],
+      "takeaway": "That's the contrast Sartre draws: for objects, essence comes first; for people, existence does."
+    },
+    {
+      "id": "condemned",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Condemned to be free",
+      "body": "If no fixed nature decides for you, then you are responsible for what you make of yourself. Sartre put it bluntly: we are \"condemned to be free,\" because \"there are no excuses behind us nor justifications before us.\" Even refusing to choose is a choice.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "n",
+            "label": "No given nature",
+            "symbol": "xmark.circle",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "f",
+            "label": "Total freedom",
+            "symbol": "sparkles",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "r",
+            "label": "Total responsibility",
+            "symbol": "scale.3d",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "n",
+            "to": "f",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "f",
+            "to": "r",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "No given nature leads to total freedom, which leads to total responsibility."
+      }
+    },
+    {
+      "id": "anxiety",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Anxiety: the vertigo of choice",
+      "body": "Facing a dizzying array of options with nothing outside you to settle them produces a particular feeling: anxiety (or anguish). Existentialists treat it not as a malfunction but as a sign that you're aware of your own freedom.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "symbol",
+            "x": 0.15,
+            "y": 0.5,
+            "name": "person",
+            "size": 0.1,
+            "fill": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.22,
+                0.5
+              ],
+              [
+                0.85,
+                0.12
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.22,
+                0.5
+              ],
+              [
+                0.88,
+                0.35
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.22,
+                0.5
+              ],
+              [
+                0.9,
+                0.55
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.22,
+                0.5
+              ],
+              [
+                0.88,
+                0.75
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.22,
+                0.5
+              ],
+              [
+                0.85,
+                0.92
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.06,
+            "text": "every path open; none chosen for you",
+            "textSize": "caption",
+            "w": 0.8,
+            "fill": "muted",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A person facing many diverging dashed paths, none marked as the right one."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What does \"existence precedes essence\" mean?",
+          "choices": [
+            "People exist first, then define themselves through their choices",
+            "Human nature is fixed at birth",
+            "Objects exist before people",
+            "Only existing things have value"
+          ],
+          "answer": 0,
+          "explanation": "There's no preset purpose for a human being; you become what you make of yourself."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "For Sartre, refusing to make a decision lets you escape responsibility.",
+          "answer": false,
+          "explanation": "Refusing is itself a choice. We are \"condemned to be free.\""
+        }
+      ]
+    },
+    {
+      "id": "bad-faith",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Bad faith: the waiter who plays a waiter",
+      "body": "**Bad faith** is lying to yourself about your freedom: pretending you *are* a fixed role so you don't have to own your choices. Sartre's most famous example is a café waiter whose movements are a little too precise and eager, as if he were nothing but \"a waiter.\" He is acting out a role, as though he had no choice.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "symbol",
+            "x": 0.25,
+            "y": 0.6,
+            "name": "person",
+            "size": 0.16,
+            "fill": "ink",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.31,
+            "y": 0.36,
+            "w": 0.16,
+            "h": 0.025,
+            "fill": "ink",
+            "stroke": "none",
+            "step": 2
+          },
+          {
+            "shape": "circle",
+            "x": 0.39,
+            "y": 0.32,
+            "r": 0.025,
+            "fill": "topic",
+            "stroke": "none",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.3,
+                0.48
+              ],
+              [
+                0.34,
+                0.385
+              ]
+            ],
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.56,
+            "y": 0.32,
+            "w": 0.38,
+            "h": 0.3,
+            "corner": 0.04,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.75,
+            "y": 0.47,
+            "text": "\"I'm just a waiter\"",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A waiter balancing a tray, with a thought bubble saying I'm just a waiter."
+      }
+    },
+    {
+      "id": "authenticity",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Authenticity: owning your choices",
+      "body": "The opposite of bad faith is **authenticity**: living in honest awareness of your freedom and taking ownership of what you do. It doesn't prescribe one right way to live. An authentic life is one willing to break with tradition and social convention when your own commitments demand it.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "b",
+            "label": "Bad faith",
+            "detail": "\"I had no choice\"",
+            "symbol": "xmark.circle",
+            "style": "muted",
+            "step": 1
+          },
+          {
+            "id": "a",
+            "label": "Authenticity",
+            "detail": "\"I chose this, and I own it\"",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "b",
+            "to": "a",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "From bad faith, I had no choice, to authenticity, I chose this and I own it."
+      }
+    },
+    {
+      "id": "nietzsche",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Nietzsche: after the death of God",
+      "body": "In *The Gay Science* (§125), Friedrich Nietzsche's madman announces that God is dead: the shared religious framework that once gave Europe its values had collapsed. Without it, Nietzsche warned, we risk wandering \"as if through an endless nothing.\" His answer was that people must create their own meanings and values.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "o",
+            "label": "Inherited values",
+            "symbol": "building.columns",
+            "style": "muted",
+            "step": 1
+          },
+          {
+            "id": "n",
+            "label": "Collapse",
+            "detail": "\"God is dead\"",
+            "symbol": "exclamationmark.triangle",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Created values",
+            "symbol": "paintbrush",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "o",
+            "to": "n",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "n",
+            "to": "c",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Inherited values collapse, and people must create their own."
+      }
+    },
+    {
+      "id": "camus",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "contested": {
+        "note": "Camus is often grouped with the existentialists, but he denied being one, and wrote The Myth of Sisyphus explicitly against existentialists such as Kierkegaard, Jaspers and Heidegger."
+      },
+      "heading": "Camus and the absurd",
+      "body": "Albert Camus called the clash between our hunger for meaning and a silent universe **the absurd**. His image is Sisyphus, condemned by the gods to push a rock up a hill forever, only to watch it roll back down. Camus' surprising conclusion: we can face the absurd without despair, and even find joy in the struggle itself.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.05,
+                0.9
+              ],
+              [
+                0.75,
+                0.2
+              ],
+              [
+                0.95,
+                0.9
+              ]
+            ],
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.52,
+            "y": 0.36,
+            "r": 0.06,
+            "fill": "muted",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "symbol",
+            "x": 0.43,
+            "y": 0.47,
+            "name": "figure.walk",
+            "size": 0.08,
+            "fill": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.6,
+                0.22
+              ],
+              [
+                0.7,
+                0.12
+              ],
+              [
+                0.82,
+                0.2
+              ]
+            ],
+            "arrow": true,
+            "dashed": true,
+            "stroke": "muted",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A figure pushing a boulder up a steep hill, with an arrow showing it will roll back down."
+      }
+    },
+    {
+      "id": "sisyphus",
+      "type": "quote",
+      "sourceRefs": [
+        "s3"
+      ],
+      "text": "One must imagine Sisyphus happy.",
+      "speaker": "Albert Camus",
+      "work": "The Myth of Sisyphus",
+      "year": "1942",
+      "publicDomain": false
+    },
+    {
+      "id": "beauvoir",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4",
+        "s1"
+      ],
+      "heading": "Beauvoir: becoming a woman",
+      "body": "Simone de Beauvoir applied existentialist ideas to sex and gender in *The Second Sex* (1949). Her famous claim is that a woman \"is not born, but rather becomes a woman\": what society calls femininity isn't a fixed essence but a situation people are shaped into, and one that can be challenged.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "b",
+            "label": "Born",
+            "symbol": "person",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "s",
+            "label": "Shaped by society",
+            "detail": "expectations, roles",
+            "symbol": "person.3",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Can be challenged",
+            "symbol": "arrow.triangle.2.circlepath",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "b",
+            "to": "s",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "s",
+            "to": "c",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "From birth, people are shaped by social expectations, which can be challenged."
+      }
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "\"I can't change careers; I'm just an accountant, that's who I am.\" Sartre would call this…",
+          "choices": [
+            "Bad faith",
+            "Authenticity",
+            "The absurd",
+            "Anxiety"
+          ],
+          "answer": 0,
+          "explanation": "It pretends a role is a fixed nature to avoid owning a choice."
+        },
+        {
+          "id": "c2q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "Camus happily accepted the label \"existentialist.\"",
+          "answer": false,
+          "explanation": "He denied being an existentialist, even though his ideas are often taught alongside theirs."
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "type": "steps",
+      "style": "numbered",
+      "heading": "Real example: choosing a major",
+      "steps": [
+        {
+          "title": "The pressure",
+          "body": "\"My parents expect pre-med.\" \"Everyone says computer science pays.\"",
+          "symbol": "person.3"
+        },
+        {
+          "title": "Spot the bad faith",
+          "body": "\"I have no choice\" usually means \"I'd rather not own this choice.\" You do have one, even if every option has costs.",
+          "symbol": "exclamationmark.triangle"
+        },
+        {
+          "title": "Feel the anxiety",
+          "body": "That uneasy feeling is your freedom showing up. It's not a sign you're doing it wrong.",
+          "symbol": "heart"
+        },
+        {
+          "title": "Choose and own it",
+          "body": "Pick for reasons you can stand behind, including family or money if those truly matter to you.",
+          "symbol": "checkmark.circle"
+        },
+        {
+          "title": "Keep choosing",
+          "body": "No choice defines you forever. You keep becoming who you are.",
+          "symbol": "arrow.triangle.2.circlepath"
+        }
+      ]
+    },
+    {
+      "id": "criticisms",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1",
+        "s3"
+      ],
+      "heading": "Criticisms",
+      "body": "Critics have charged existentialism with promoting nihilism: if no values are given, why not anything? Its defenders argue it shouldn't be dismissed that way, since it demands taking full responsibility. Marxist critics attacked Sartre's focus on the individual; and Camus wrote The Myth of Sisyphus explicitly against existentialists like Kierkegaard and Heidegger.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "n",
+            "label": "Nihilism?",
+            "detail": "if nothing is given, anything goes",
+            "symbol": "exclamationmark.triangle",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "i",
+            "label": "Too individualistic?",
+            "detail": "Marxist critics",
+            "symbol": "person",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Escaping the absurd?",
+            "detail": "Camus' critique",
+            "symbol": "mountain.2",
+            "style": "outline",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three criticisms: nihilism, being too individualistic, and escaping the absurd."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "heading": "Why it matters",
+      "body": "Whenever you hear \"that's just how I am\" or \"I had no choice,\" existentialism invites a second look. It won't tell you what to do with your life, but it insists that the choosing is yours.",
+      "visual": {
+        "kind": "symbol",
+        "name": "figure.walk",
+        "caption": "Your life, your choices",
+        "accessibilityLabel": "A walking figure."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Existence precedes essence: humans have no preset purpose and define themselves through their choices.",
+        "That freedom brings anxiety and full responsibility; bad faith denies it, authenticity owns it.",
+        "Nietzsche, Camus and Beauvoir took these ideas in different directions: creating values, facing the absurd, and challenging assigned roles."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Why does Sartre say we are \"condemned to be free\"?",
+      "choices": [
+        "There are no excuses behind us or justifications before us, so we must choose",
+        "Laws restrict our freedom",
+        "Freedom is a punishment from God",
+        "We can't make choices at all"
+      ],
+      "answer": 0,
+      "explanation": "With no fixed nature or given values, every choice is ours, including the choice not to choose."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "What does Camus mean by \"the absurd\"?",
+      "choices": [
+        "The clash between our search for meaning and a universe that offers none",
+        "Anything silly or funny",
+        "A logical contradiction",
+        "The fear of death"
+      ],
+      "answer": 0,
+      "explanation": "We crave meaning; the universe is silent. Camus' Sisyphus faces that clash."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Which book did Simone de Beauvoir publish in 1949?",
+      "choices": [
+        "The Second Sex",
+        "Being and Nothingness",
+        "The Myth of Sisyphus",
+        "Being and Time"
+      ],
+      "answer": 0,
+      "explanation": "The Second Sex applied existentialist ideas to how women are shaped by society."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Existentialists hold that every person is born with a fixed human nature that determines their purpose.",
+      "answer": false,
+      "explanation": "The core claim is the reverse: existence comes first, and we define ourselves afterwards."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "What is authenticity, for existentialists?",
+      "choices": [
+        "Living in honest awareness of your freedom and owning your choices",
+        "Following tradition faithfully",
+        "Never changing your mind",
+        "Expressing every feeling"
+      ],
+      "answer": 0,
+      "explanation": "Authentic living owns its choices, even when that means breaking with convention."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "encyclopedia",
+      "title": "Existentialism",
+      "authors": "Aho, K.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": "2023",
+      "url": "https://plato.stanford.edu/entries/existentialism/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "s2",
+      "kind": "encyclopedia",
+      "title": "Jean-Paul Sartre",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": "2026",
+      "url": "https://plato.stanford.edu/entries/sartre/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "s3",
+      "kind": "encyclopedia",
+      "title": "Albert Camus",
+      "authors": "Aronson, R.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": "2021",
+      "url": "https://plato.stanford.edu/entries/camus/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": "s4",
+      "kind": "encyclopedia",
+      "title": "Simone de Beauvoir",
+      "authors": "Bergoffen, D., & Burke, M.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": "2023",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-27",
+    "notes": "'Existence precedes essence' as the first principle, 'condemned to be free… no excuses behind us nor justifications before us', the 'dizzying array of options', authenticity breaking with tradition, the Nietzsche §125 phrase 'as if through an endless nothing', Beauvoir's 'is not born, but rather becomes a woman', Being and Time (1927), the defense against the nihilism charge and Marxist critics checked against SEP 'Existentialism'. Being and Nothingness (1943), the 1945 lecture published 1946, and bad faith checked against SEP 'Sartre'; the café waiter is from the same entry (later section). Myth of Sisyphus (October 1942), the absurd, 'One must imagine Sisyphus happy', Camus denying he was an existentialist and writing against Kierkegaard, Jaspers and Heidegger checked against SEP 'Camus'. The Second Sex (1949) checked against SEP 'Beauvoir'. Dropped: life dates for Kierkegaard and Nietzsche, the 'dizziness of freedom' phrase, the paper-knife example and a verbatim 'God is dead' quote (not confirmed in sources reached); the tool-vs-person table is the lesson's own illustration."
+  }
+}

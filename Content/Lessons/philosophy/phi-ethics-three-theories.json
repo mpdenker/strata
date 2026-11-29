@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 1,
+  "id": "phi-ethics-three-theories",
+  "topic": "philosophy",
+  "order": 3,
+  "title": "Ethics: Utilitarianism, Kant & Virtue",
+  "goal": "Compare the three major ethical theories by applying each to the same dilemmas, and see where they clash.",
+  "minutes": 13,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s4"
+      ],
+      "headline": "A runaway trolley will kill five people. You can pull a lever.",
+      "body": "Pull it, and the trolley switches to a side track where it will kill one person instead. Would you pull? Now change one detail: the only way to stop it is to push a bystander onto the track. Would you push? Many people answer the two differently, though the numbers are the same. Why?",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 2,
+        "items": [
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.05,
+                0.6
+              ],
+              [
+                0.45,
+                0.6
+              ],
+              [
+                0.95,
+                0.6
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.45,
+                0.6
+              ],
+              [
+                0.95,
+                0.25
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.08,
+            "y": 0.52,
+            "w": 0.1,
+            "h": 0.12,
+            "corner": 0.02,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "symbol",
+            "x": 0.85,
+            "y": 0.5,
+            "name": "person.3",
+            "size": 0.08,
+            "fill": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.85,
+            "y": 0.72,
+            "text": "five",
+            "textSize": "caption",
+            "step": 2
+          },
+          {
+            "shape": "symbol",
+            "x": 0.85,
+            "y": 0.2,
+            "name": "person",
+            "size": 0.06,
+            "fill": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.72,
+            "y": 0.12,
+            "text": "one",
+            "textSize": "caption",
+            "step": 2
+          },
+          {
+            "shape": "symbol",
+            "x": 0.42,
+            "y": 0.82,
+            "name": "slider.horizontal.3",
+            "size": 0.06,
+            "fill": "topic",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.42,
+            "y": 0.95,
+            "text": "lever",
+            "textSize": "caption",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A trolley heading toward five people on the main track. A lever could switch it to a side track with one person."
+      }
+    },
+    {
+      "id": "what-ethics-asks",
+      "type": "textVisual",
+      "heading": "What ethics asks",
+      "body": "Ethics asks two big questions: **what should I do?** and **how should I live?** The three theories in this lesson give different answers about what makes an action right: its results, its principle, or the character it expresses.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "c",
+            "label": "Consequences",
+            "detail": "utilitarianism",
+            "symbol": "chart.bar",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "d",
+            "label": "Duty",
+            "detail": "Kant",
+            "symbol": "doc.text",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "v",
+            "label": "Character",
+            "detail": "virtue ethics",
+            "symbol": "person",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three answers to what makes an action right: consequences (utilitarianism), duty (Kant) and character (virtue ethics)."
+      }
+    },
+    {
+      "id": "levels",
+      "type": "textVisual",
+      "heading": "Three levels of ethics",
+      "body": "**Metaethics** asks what morality is: are there moral facts at all? **Normative ethics** asks what makes actions right or wrong, which is where our three theories live. **Applied ethics** tackles concrete issues like medicine, business and technology.",
+      "visual": {
+        "kind": "layers",
+        "direction": "down",
+        "layers": [
+          {
+            "label": "Metaethics",
+            "detail": "what is morality?",
+            "symbol": "questionmark.circle"
+          },
+          {
+            "label": "Normative ethics",
+            "detail": "what makes actions right?",
+            "symbol": "scale.3d"
+          },
+          {
+            "label": "Applied ethics",
+            "detail": "this case, right now",
+            "symbol": "hand.raised"
+          }
+        ],
+        "accessibilityLabel": "Three levels from abstract to concrete: metaethics, normative ethics and applied ethics."
+      }
+    },
+    {
+      "id": "utilitarianism",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Utilitarianism: the greatest happiness",
+      "body": "Jeremy Bentham and John Stuart Mill argued that what makes an action right is its results, specifically the happiness it produces for everyone affected, counted equally. No one's happiness counts more than anyone else's, including your own.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "Options",
+            "symbol": "list.bullet",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "h",
+            "label": "Add up happiness",
+            "detail": "for everyone affected",
+            "symbol": "sum",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Choose the most",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "h",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "h",
+            "to": "c",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Utilitarian reasoning: list the options, add up the happiness each produces for everyone, choose the most."
+      }
+    },
+    {
+      "id": "mill",
+      "type": "quote",
+      "sourceRefs": [
+        "s1"
+      ],
+      "text": "The creed which accepts as the foundation of morals, Utility, or the Greatest Happiness Principle, holds that actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness.",
+      "speaker": "John Stuart Mill",
+      "work": "Utilitarianism, ch. 2",
+      "year": "1863",
+      "publicDomain": true
+    },
+    {
+      "id": "adding-up",
+      "type": "chart",
+      "chartKind": "bar",
+      "dataKind": "illustrative",
+      "heading": "Adding up happiness",
+      "xLabel": "Person affected",
+      "yLabel": "Change in happiness",
+      "series": [
+        {
+          "name": "Option A",
+          "points": [
+            {
+              "x": "You",
+              "y": 8
+            },
+            {
+              "x": "Friend",
+              "y": 2
+            },
+            {
+              "x": "Stranger 1",
+              "y": -1
+            },
+            {
+              "x": "Stranger 2",
+              "y": -1
+            }
+          ]
+        },
+        {
+          "name": "Option B",
+          "points": [
+            {
+              "x": "You",
+              "y": 3
+            },
+            {
+              "x": "Friend",
+              "y": 3
+            },
+            {
+              "x": "Stranger 1",
+              "y": 3
+            },
+            {
+              "x": "Stranger 2",
+              "y": 3
+            }
+          ]
+        }
+      ],
+      "dataNote": "Made-up units of happiness. A totals 8; B totals 12.",
+      "caption": "Option A is better for you, but B produces more total happiness, so a utilitarian picks B. Measuring happiness in practice is, of course, the hard part."
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "For a utilitarian, what makes an action right?",
+          "choices": [
+            "It produces the most overall happiness",
+            "It follows a universal rule",
+            "It's what a virtuous person would do",
+            "It's legal"
+          ],
+          "answer": 0,
+          "explanation": "Mill: actions are right in proportion as they tend to promote happiness, counting everyone affected."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "In utilitarian reasoning, your own happiness counts more than a stranger's.",
+          "answer": false,
+          "explanation": "Everyone's happiness counts equally, including yours, but no more."
+        }
+      ]
+    },
+    {
+      "id": "kant",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Kant: act on principles anyone could follow",
+      "body": "Immanuel Kant argued that results don't make an act right; its principle does. His **categorical imperative** says: act only in such a way that you could also will your principle to become a universal law. A second formulation: treat humanity, in yourself and others, never merely as a means, but always also as an end.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "column",
+        "nodes": [
+          {
+            "id": "u",
+            "label": "Universal law",
+            "detail": "could everyone act on your principle?",
+            "symbol": "globe",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "h",
+            "label": "Humanity",
+            "detail": "never use people merely as tools",
+            "symbol": "person.2",
+            "style": "filled",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Two formulations of Kant's categorical imperative: universal law, and treating humanity never merely as a means."
+      }
+    },
+    {
+      "id": "lying-promise",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "The universal-law test, on a lying promise",
+      "steps": [
+        {
+          "title": "Your principle",
+          "body": "\"When I need money, I'll promise to repay it, knowing I won't.\"",
+          "symbol": "text.bubble"
+        },
+        {
+          "title": "Universalize it",
+          "body": "Imagine everyone in need made false promises.",
+          "symbol": "globe"
+        },
+        {
+          "title": "It collapses",
+          "body": "No one would believe promises anymore, so the lie couldn't even work.",
+          "symbol": "xmark.octagon"
+        },
+        {
+          "title": "Verdict",
+          "body": "Making lying promises is forbidden: a strict, perfect duty.",
+          "symbol": "scale.3d"
+        }
+      ]
+    },
+    {
+      "id": "aristotle",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Virtue ethics: be a good person",
+      "body": "Aristotle asked not \"what rule?\" but \"what kind of person should I be?\" Virtues are good character traits, and each lies at a mean between two extremes. The courageous person stands between the coward, who flees every danger, and the rash person, who rushes into any. Finding the mean takes **practical wisdom** (*phronesis*).",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 2.4,
+        "items": [
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.05,
+                0.5
+              ],
+              [
+                0.95,
+                0.5
+              ]
+            ],
+            "stroke": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.1,
+            "y": 0.5,
+            "r": 0.035,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.12,
+            "y": 0.2,
+            "text": "Cowardice",
+            "textSize": "body",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.12,
+            "y": 0.82,
+            "text": "too little",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.9,
+            "y": 0.5,
+            "r": 0.035,
+            "fill": "muted",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.88,
+            "y": 0.2,
+            "text": "Rashness",
+            "textSize": "body",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.88,
+            "y": 0.82,
+            "text": "too much",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.5,
+            "y": 0.5,
+            "r": 0.06,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.15,
+            "text": "Courage",
+            "textSize": "headline",
+            "fill": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.85,
+            "text": "the mean",
+            "textSize": "caption",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "A line with cowardice at one end and rashness at the other; courage sits highlighted at the mean in the middle."
+      }
+    },
+    {
+      "id": "three-theories",
+      "type": "comparison",
+      "sourceRefs": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "heading": "The three theories, side by side",
+      "columns": [
+        {
+          "title": "Utilitarianism"
+        },
+        {
+          "title": "Kantian ethics"
+        },
+        {
+          "title": "Virtue ethics"
+        }
+      ],
+      "rows": [
+        {
+          "label": "What matters",
+          "values": [
+            "Results: total happiness",
+            "The principle you act on",
+            "Your character"
+          ]
+        },
+        {
+          "label": "How to decide",
+          "values": [
+            "Add up the effects",
+            "Could everyone do it? Am I using someone?",
+            "What would a wise, good person do?"
+          ]
+        },
+        {
+          "label": "Key thinkers",
+          "values": [
+            "Bentham, Mill",
+            "Kant",
+            "Aristotle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trolley-verdicts",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4",
+        "s2"
+      ],
+      "heading": "Back to the trolley",
+      "body": "A simple utilitarian count says one death is better than five, so switch the track, and perhaps even push the bystander. A Kantian sees a difference: pushing someone uses them merely as a means to stop the trolley. Philosophers have built many variations on these cases, following Philippa Foot (1967) and Judith Jarvis Thomson, precisely because intuitions split.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "sw",
+            "label": "Switch the track",
+            "detail": "one dies instead of five",
+            "symbol": "arrow.triangle.branch",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "pu",
+            "label": "Push the bystander",
+            "detail": "one dies instead of five",
+            "symbol": "hand.raised",
+            "style": "outline",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "Two versions of the dilemma with the same numbers: switching the track, and pushing a bystander."
+      }
+    },
+    {
+      "id": "objections",
+      "type": "keyIdea",
+      "symbol": "exclamationmark.triangle",
+      "statement": "Each theory has a famous problem.",
+      "body": "**Utilitarianism**: if harvesting one healthy patient's organs would save five, the numbers seem to say do it, which almost everyone finds monstrous. **Kant**: an absolute ban on lying seems to forbid lying even to a murderer asking where your friend is hiding. **Virtue ethics**: \"do what a virtuous person would do\" can leave you unsure what, concretely, to do."
+    },
+    {
+      "id": "no-consensus",
+      "type": "keyIdea",
+      "symbol": "exclamationmark.bubble",
+      "contested": {
+        "note": "There is no consensus among professional philosophers about which normative theory is correct; each of the three has substantial support, and many philosophers combine elements of them."
+      },
+      "statement": "No winner, after two thousand years.",
+      "body": "These theories have been refined for centuries, and each captures something the others miss: results matter, people aren't tools, and character shapes what we see as right. Many philosophers today borrow from more than one."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Why does Kant's universal-law test forbid lying promises?",
+          "choices": [
+            "If everyone made them, no one would trust promises, so the plan defeats itself",
+            "They usually cause unhappiness",
+            "A virtuous person wouldn't make them",
+            "They're illegal"
+          ],
+          "answer": 0,
+          "explanation": "The maxim can't be willed as a universal law: universalized, promising itself would break down."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "According to Aristotle, courage is a mean between…",
+          "choices": [
+            "Cowardice and rashness",
+            "Fear and anger",
+            "Pride and humility",
+            "Justice and mercy"
+          ],
+          "answer": 0,
+          "explanation": "The courageous person lies between the coward, who flees every danger, and the rash person."
+        }
+      ]
+    },
+    {
+      "id": "whistleblower",
+      "type": "steps",
+      "style": "numbered",
+      "heading": "Real example: should an employee blow the whistle?",
+      "steps": [
+        {
+          "title": "The case",
+          "body": "You discover your company is hiding a product defect that could hurt customers. Reporting it could cost you your job.",
+          "symbol": "exclamationmark.triangle"
+        },
+        {
+          "title": "Utilitarian",
+          "body": "Weigh harms: injured customers versus your lost job and the company's losses. If the defect is serious, reporting likely wins.",
+          "symbol": "chart.bar"
+        },
+        {
+          "title": "Kantian",
+          "body": "Could everyone keep quiet about dangers to others? Hiding it treats customers merely as sources of revenue. Report.",
+          "symbol": "doc.text"
+        },
+        {
+          "title": "Virtue ethics",
+          "body": "What would an honest, courageous and loyal person do, and what does loyalty really require here? Practical wisdom shapes how: internal channels first?",
+          "symbol": "person"
+        },
+        {
+          "title": "Where they agree",
+          "body": "Here all three point the same way, but they differ on why, and on edge cases.",
+          "symbol": "checkmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "heading": "Why it matters",
+      "body": "Self-driving cars, medical triage, business decisions and your own hard choices all involve trade-offs these theories were built to think about. Knowing all three won't hand you answers, but it shows you what to look at: the results, the principle, and the kind of person you're becoming.",
+      "visual": {
+        "kind": "symbol",
+        "name": "scale.3d",
+        "caption": "Results, principles, character",
+        "accessibilityLabel": "A balance scale, standing for moral judgment."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Utilitarianism judges actions by their results: the most happiness for everyone affected, counted equally.",
+        "Kant judges by principle: act only on maxims you could will as universal law, and never use people merely as means.",
+        "Virtue ethics asks what a person of good character would do; each theory faces a famous objection, and none has won."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "\"Treat humanity never merely as a means, but always also as an end\" comes from…",
+      "choices": [
+        "Kant",
+        "Mill",
+        "Aristotle",
+        "Bentham"
+      ],
+      "answer": 0,
+      "explanation": "It's a formulation of Kant's categorical imperative."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "According to Mill's greatest happiness principle, actions are right…",
+      "choices": [
+        "In proportion as they tend to promote happiness",
+        "If they follow God's commands",
+        "If a virtuous person would do them",
+        "If they could be universal laws"
+      ],
+      "answer": 0,
+      "explanation": "That's the core of utilitarianism as Mill states it."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "What does Aristotle call the practical wisdom needed to find the mean?",
+      "choices": [
+        "Phronesis",
+        "Eudaimonia",
+        "Logos",
+        "Ataraxia"
+      ],
+      "answer": 0,
+      "explanation": "Phronesis, practical wisdom, lets a virtuous person judge what the situation calls for."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "prompt": "Professional philosophers have reached a consensus that one of the three theories is correct.",
+      "answer": false,
+      "explanation": "There's no consensus; each theory has substantial support and serious objections."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "prompt": "\"Harvesting one patient's organs to save five\" is a classic objection to which theory?",
+      "choices": [
+        "Utilitarianism",
+        "Kantian ethics",
+        "Virtue ethics",
+        "None of them"
+      ],
+      "answer": 0,
+      "explanation": "A simple happiness count seems to recommend it, which shows that consequences alone may not capture what's right."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "primary",
+      "title": "Utilitarianism",
+      "authors": "Mill, J. S.",
+      "publisher": "Wikisource",
+      "year": "1863",
+      "locator": "Ch. 2",
+      "url": "https://en.wikisource.org/wiki/Utilitarianism/Chapter_2",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s2",
+      "kind": "encyclopedia",
+      "title": "Kant's Moral Philosophy",
+      "authors": "Johnson, R., & Cureton, A.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s3",
+      "kind": "encyclopedia",
+      "title": "Aristotle's Ethics",
+      "authors": "Kraut, R.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s4",
+      "kind": "encyclopedia",
+      "title": "Doctrine of Double Effect",
+      "authors": "McIntyre, A.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/double-effect/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-26",
+    "notes": "Mill's greatest happiness principle checked verbatim on Wikisource (ch. 2; 1863 edition). Both formulations of the categorical imperative and the lying-promise example as a perfect duty checked against SEP 'Kant's Moral Philosophy'. The mean, courage between cowardice and rashness, and practical wisdom checked against SEP 'Aristotle's Ethics'; the action-guidance objection appears in SEP 'Virtue Ethics'. Trolley variants (diverting vs pushing a bystander) and Foot (1967)/Thomson checked against SEP 'Doctrine of Double Effect'. The transplant and murderer-at-the-door objections are the standard textbook objections and are presented without citation; the PhilPapers survey could not be reached, so no percentages are given. Bentham and Mill as the classic utilitarians checked against SEP 'Consequentialism'."
+  }
+}

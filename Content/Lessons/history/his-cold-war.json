@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "his-cold-war",
+  "topic": "history",
+  "order": 6,
+  "title": "The Cold War",
+  "goal": "Follow the U.S.–Soviet rivalry from 1945 to 1991: ideology, nuclear deterrence, proxy wars, the space race and the end.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
+      "headline": "A 45-year war the two main rivals never fought directly.",
+      "body": "From the late 1940s until 1991, the United States and the Soviet Union competed for influence everywhere: in Europe, Asia, Africa, Latin America, even in space. They built enough nuclear weapons to destroy each other many times over. Yet they never went to war with each other directly. Others did the fighting.",
+      "visual": { "kind": "symbol", "name": "globe", "caption": "A rivalry that spanned the planet",
+        "accessibilityLabel": "A globe, standing for a worldwide rivalry." } },
+
+    { "id": "systems", "type": "comparison", "sourceRefs": ["s1"],
+      "heading": "Two visions of the world",
+      "columns": [ { "title": "United States and allies", "symbol": "building.columns" }, { "title": "Soviet Union and allies", "symbol": "hammer" } ],
+      "rows": [
+        { "label": "Politics", "values": ["Elected governments, competing parties", "Rule by the Communist Party"] },
+        { "label": "Economy", "values": ["Markets and private property", "State ownership and central planning"] },
+        { "label": "Alliance", "values": ["NATO (1949)", "Warsaw Pact (1955)"] } ],
+      "takeaway": "Each side saw the other's system as a threat to its own survival." },
+
+    { "id": "timeline", "type": "timeline", "sourceRefs": ["s1", "s2", "s4"],
+      "heading": "Forty-five years",
+      "scale": "even",
+      "events": [
+        { "date": "1946", "sortKey": 1946, "title": "\"Iron curtain\" speech" },
+        { "date": "1947", "sortKey": 1947, "title": "Truman Doctrine; containment" },
+        { "date": "1948–49", "sortKey": 1948.5, "title": "Berlin Airlift" },
+        { "date": "1949", "sortKey": 1949, "title": "NATO founded" },
+        { "date": "1950–53", "sortKey": 1950.5, "title": "Korean War" },
+        { "date": "1957", "sortKey": 1957.75, "title": "Sputnik" },
+        { "date": "1962", "sortKey": 1962.8, "title": "Cuban Missile Crisis" },
+        { "date": "1972", "sortKey": 1972.4, "title": "SALT I arms treaty" },
+        { "date": "1979", "sortKey": 1979.98, "title": "Soviet invasion of Afghanistan" },
+        { "date": "1989", "sortKey": 1989.86, "title": "Berlin Wall falls" },
+        { "date": "1991", "sortKey": 1991.97, "title": "Soviet Union dissolved" } ] },
+
+    { "id": "iron-curtain", "type": "textVisual", "sourceRefs": ["s4", "s1"],
+      "heading": "A divided Europe",
+      "body": "In March 1946, Winston Churchill told an audience in Fulton, Missouri, that Europe had been split from the Baltic Sea to the Adriatic. East of the line, Soviet-backed communist governments took power. West of it, countries rebuilt with American aid and joined NATO. Germany itself, and its old capital Berlin, were divided.",
+      "visual": { "kind": "shapes", "aspectRatio": 1.2,
+        "items": [
+          { "shape": "rect", "x": 0.05, "y": 0.05, "w": 0.9, "h": 0.9, "corner": 0.03, "fill": "paper", "stroke": "muted", "step": 1 },
+          { "shape": "rect", "x": 0.05, "y": 0.05, "w": 0.45, "h": 0.9, "fill": "topicSoft", "stroke": "none", "step": 1 },
+          { "shape": "line", "points": [[0.5, 0.08], [0.47, 0.25], [0.53, 0.42], [0.48, 0.6], [0.55, 0.78], [0.52, 0.92]], "stroke": "ink", "step": 2 },
+          { "shape": "text", "x": 0.52, "y": 0.04, "text": "Stettin (Baltic)", "textSize": "caption", "w": 0.4, "step": 2 },
+          { "shape": "text", "x": 0.55, "y": 0.97, "text": "Trieste (Adriatic)", "textSize": "caption", "w": 0.4, "step": 2 },
+          { "shape": "text", "x": 0.27, "y": 0.5, "text": "West: NATO", "textSize": "headline", "w": 0.4, "step": 3 },
+          { "shape": "text", "x": 0.75, "y": 0.5, "text": "East: Soviet bloc", "textSize": "headline", "w": 0.4, "step": 3 } ],
+        "accessibilityLabel": "A schematic of Europe split by a jagged line running from Stettin on the Baltic to Trieste on the Adriatic: the West aligned with NATO, the East with the Soviet Union." } },
+
+    { "id": "containment", "type": "textVisual", "sourceRefs": ["s2"],
+      "heading": "Containment",
+      "body": "In 1947 the American diplomat George Kennan argued, in an anonymous article, for \"long-term, patient but firm and vigilant containment of Russian expansive tendencies.\" Containment became U.S. strategy: the Truman Doctrine (aid to Greece and Turkey, 1947), the Marshall Plan to rebuild Western Europe (approved in 1948, eventually over $12 billion), and the NATO alliance (1949).",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "t", "label": "Truman Doctrine", "detail": "1947", "symbol": "doc.text", "style": "filled", "step": 1 },
+          { "id": "m", "label": "Marshall Plan", "detail": "1948", "symbol": "banknote", "style": "filled", "step": 2 },
+          { "id": "n", "label": "NATO", "detail": "1949", "symbol": "shield", "style": "filled", "step": 3 } ],
+        "accessibilityLabel": "Three tools of containment: the Truman Doctrine in 1947, the Marshall Plan in 1948 and NATO in 1949." } },
+
+    { "id": "check-1", "type": "check", "questions": [
+      { "id": "c1q1", "kind": "multipleChoice", "sourceRefs": ["s2"],
+        "prompt": "What was the core idea of containment?",
+        "choices": ["Stop Soviet expansion with patient, long-term pressure", "Invade the Soviet Union", "Withdraw the U.S. from Europe", "Share nuclear secrets with the Soviets"], "answer": 0,
+        "explanation": "Kennan called for \"patient but firm and vigilant containment\" of Soviet expansion, which shaped U.S. policy for decades." },
+      { "id": "c1q2", "kind": "multipleChoice", "sourceRefs": ["s2"],
+        "prompt": "What was the Marshall Plan?",
+        "choices": ["U.S. aid to rebuild Western Europe", "A Soviet five-year plan", "A nuclear arms treaty", "A plan to divide Germany"], "answer": 0,
+        "explanation": "Approved in 1948, it eventually provided over $12 billion for European recovery." } ] },
+
+    { "id": "mad", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Mutually assured destruction",
+      "body": "Both superpowers stockpiled massive nuclear arsenals. If either struck first, the other could still strike back and destroy it. This balance of terror, known as **mutually assured destruction** (MAD), gave both sides a powerful reason never to start a direct war.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "a", "label": "Side A strikes", "symbol": "bolt", "style": "outline", "step": 1 },
+          { "id": "b", "label": "Side B strikes back", "symbol": "bolt", "style": "outline", "step": 2 },
+          { "id": "d", "label": "Both destroyed", "symbol": "xmark.octagon", "style": "filled", "step": 3 } ],
+        "edges": [ { "from": "a", "to": "b", "style": "arrow", "step": 2 }, { "from": "b", "to": "d", "style": "arrow", "step": 3 } ],
+        "accessibilityLabel": "If side A strikes, side B strikes back, and both are destroyed." } },
+
+    { "id": "stockpiles", "type": "chart", "sourceRefs": ["s3"],
+      "chartKind": "line", "dataKind": "sourced",
+      "heading": "The arms race in numbers",
+      "xLabel": "Year", "yLabel": "Nuclear warheads",
+      "series": [
+        { "name": "United States", "points": [ { "x": 1950, "y": 299 }, { "x": 1960, "y": 18638 }, { "x": 1967, "y": 31255 }, { "x": 1970, "y": 26008 }, { "x": 1980, "y": 24104 }, { "x": 1986, "y": 23317 }, { "x": 1990, "y": 21392 }, { "x": 2000, "y": 10577 }, { "x": 2010, "y": 5066 }, { "x": 2020, "y": 3750 } ] },
+        { "name": "Soviet Union / Russia", "points": [ { "x": 1950, "y": 5 }, { "x": 1960, "y": 1627 }, { "x": 1967, "y": 8400 }, { "x": 1970, "y": 11736 }, { "x": 1980, "y": 30665 }, { "x": 1986, "y": 40159 }, { "x": 1990, "y": 32980 }, { "x": 2000, "y": 12188 }, { "x": 2010, "y": 5215 }, { "x": 2020, "y": 4310 } ] } ],
+      "dataNote": "Federation of American Scientists estimates, via Our World in Data.",
+      "caption": "U.S. stockpiles peaked at about 31,000 warheads in 1967; Soviet stockpiles at about 40,000 in 1986. Arms control after the Cold War brought both down sharply." },
+
+    { "id": "cuba", "type": "steps", "style": "numbered", "sourceRefs": ["s2"],
+      "heading": "The Cuban Missile Crisis, October 1962",
+      "steps": [
+        { "title": "14 October", "body": "A U.S. U-2 spy plane photographs Soviet missile sites under construction in Cuba.", "symbol": "photo" },
+        { "title": "15 October", "body": "The photos reach the White House.", "symbol": "building.columns" },
+        { "title": "22 October", "body": "President Kennedy announces a naval \"quarantine\" of Cuba in a televised speech.", "symbol": "megaphone" },
+        { "title": "28 October", "body": "Soviet leader Khrushchev announces the missiles will be removed.", "symbol": "checkmark.circle" },
+        { "title": "20 November", "body": "The quarantine ends. The crisis reminded both sides how dangerous their weapons were.", "symbol": "flag" } ] },
+
+    { "id": "proxy-wars", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Proxy wars",
+      "body": "Where the superpowers' interests collided, wars broke out with each side backing opponents. Korea: invaded on 25 June 1950, armistice on 27 July 1953. Vietnam: the Second Indochina War, from 1959. Afghanistan: Soviet troops invaded in December 1979 and fought there for ten years, the Cold War's final proxy war.",
+      "visual": { "kind": "diagram", "layout": "column",
+        "nodes": [
+          { "id": "k", "label": "Korea", "detail": "1950–1953", "symbol": "flag", "style": "filled", "step": 1 },
+          { "id": "v", "label": "Vietnam", "detail": "from 1959", "symbol": "flag", "style": "filled", "step": 2 },
+          { "id": "a", "label": "Afghanistan", "detail": "1979, ten years", "symbol": "flag", "style": "filled", "step": 3 } ],
+        "accessibilityLabel": "Three proxy wars: Korea, 1950 to 1953; Vietnam, from 1959; and Afghanistan, from 1979 for ten years." } },
+
+    { "id": "space-race", "type": "timeline", "sourceRefs": ["s1", "s2"],
+      "heading": "The space race",
+      "scale": "even",
+      "events": [
+        { "date": "4 Oct 1957", "sortKey": 1957.76, "title": "Sputnik-1", "detail": "the first artificial satellite (USSR)" },
+        { "date": "1961", "sortKey": 1961.3, "title": "First human in space", "detail": "a Soviet cosmonaut" },
+        { "date": "1969", "sortKey": 1969.55, "title": "First humans on the Moon", "detail": "United States" } ] },
+
+    { "id": "churchill", "type": "quote", "sourceRefs": ["s4"],
+      "text": "From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent.",
+      "speaker": "Winston Churchill", "work": "\"The Sinews of Peace,\" Westminster College, Fulton, Missouri", "year": "1946", "publicDomain": false },
+
+    { "id": "detente", "type": "textVisual", "sourceRefs": ["s2"],
+      "heading": "Détente and arms control",
+      "body": "After the scare of 1962, both sides looked for ways to manage the rivalry. In the early 1970s, a policy of détente, an easing of tensions, led to the first major arms agreements. On 26 May 1972 in Moscow, the two sides signed SALT I, limiting missile defenses and freezing numbers of some offensive missiles.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "u", "label": "United States", "symbol": "flag", "style": "outline", "step": 1 },
+          { "id": "s", "label": "SALT I", "detail": "26 May 1972", "symbol": "doc.text", "style": "filled", "step": 2 },
+          { "id": "r", "label": "Soviet Union", "symbol": "flag", "style": "outline", "step": 1 } ],
+        "edges": [ { "from": "u", "to": "s", "style": "line", "step": 2 }, { "from": "r", "to": "s", "style": "line", "step": 2 } ],
+        "accessibilityLabel": "The United States and the Soviet Union both sign SALT I on 26 May 1972." } },
+
+    { "id": "end", "type": "textVisual", "sourceRefs": ["s1", "s2"],
+      "contested": { "note": "Historians weigh the causes of the Cold War's end differently: Soviet economic weakness, Gorbachev's choices, popular revolutions in Eastern Europe, and Western pressure each have their advocates." },
+      "heading": "Why it ended",
+      "body": "Mikhail Gorbachev came to power in 1985 and launched perestroika (restructuring) and glasnost (openness). The Soviet economy suffered shortages and couldn't keep up the arms race. In 1989, Hungary and East Germany opened their borders, and on 9 November the Berlin Wall fell. In December 1991 the Soviet Union was dissolved.",
+      "visual": { "kind": "diagram", "layout": "grid",
+        "nodes": [
+          { "id": "e", "label": "Economic strain", "symbol": "chart.line.downtrend.xyaxis", "style": "filled", "step": 1 },
+          { "id": "g", "label": "Gorbachev's reforms", "symbol": "person", "style": "filled", "step": 2 },
+          { "id": "r", "label": "1989 revolutions", "symbol": "person.3", "style": "filled", "step": 3 },
+          { "id": "w", "label": "Western pressure", "symbol": "shield", "style": "filled", "step": 4 } ],
+        "accessibilityLabel": "Four factors in the Cold War's end: economic strain, Gorbachev's reforms, the 1989 revolutions and Western pressure." } },
+
+    { "id": "check-2", "type": "check", "questions": [
+      { "id": "c2q1", "kind": "multipleChoice", "sourceRefs": ["s2"],
+        "prompt": "How did the Cuban Missile Crisis end?",
+        "choices": ["Khrushchev announced the missiles would be removed", "The U.S. invaded Cuba", "The Soviets launched a missile", "The UN occupied Cuba"], "answer": 0,
+        "explanation": "On 28 October 1962 Khrushchev announced the removal; the U.S. quarantine ended on 20 November." },
+      { "id": "c2q2", "kind": "trueFalse", "sourceRefs": ["s3"],
+        "prompt": "The Soviet nuclear stockpile peaked after the U.S. stockpile did.", "answer": true,
+        "explanation": "U.S. stockpiles peaked around 1967 (about 31,000); Soviet stockpiles around 1986 (about 40,000)." } ] },
+
+    { "id": "airlift", "type": "steps", "style": "numbered", "sourceRefs": ["s2"],
+      "heading": "Real example: the Berlin Airlift",
+      "steps": [
+        { "title": "24 June 1948", "body": "Soviet forces cut off road and rail access to West Berlin, deep inside Soviet-occupied Germany.", "symbol": "xmark.octagon" },
+        { "title": "26 June 1948", "body": "The Western Allies begin flying in supplies: Operation Vittles.", "symbol": "airplane" },
+        { "title": "Months of flights", "body": "Planes carry food and fuel to keep the city alive.", "symbol": "shippingbox" },
+        { "title": "May 1949", "body": "The Soviets lift the blockade. West Berlin stays tied to the West, a symbol for the rest of the Cold War.", "symbol": "checkmark.circle" } ] },
+
+    { "id": "why", "type": "textVisual", "sourceRefs": ["s3"],
+      "heading": "Why it matters",
+      "body": "NATO, nuclear arsenals and today's great-power rivalries are the Cold War's direct descendants. In 2020 the United States still held about 3,750 warheads and Russia about 4,310. Understanding how the Cold War stayed cold, and how close it came not to, is useful knowledge for any era.",
+      "visual": { "kind": "symbol", "name": "shield", "caption": "Alliances, arsenals, rivalries",
+        "accessibilityLabel": "A shield, standing for defense and deterrence." } },
+
+    { "id": "recap", "type": "recap", "bullets": [
+      "After 1945, the U.S. and USSR split Europe and the world into rival blocs; the U.S. answered with containment, aid and NATO.",
+      "Nuclear deterrence (MAD) kept them from fighting directly, so they competed through proxy wars, crises and the space race.",
+      "Reform, economic strain and the 1989 revolutions ended the Cold War; the Soviet Union dissolved in 1991."
+    ] }
+  ],
+  "finalQuiz": [
+    { "id": "f1", "kind": "multipleChoice", "sourceRefs": ["s4"],
+      "prompt": "Who said in 1946 that an \"iron curtain\" had descended across Europe?",
+      "choices": ["Winston Churchill", "Harry Truman", "Joseph Stalin", "George Kennan"], "answer": 0,
+      "explanation": "Churchill used the phrase in a speech at Westminster College in Fulton, Missouri, on 5 March 1946." },
+    { "id": "f2", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "What did \"mutually assured destruction\" mean?",
+      "choices": ["Either side could retaliate after a nuclear attack, so both would be destroyed", "Both sides agreed to disarm", "Only one side had nuclear weapons", "Wars would be fought only in space"], "answer": 0,
+      "explanation": "Because a first strike couldn't prevent retaliation, starting a nuclear war meant self-destruction." },
+    { "id": "f3", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "Which was a Cold War proxy war?",
+      "choices": ["The Korean War", "The First World War", "The Napoleonic Wars", "The Franco-Prussian War"], "answer": 0,
+      "explanation": "Korea (1950–53), like Vietnam and Afghanistan, was fought with the superpowers backing opposing sides." },
+    { "id": "f4", "kind": "trueFalse", "sourceRefs": ["s2"],
+      "prompt": "The Soviet Union launched the first artificial satellite.", "answer": true,
+      "explanation": "Sputnik-1 went up on 4 October 1957." },
+    { "id": "f5", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "Which reforms did Gorbachev introduce?",
+      "choices": ["Perestroika and glasnost", "Collectivization and five-year plans", "The Marshall Plan", "Détente and SALT"], "answer": 0,
+      "explanation": "Perestroika (restructuring) and glasnost (openness) loosened Soviet control and helped unravel the system." }
+  ],
+  "sources": [
+    { "id": "s1", "kind": "textbook", "title": "World History, Volume 2: from 1400", "authors": "Kordas, A. M., Lynch, R. J., Nelson, B., & Tatlock, J.",
+      "publisher": "OpenStax", "year": "2022", "locator": "§14.1, 14.2, 14.5",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/14-1-the-cold-war-begins", "accessed": "2026-11-25" },
+    { "id": "s2", "kind": "government", "title": "Milestones in the History of U.S. Foreign Relations (Kennan; Truman Doctrine; Marshall Plan; Berlin Airlift; NATO; Sputnik; Cuban Missile Crisis; SALT; Fall of Communism; Collapse of the Soviet Union)",
+      "authors": "Office of the Historian, U.S. Department of State", "publisher": "history.state.gov",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis", "accessed": "2026-11-25" },
+    { "id": "s3", "kind": "organization", "title": "Nuclear warhead stockpiles", "authors": "Federation of American Scientists; Our World in Data",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/grapher/nuclear-warhead-stockpiles", "accessed": "2026-11-25" },
+    { "id": "s4", "kind": "primary", "title": "The Sinews of Peace (\"Iron Curtain\" speech)", "authors": "Churchill, W.",
+      "publisher": "International Churchill Society", "year": "1946",
+      "url": "https://winstonchurchill.org/resources/speeches/1946-1963-elder-statesman/the-sinews-of-peace/", "accessed": "2026-11-25" }
+  ],
+  "factCheck": { "checkedOn": "2026-11-25",
+    "notes": "Two systems, NATO 1949, Warsaw Pact 1955, MAD, Korea (25 June 1950 to 27 July 1953), Vietnam from 1959, Afghanistan (Dec 1979, ten years, 'final proxy war'), first human in space 1961, Moon 1969, Gorbachev 1985, perestroika, glasnost, shortages, 1989 border openings and December 1991 dissolution checked against OpenStax WH2 §14.1, 14.2, 14.5. Kennan quote and 1947 article, Truman Doctrine 1947, Marshall Plan (1948, over $12 billion), Berlin Airlift (24/26 June 1948; May 1949), NATO 1949, Sputnik 4 Oct 1957, Cuban crisis dates (14, 15, 22, 28 Oct; 20 Nov), SALT I 26 May 1972 and détente, Wall falls 9 Nov 1989 checked against history.state.gov. Stockpile values checked against the OWID/FAS CSV. Churchill quote, date and place checked against the International Churchill Society. Dropped: Berlin Wall's 1961 construction date (source page unavailable), Gagarin's name." }
+}

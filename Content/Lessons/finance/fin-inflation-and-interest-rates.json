@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 1,
+  "id": "fin-inflation-and-interest-rates",
+  "topic": "finance",
+  "order": 6,
+  "title": "Inflation, Interest Rates & the Economy",
+  "goal": "Understand how inflation is measured, what drives it, and how central banks use interest rates to steer the economy.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "headline": "In June 2022, prices were up 9.1% in a year.",
+      "body": "That was the biggest 12-month rise in U.S. consumer prices since 1981. Groceries, rent, gas: almost everything cost noticeably more than the year before. Why does that happen, and what can anyone do about it?",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 9.1,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "U.S. consumer price rise, 12 months to June 2022",
+        "countUp": true,
+        "dataKind": "sourced",
+        "dataNote": "U.S. Bureau of Labor Statistics, CPI for All Urban Consumers.",
+        "accessibilityLabel": "Nine point one percent: the rise in U.S. consumer prices in the twelve months to June 2022."
+      }
+    },
+    {
+      "id": "what-is",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "What inflation is",
+      "body": "Inflation is a general and ongoing rise in the level of prices across an entire economy. Not one product getting pricier, but most of them, year after year. The flip side: each dollar buys less. Inflation reduces the buying power of money.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "$100 this year",
+            "detail": "a full cart",
+            "symbol": "cart",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "b",
+            "label": "$100 after inflation",
+            "detail": "a lighter cart",
+            "symbol": "cart",
+            "style": "outline",
+            "step": 2
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "label": "prices rise",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "One hundred dollars buys a full cart this year, and a lighter cart after prices rise."
+      }
+    },
+    {
+      "id": "cpi",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "How the Consumer Price Index is built",
+      "steps": [
+        {
+          "title": "Define a basket",
+          "body": "The goods and services typical households buy, from rent to haircuts.",
+          "symbol": "cart"
+        },
+        {
+          "title": "Collect prices",
+          "body": "About 80,000 products, checked in about 23,000 stores across 87 urban areas.",
+          "symbol": "tag"
+        },
+        {
+          "title": "Weight by spending",
+          "body": "Bigger budget items count more: housing is over 40% of the index.",
+          "symbol": "scale.3d"
+        },
+        {
+          "title": "Compare to a base",
+          "body": "The index is set to 100 in the base period (1982–84). A CPI of 300 means prices are about three times as high.",
+          "symbol": "number"
+        }
+      ]
+    },
+    {
+      "id": "cpi-chart",
+      "type": "chart",
+      "sourceRefs": [
+        "s2"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "U.S. inflation since 2000",
+      "xLabel": "Year",
+      "yLabel": "Annual CPI inflation",
+      "unit": "%",
+      "series": [
+        {
+          "name": "Inflation",
+          "points": [
+            {
+              "x": "2000",
+              "y": 3.4
+            },
+            {
+              "x": "2001",
+              "y": 2.8
+            },
+            {
+              "x": "2002",
+              "y": 1.6
+            },
+            {
+              "x": "2003",
+              "y": 2.3
+            },
+            {
+              "x": "2004",
+              "y": 2.7
+            },
+            {
+              "x": "2005",
+              "y": 3.4
+            },
+            {
+              "x": "2006",
+              "y": 3.2
+            },
+            {
+              "x": "2007",
+              "y": 2.9
+            },
+            {
+              "x": "2008",
+              "y": 3.8
+            },
+            {
+              "x": "2009",
+              "y": -0.4
+            },
+            {
+              "x": "2010",
+              "y": 1.6
+            },
+            {
+              "x": "2011",
+              "y": 3.2
+            },
+            {
+              "x": "2012",
+              "y": 2.1
+            },
+            {
+              "x": "2013",
+              "y": 1.5
+            },
+            {
+              "x": "2014",
+              "y": 1.6
+            },
+            {
+              "x": "2015",
+              "y": 0.1
+            },
+            {
+              "x": "2016",
+              "y": 1.3
+            },
+            {
+              "x": "2017",
+              "y": 2.1
+            },
+            {
+              "x": "2018",
+              "y": 2.4
+            },
+            {
+              "x": "2019",
+              "y": 1.8
+            },
+            {
+              "x": "2020",
+              "y": 1.2
+            },
+            {
+              "x": "2021",
+              "y": 4.7
+            },
+            {
+              "x": "2022",
+              "y": 8.0
+            },
+            {
+              "x": "2023",
+              "y": 4.1
+            },
+            {
+              "x": "2024",
+              "y": 2.9
+            },
+            {
+              "x": "2025",
+              "y": 2.6
+            }
+          ]
+        }
+      ],
+      "dataNote": "Change in annual-average CPI, from the Federal Reserve Bank of Minneapolis table of BLS data.",
+      "caption": "For two decades inflation mostly stayed between about 1% and 3%, even dipping below zero in 2009. Then it jumped to 8.0% for 2022 as a whole."
+    },
+    {
+      "id": "causes",
+      "type": "comparison",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "Two ways prices get pushed up",
+      "columns": [
+        {
+          "title": "Too much demand",
+          "symbol": "person.3"
+        },
+        {
+          "title": "A supply shock",
+          "symbol": "exclamationmark.triangle"
+        }
+      ],
+      "rows": [
+        {
+          "label": "What happens",
+          "values": [
+            "Spending runs ahead of what the economy can produce near full capacity",
+            "Costs jump or supply shrinks, e.g. an oil crisis"
+          ]
+        },
+        {
+          "label": "Output and jobs",
+          "values": [
+            "Strong",
+            "Fall, while prices rise: \"stagflation\""
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "An economy running at full speed",
+            "The mid-1970s oil crisis"
+          ]
+        }
+      ],
+      "takeaway": "Economists often call these demand-pull and cost-push inflation."
+    },
+    {
+      "id": "mvpq",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "contested": {
+        "note": "How tightly the money supply drives prices is debated. The equation always holds by definition, but velocity, which looked fairly predictable from 1960 to about 1980, has bounced up and down since, so printing money doesn't translate into inflation in any fixed way."
+      },
+      "heading": "The quantity equation",
+      "body": "One classic way to link money and prices: the money supply times how often each dollar is spent (velocity) equals the price level times real output. If velocity and output were steady, more money would mean higher prices.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "M",
+            "label": "money supply",
+            "color": "topic"
+          },
+          {
+            "text": "V",
+            "label": "velocity: how often a dollar is spent",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "P",
+            "label": "price level",
+            "color": "topic"
+          },
+          {
+            "text": "Q",
+            "label": "real output",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: money supply times velocity equals price level times real output."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s4"
+          ],
+          "prompt": "Which of these is inflation?",
+          "choices": [
+            "Most prices across the economy rising year after year",
+            "Concert tickets getting more expensive",
+            "One company raising its prices",
+            "Prices rising for one month, then falling back"
+          ],
+          "answer": 0,
+          "explanation": "Inflation is a general and ongoing rise in the price level, not a change in one product's price."
+        },
+        {
+          "id": "c1q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s4"
+          ],
+          "prompt": "In the CPI, every item in the basket counts equally.",
+          "answer": false,
+          "explanation": "Items are weighted by how much households spend on them. Housing carries the most weight."
+        }
+      ]
+    },
+    {
+      "id": "fed",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "The Fed's job",
+      "body": "Congress gave the Federal Reserve two goals, the dual mandate: **maximum employment** and **stable prices**. The Fed defines stable prices as inflation of 2% over the longer run, measured by the price index for personal consumption expenditures (PCE).",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "e",
+            "label": "Maximum employment",
+            "symbol": "person.3",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "f",
+            "label": "Federal Reserve",
+            "symbol": "building.columns",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "p",
+            "label": "Stable prices",
+            "detail": "2% inflation target",
+            "symbol": "scope",
+            "style": "filled",
+            "step": 1
+          }
+        ],
+        "edges": [
+          {
+            "from": "f",
+            "to": "e",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "f",
+            "to": "p",
+            "style": "arrow",
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "The Federal Reserve aims at two goals: maximum employment and stable prices, defined as two percent inflation."
+      }
+    },
+    {
+      "id": "rate-hike",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "How a rate hike cools inflation",
+      "steps": [
+        {
+          "title": "Fed raises its target",
+          "body": "The federal funds rate: the interest rate for loans between banks.",
+          "symbol": "arrow.up.circle"
+        },
+        {
+          "title": "Loans cost more",
+          "body": "Mortgages, car loans and business credit get pricier.",
+          "symbol": "creditcard"
+        },
+        {
+          "title": "Spending slows",
+          "body": "Borrowing for homes and investment is discouraged.",
+          "symbol": "cart"
+        },
+        {
+          "title": "Prices ease",
+          "body": "Less demand means less upward pressure on prices.",
+          "symbol": "arrow.down.circle"
+        },
+        {
+          "title": "With a lag",
+          "body": "The effects arrive only after a time lag that is typically long and variable.",
+          "symbol": "hourglass"
+        }
+      ]
+    },
+    {
+      "id": "real-rates",
+      "type": "comparison",
+      "sourceRefs": [
+        "s4"
+      ],
+      "computed": "Real rate ≈ nominal rate − inflation: 4% − 5% = −1%.",
+      "heading": "Nominal vs real interest",
+      "columns": [
+        {
+          "title": "Nominal rate",
+          "symbol": "percent"
+        },
+        {
+          "title": "Real rate",
+          "symbol": "scale.3d"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Means",
+          "values": [
+            "The rate you see quoted",
+            "The nominal rate minus inflation: what your money actually gains"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "A savings account pays 4%",
+            "With 5% inflation, you're really losing about 1% a year"
+          ]
+        }
+      ],
+      "takeaway": "Always ask what an interest rate is after inflation."
+    },
+    {
+      "id": "history",
+      "type": "timeline",
+      "sourceRefs": [
+        "s4",
+        "s1"
+      ],
+      "heading": "Inflation and rates in recent history",
+      "scale": "even",
+      "events": [
+        {
+          "date": "1970s",
+          "sortKey": 1975,
+          "title": "A wave of high inflation",
+          "detail": "peaking near 14% around 1980",
+          "approx": true
+        },
+        {
+          "date": "1977–1981",
+          "sortKey": 1979,
+          "title": "The Fed fights back",
+          "detail": "federal funds rate rises from 5.5% to 16.4%"
+        },
+        {
+          "date": "1980–1982",
+          "sortKey": 1981,
+          "title": "Back-to-back recessions",
+          "detail": "inflation falls"
+        },
+        {
+          "date": "2009",
+          "sortKey": 2009,
+          "title": "After the financial crisis",
+          "detail": "federal funds rate down to 0.16%"
+        },
+        {
+          "date": "Mar 2020",
+          "sortKey": 2020.2,
+          "title": "Pandemic",
+          "detail": "rate cut to 0.05%"
+        },
+        {
+          "date": "Jun 2022",
+          "sortKey": 2022.45,
+          "title": "Inflation hits 9.1%",
+          "detail": "highest since 1981"
+        }
+      ]
+    },
+    {
+      "id": "phillips",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "contested": {
+        "note": "Economists still debate how strong the inflation–unemployment tradeoff is and how much it depends on what people expect inflation to be."
+      },
+      "heading": "The Phillips curve: a tradeoff that moves",
+      "body": "A Phillips curve shows a tradeoff between unemployment and inflation: push unemployment down and inflation tends to rise. But in the 1970s, both rose together, \"stagflation.\" Once people come to expect inflation, the tradeoff can disappear, and the curve shifts.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.5,
+        "items": [
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.12,
+                0.08
+              ],
+              [
+                0.12,
+                0.88
+              ],
+              [
+                0.95,
+                0.88
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.55,
+            "y": 0.97,
+            "text": "unemployment →",
+            "textSize": "caption",
+            "w": 0.5,
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.06,
+            "y": 0.45,
+            "text": "inflation",
+            "textSize": "caption",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.2,
+                0.15
+              ],
+              [
+                0.3,
+                0.45
+              ],
+              [
+                0.45,
+                0.65
+              ],
+              [
+                0.65,
+                0.76
+              ],
+              [
+                0.88,
+                0.82
+              ]
+            ],
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.38,
+                0.1
+              ],
+              [
+                0.48,
+                0.35
+              ],
+              [
+                0.6,
+                0.5
+              ],
+              [
+                0.75,
+                0.6
+              ],
+              [
+                0.92,
+                0.66
+              ]
+            ],
+            "dashed": true,
+            "stroke": "muted",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.78,
+            "y": 0.45,
+            "text": "shifted curve",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 3,
+            "w": 0.35
+          }
+        ],
+        "accessibilityLabel": "A downward-sloping curve: lower unemployment with higher inflation. A second dashed curve, shifted up and right, shows the tradeoff moving."
+      }
+    },
+    {
+      "id": "hyperinflation",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "When inflation spins out of control",
+      "body": "Hyperinflation destroys a currency. Germany suffered it between 1921 and 1928. In November 2008, Zimbabwe's annual inflation rate reached 79.6 billion percent; prices roughly doubled every day, and in 2009 the country abandoned its currency.",
+      "visual": {
+        "kind": "bigNumber",
+        "value": 79.6,
+        "decimals": 1,
+        "suffix": " billion %",
+        "label": "Zimbabwe's annual inflation, November 2008",
+        "countUp": true,
+        "dataKind": "sourced",
+        "dataNote": "OpenStax Principles of Economics 3e, ch. 22.",
+        "accessibilityLabel": "Seventy-nine point six billion percent: Zimbabwe's annual inflation rate in November 2008."
+      }
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s4"
+          ],
+          "prompt": "Your savings account pays 2%, and inflation is 3%. What's your real return?",
+          "choices": [
+            "About −1%",
+            "About 5%",
+            "2%",
+            "About 1%"
+          ],
+          "answer": 0,
+          "explanation": "Real rate ≈ nominal − inflation = 2% − 3% = −1%. Your money buys a little less each year."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "What inflation rate does the Federal Reserve aim for over the longer run?",
+          "choices": [
+            "2%",
+            "0%",
+            "5%",
+            "Whatever keeps unemployment at zero"
+          ],
+          "answer": 0,
+          "explanation": "The Fed targets 2% inflation, measured by the PCE price index."
+        }
+      ]
+    },
+    {
+      "id": "mortgage",
+      "type": "chart",
+      "computed": "Monthly payment = P·r ÷ (1 − (1 + r)^−n), with P = $300,000, r = annual rate ÷ 12, n = 360 months.",
+      "chartKind": "bar",
+      "dataKind": "computed",
+      "heading": "Real example: what rates do to a mortgage",
+      "xLabel": "Mortgage rate (30-year fixed)",
+      "yLabel": "Monthly payment on $300,000",
+      "unit": "$",
+      "series": [
+        {
+          "name": "Monthly payment",
+          "points": [
+            {
+              "x": "3%",
+              "y": 1265
+            },
+            {
+              "x": "4%",
+              "y": 1432
+            },
+            {
+              "x": "5%",
+              "y": 1610
+            },
+            {
+              "x": "6%",
+              "y": 1799
+            },
+            {
+              "x": "7%",
+              "y": 1996
+            }
+          ]
+        }
+      ],
+      "dataNote": "Computed with the standard amortization formula; principal and interest only.",
+      "caption": "Going from 3% to 7% raises the monthly payment by about $730, and total interest over 30 years from about $155,000 to about $419,000. That's how higher rates cool the housing market."
+    },
+    {
+      "id": "for-you",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "What it means for you",
+      "body": "Savings: compare your interest rate with inflation, since a positive nominal rate can still be a negative real one. Loans: higher rates raise the cost of new borrowing, especially big, long loans like mortgages. Pay: a raise smaller than inflation is a pay cut in real terms.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "s",
+            "label": "Savings",
+            "detail": "beat inflation?",
+            "symbol": "banknote",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "l",
+            "label": "Loans",
+            "detail": "cost rises with rates",
+            "symbol": "creditcard",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "w",
+            "label": "Wages",
+            "detail": "real raise or real cut?",
+            "symbol": "briefcase",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three ways inflation and rates affect you: savings, loans and wages."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Why it matters",
+      "body": "Interest-rate decisions ripple into almost every financial choice you'll make: what a mortgage costs, what your savings earn, whether employers are hiring. Knowing the mechanism makes the headlines make sense. This is general education, not financial advice.",
+      "visual": {
+        "kind": "symbol",
+        "name": "chart.line.uptrend.xyaxis",
+        "caption": "Rates touch everything",
+        "accessibilityLabel": "A rising line chart."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "Inflation is a general, ongoing rise in prices, measured with a weighted basket like the CPI; it erodes money's buying power.",
+        "The Fed targets 2% inflation and maximum employment, raising rates to cool demand, with long and variable lags.",
+        "Think in real terms: interest and wage gains only count after subtracting inflation."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "What are the two goals of the Federal Reserve's dual mandate?",
+      "choices": [
+        "Maximum employment and stable prices",
+        "Low taxes and high exports",
+        "A strong dollar and low unemployment",
+        "Balanced budgets and stable prices"
+      ],
+      "answer": 0,
+      "explanation": "Congress assigned the Fed the goals of maximum employment and stable prices."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Why does raising interest rates tend to lower inflation?",
+      "choices": [
+        "It makes borrowing costlier, so spending and demand slow",
+        "It directly lowers store prices",
+        "It increases the money supply",
+        "It raises wages immediately"
+      ],
+      "answer": 0,
+      "explanation": "Higher rates discourage borrowing for investment and big purchases, reducing demand pressure on prices."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Monetary policy affects the economy immediately.",
+      "answer": false,
+      "explanation": "It acts only after a time lag that is typically long and variable, which makes it hard to time."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "What does \"stagflation\" describe?",
+      "choices": [
+        "High inflation together with high unemployment",
+        "Falling prices",
+        "Fast growth with low inflation",
+        "A stock market crash"
+      ],
+      "answer": 0,
+      "explanation": "It's the unhealthy combination seen in the 1970s, which undercut the simple Phillips curve tradeoff."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "A loan charges 6% and inflation is 4%. Roughly what's the real interest rate?",
+      "choices": [
+        "2%",
+        "10%",
+        "6%",
+        "−2%"
+      ],
+      "answer": 0,
+      "explanation": "Real ≈ nominal − inflation = 6% − 4% = 2%."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "government",
+      "title": "Consumer prices up 9.1 percent over the year ended June 2022, largest increase in 40 years",
+      "authors": "U.S. Bureau of Labor Statistics",
+      "publisher": "The Economics Daily",
+      "year": "2022",
+      "url": "https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "government",
+      "title": "Consumer Price Index, 1913–",
+      "authors": "Federal Reserve Bank of Minneapolis",
+      "publisher": "Federal Reserve Bank of Minneapolis",
+      "url": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "government",
+      "title": "What economic goals does the Federal Reserve seek to achieve through its monetary policy?; Why does the Federal Reserve aim for inflation of 2 percent over the longer run?",
+      "authors": "Board of Governors of the Federal Reserve System",
+      "publisher": "federalreserve.gov FAQs",
+      "url": "https://www.federalreserve.gov/faqs/economy_14400.htm",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "textbook",
+      "title": "Principles of Economics 3e",
+      "authors": "Greenlaw, S. A., Shapiro, D., & MacDonald, D.",
+      "publisher": "OpenStax",
+      "year": "2022",
+      "locator": "Ch. 22 Inflation; §24.2–24.3; §25.3; Ch. 28 Monetary Policy",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/22-introduction-to-inflation",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "9.1% and 'largest since November 1981' checked against BLS. Annual inflation 2000–2025 checked against the Minneapolis Fed table. Dual mandate and 2% PCE target checked against Fed FAQs. Inflation definition, buying power, CPI construction (80,000 products, 23,000 stores, 87 urban areas, housing 42.4%, base 1982–84), demand near potential GDP and SRAS supply shocks/stagflation, MV = PQ and velocity's behavior, contractionary policy, federal funds rate, long and variable lags, real = nominal − inflation and the 4%/5% example, 1970s wave, 5.5% → 16.4% (1977–1981), 1980–82 recessions, 0.16% (2009), 0.05% (March 2020), Phillips curve and its shifts, Germany 1921–1928 and Zimbabwe (79.6 billion percent, currency abandoned 2009) checked against OpenStax Principles of Economics 3e. 'Demand-pull' and 'cost-push' are standard labels the textbook pages read don't use; the mechanisms are from §24.2–24.3. Mortgage payments are computed. Zimbabwe's 'doubling every day' is a gloss on the book's 98% per day figure."
+  }
+}

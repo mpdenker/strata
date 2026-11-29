@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "id": "fin-startups-unit-economics",
+  "topic": "finance",
+  "order": 5,
+  "title": "Startups & Unit Economics",
+  "goal": "See how startups differ from small businesses, and judge a business with unit economics, burn and runway.",
+  "minutes": 13,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "computed": "If winning a customer costs $50 and that customer brings in $30 of profit before leaving, each sale loses $20.",
+      "headline": "Selling more can make you lose more money.",
+      "body": "Imagine each new customer costs $50 in advertising to win, but brings in only $30 of profit before they leave. Every sale loses $20. Double your sales, and you double your losses. Whether a business works comes down to the economics of a single customer.",
+      "visual": {
+        "kind": "symbol",
+        "name": "chart.line.downtrend.xyaxis",
+        "caption": "More customers, bigger losses",
+        "accessibilityLabel": "A falling line chart."
+      }
+    },
+    {
+      "id": "startup-vs-small",
+      "type": "comparison",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Startup or small business?",
+      "columns": [
+        {
+          "title": "Startup",
+          "symbol": "rocket"
+        },
+        {
+          "title": "Small business",
+          "symbol": "house"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Built to",
+          "values": [
+            "Grow fast",
+            "Be steady and profitable"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "An app that could reach millions",
+            "A barbershop, which doesn't scale"
+          ]
+        }
+      ],
+      "takeaway": "Paul Graham's definition: \"A startup is a company designed to grow fast.\" Being new doesn't make you one."
+    },
+    {
+      "id": "funding",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s2",
+        "s4"
+      ],
+      "heading": "How startups are funded",
+      "steps": [
+        {
+          "title": "Bootstrapping",
+          "body": "Funding the company yourself.",
+          "symbol": "person"
+        },
+        {
+          "title": "Friends and family",
+          "body": "Early money from people who know you.",
+          "symbol": "person.2"
+        },
+        {
+          "title": "Angel investors",
+          "body": "Wealthy individuals investing in early-stage companies.",
+          "symbol": "sparkles"
+        },
+        {
+          "title": "Venture capital",
+          "body": "Firms that fund early-stage companies in exchange for ownership and an active role.",
+          "symbol": "building.2"
+        },
+        {
+          "title": "Exit",
+          "body": "An IPO, selling shares to the public for the first time, or a sale to a larger company.",
+          "symbol": "flag"
+        }
+      ]
+    },
+    {
+      "id": "dilution",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "computed": "Founders 100% → sell 20% → 80%; then sell 25% of the company → 80% × 0.75 = 60%.",
+      "heading": "Equity and dilution",
+      "body": "Investors usually take **equity**: part ownership in exchange for money. Each new round shrinks, or *dilutes*, the founders' share. Give away 20%, then 25% of the larger company in the next round, and the founders go from 100% to 60%. Once you give up equity, it can be hard or expensive to get it back.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 2.2,
+        "items": [
+          {
+            "shape": "rect",
+            "x": 0.05,
+            "y": 0.2,
+            "w": 0.25,
+            "h": 0.5,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.175,
+            "y": 0.85,
+            "text": "Start: 100%",
+            "textSize": "caption",
+            "w": 0.3,
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.375,
+            "y": 0.2,
+            "w": 0.2,
+            "h": 0.5,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.575,
+            "y": 0.2,
+            "w": 0.05,
+            "h": 0.5,
+            "fill": "muted",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.85,
+            "text": "Round 1: 80%",
+            "textSize": "caption",
+            "w": 0.3,
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.7,
+            "y": 0.2,
+            "w": 0.15,
+            "h": 0.5,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.85,
+            "y": 0.2,
+            "w": 0.1,
+            "h": 0.5,
+            "fill": "muted",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.825,
+            "y": 0.85,
+            "text": "Round 2: 60%",
+            "textSize": "caption",
+            "w": 0.3,
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Three bars showing the founders' share shrinking: 100 percent at the start, 80 percent after round one, 60 percent after round two."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s3"
+          ],
+          "prompt": "What, according to Paul Graham, makes a company a startup?",
+          "choices": [
+            "It's designed to grow fast",
+            "It's less than a year old",
+            "It's a technology company",
+            "It has venture funding"
+          ],
+          "answer": 0,
+          "explanation": "Graham: \"A startup is a company designed to grow fast.\" Age, sector and funding don't define it."
+        },
+        {
+          "id": "c1q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Founders own 60%. They sell half the company to a new investor. What do the founders own now?",
+          "choices": [
+            "30%",
+            "60%",
+            "10%",
+            "50%"
+          ],
+          "answer": 0,
+          "explanation": "Their 60% is diluted by half: 60% × 0.5 = 30%."
+        }
+      ]
+    },
+    {
+      "id": "unit-economics",
+      "type": "keyIdea",
+      "symbol": "person",
+      "statement": "Unit economics: do you make money on each customer?",
+      "body": "Before asking whether the whole company is profitable, ask about one customer: what it costs to win them, what they bring in, and how long they stay. If one customer isn't profitable, a million won't be either."
+    },
+    {
+      "id": "contribution",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "computed": "$12 − $4 = $8.",
+      "heading": "Contribution margin",
+      "body": "The **contribution margin** is the profit from a single item sold: price minus the variable costs of making and delivering it. A product that sells for $12 and costs $4 to make contributes $8 toward fixed costs like rent and salaries, and then profit. (Some sources express it as a percentage of the price instead.)",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "Contribution margin",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "price",
+            "color": "topic"
+          },
+          {
+            "text": " − "
+          },
+          {
+            "text": "variable cost",
+            "label": "cost of each additional unit",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: contribution margin equals price minus variable cost."
+      }
+    },
+    {
+      "id": "cac",
+      "type": "textVisual",
+      "computed": "$20,000 ÷ 400 customers = $50 per customer.",
+      "heading": "Customer acquisition cost (CAC)",
+      "body": "How much does it cost to win one new customer? Add up sales and marketing spending for a period and divide by the new customers it brought in. Spend $20,000 on ads in a month, gain 400 customers: CAC is $50.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "CAC",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "sales & marketing spend",
+            "color": "topic"
+          },
+          {
+            "text": " ÷ "
+          },
+          {
+            "text": "new customers",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: customer acquisition cost equals sales and marketing spending divided by new customers."
+      }
+    },
+    {
+      "id": "ltv",
+      "type": "textVisual",
+      "computed": "With 5% monthly churn, customers stay 1 ÷ 0.05 = 20 months on average; $6 × 20 = $120.",
+      "heading": "Lifetime value (LTV)",
+      "body": "How much profit does a customer bring in before they leave? If each customer contributes $6 a month and 5% of customers cancel each month (the **churn** rate), the average customer stays 20 months, so their lifetime value is about $120.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "LTV",
+            "color": "topic"
+          },
+          {
+            "text": " ≈ "
+          },
+          {
+            "text": "monthly contribution",
+            "label": "revenue × margin, per customer",
+            "color": "topic"
+          },
+          {
+            "text": " ÷ "
+          },
+          {
+            "text": "monthly churn",
+            "label": "share who leave each month",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: lifetime value is approximately monthly contribution per customer divided by monthly churn."
+      }
+    },
+    {
+      "id": "ltv-cac",
+      "type": "chart",
+      "computed": "LTV and CAC for three made-up companies.",
+      "contested": {
+        "note": "There's no agreed \"right\" ratio of lifetime value to acquisition cost. Rules of thumb like 3:1 are heuristics, not laws, and LTV itself rests on guesses about how long customers will stay."
+      },
+      "chartKind": "bar",
+      "dataKind": "computed",
+      "heading": "Comparing LTV and CAC",
+      "xLabel": "Company",
+      "yLabel": "Dollars per customer",
+      "series": [
+        {
+          "name": "LTV",
+          "points": [
+            {
+              "x": "A",
+              "y": 120
+            },
+            {
+              "x": "B",
+              "y": 120
+            },
+            {
+              "x": "C",
+              "y": 120
+            }
+          ]
+        },
+        {
+          "name": "CAC",
+          "points": [
+            {
+              "x": "A",
+              "y": 30
+            },
+            {
+              "x": "B",
+              "y": 100
+            },
+            {
+              "x": "C",
+              "y": 160
+            }
+          ]
+        }
+      ],
+      "dataNote": "Invented numbers: same lifetime value, three different acquisition costs.",
+      "caption": "A earns four times what it spends per customer. B barely breaks even once overhead is counted. C loses money on every customer, and growth makes it worse."
+    },
+    {
+      "id": "payback",
+      "type": "textVisual",
+      "computed": "$50 CAC ÷ $6 per month ≈ 8.3 months.",
+      "heading": "Payback period",
+      "body": "How long until a customer has paid back what it cost to win them? Divide CAC by monthly contribution. A $50 CAC with $6 a month of contribution takes a bit over 8 months. Until then, every new customer is a cash outflow, which is why fast-growing companies can burn cash even when their unit economics are good.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "Payback (months)",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "CAC",
+            "color": "topic"
+          },
+          {
+            "text": " ÷ "
+          },
+          {
+            "text": "monthly contribution",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: payback period in months equals customer acquisition cost divided by monthly contribution."
+      }
+    },
+    {
+      "id": "burn",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2"
+      ],
+      "computed": "$550,000 ÷ $50,000 per month = 11 months.",
+      "heading": "Burn rate and runway",
+      "body": "The **burn rate** is how fast cash going out exceeds cash coming in. **Runway** is how long the money lasts: cash in the bank divided by monthly burn. With $550,000 and a burn of $50,000 a month, the runway is 11 months, the deadline to reach profit or raise more.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "Runway",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "cash in the bank",
+            "color": "topic"
+          },
+          {
+            "text": " ÷ "
+          },
+          {
+            "text": "monthly burn",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: runway equals cash in the bank divided by monthly burn."
+      }
+    },
+    {
+      "id": "runway-chart",
+      "type": "chart",
+      "computed": "Cash = 550,000 − 50,000 × month.",
+      "chartKind": "line",
+      "dataKind": "computed",
+      "heading": "Eleven months of runway",
+      "xLabel": "Month",
+      "yLabel": "Cash in the bank",
+      "unit": "$",
+      "series": [
+        {
+          "name": "Cash",
+          "points": [
+            {
+              "x": 0,
+              "y": 550000
+            },
+            {
+              "x": 1,
+              "y": 500000
+            },
+            {
+              "x": 2,
+              "y": 450000
+            },
+            {
+              "x": 3,
+              "y": 400000
+            },
+            {
+              "x": 4,
+              "y": 350000
+            },
+            {
+              "x": 5,
+              "y": 300000
+            },
+            {
+              "x": 6,
+              "y": 250000
+            },
+            {
+              "x": 7,
+              "y": 200000
+            },
+            {
+              "x": 8,
+              "y": 150000
+            },
+            {
+              "x": 9,
+              "y": 100000
+            },
+            {
+              "x": 10,
+              "y": 50000
+            },
+            {
+              "x": 11,
+              "y": 0
+            }
+          ]
+        }
+      ],
+      "dataNote": "Assumes a steady $50,000 monthly burn and no new revenue or funding.",
+      "caption": "Fundraising takes months, so founders usually start long before the line hits zero."
+    },
+    {
+      "id": "growth",
+      "type": "chart",
+      "sourceRefs": [
+        "s3"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "What weekly growth adds up to",
+      "xLabel": "Weekly growth rate",
+      "yLabel": "Growth over a year (×)",
+      "series": [
+        {
+          "name": "Yearly multiple",
+          "points": [
+            {
+              "x": "1%",
+              "y": 1.7
+            },
+            {
+              "x": "5%",
+              "y": 12.6
+            },
+            {
+              "x": "7%",
+              "y": 33.7
+            },
+            {
+              "x": "10%",
+              "y": 142
+            }
+          ]
+        }
+      ],
+      "dataNote": "Figures from Paul Graham, \"Startup = Growth\" (2012).",
+      "caption": "Graham wrote that a good growth rate during Y Combinator is 5–7% a week. Small weekly differences compound into enormous yearly ones."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "A startup has $300,000 in the bank and burns $25,000 a month. What's its runway?",
+          "choices": [
+            "12 months",
+            "25 months",
+            "6 months",
+            "3 months"
+          ],
+          "answer": 0,
+          "explanation": "Runway = cash ÷ monthly burn = $300,000 ÷ $25,000 = 12 months."
+        },
+        {
+          "id": "c2q2",
+          "kind": "trueFalse",
+          "prompt": "If each customer costs more to acquire than they'll ever bring in, growing faster fixes the problem.",
+          "answer": false,
+          "explanation": "Each new customer loses money, so growth multiplies the losses. Fix the unit economics first."
+        }
+      ]
+    },
+    {
+      "id": "study-app",
+      "type": "steps",
+      "style": "numbered",
+      "computed": "Contribution $8 − $2 = $6/month; LTV $6 ÷ 0.10 = $60; LTV:CAC = 60 ÷ 30 = 2; payback 30 ÷ 6 = 5 months.",
+      "heading": "Real example: a subscription study app (made-up numbers)",
+      "steps": [
+        {
+          "title": "Price and cost",
+          "body": "$8 a month; servers and payment fees cost $2 per user. Contribution: $6 a month.",
+          "symbol": "tag"
+        },
+        {
+          "title": "Acquisition",
+          "body": "Ads cost $30 per new subscriber.",
+          "symbol": "megaphone"
+        },
+        {
+          "title": "Churn",
+          "body": "10% cancel each month, so subscribers stay about 10 months. LTV: about $60.",
+          "symbol": "person.badge.minus"
+        },
+        {
+          "title": "The verdict",
+          "body": "LTV is twice CAC, and each subscriber pays back in 5 months. Viable, but thin once salaries and rent are counted.",
+          "symbol": "scale.3d"
+        },
+        {
+          "title": "The lever",
+          "body": "Cut churn to 5% and LTV doubles to $120, without spending a cent more on ads.",
+          "symbol": "arrow.up.circle"
+        }
+      ]
+    },
+    {
+      "id": "survival",
+      "type": "chart",
+      "sourceRefs": [
+        "s1"
+      ],
+      "chartKind": "bar",
+      "dataKind": "sourced",
+      "heading": "How many new businesses survive?",
+      "xLabel": "Years since opening",
+      "yLabel": "Still operating",
+      "unit": "%",
+      "series": [
+        {
+          "name": "Opened 1994",
+          "points": [
+            {
+              "x": "1 year",
+              "y": 79.6
+            },
+            {
+              "x": "5 years",
+              "y": 49.6
+            },
+            {
+              "x": "10 years",
+              "y": 33.6
+            }
+          ]
+        },
+        {
+          "name": "Opened 2002",
+          "points": [
+            {
+              "x": "1 year",
+              "y": 78.3
+            },
+            {
+              "x": "5 years",
+              "y": 50.1
+            },
+            {
+              "x": "10 years",
+              "y": 34.2
+            }
+          ]
+        }
+      ],
+      "dataNote": "U.S. Bureau of Labor Statistics, Business Employment Dynamics, Table 7: survival of private-sector establishments by opening year (years ending in March).",
+      "caption": "Across very different decades, the pattern barely moves: about 4 in 5 new establishments survive a year, about half reach five years, about a third reach ten."
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why it matters",
+      "body": "Whether you found a company, join one, or invest in one, these few numbers tell you whether growth is building something or just burning money. Most new businesses don't reach ten years; understanding the economics of a single customer is one of the best ways to be among the ones that do. This lesson is general education, not financial advice.",
+      "visual": {
+        "kind": "symbol",
+        "name": "rocket",
+        "caption": "Growth that builds, not burns",
+        "accessibilityLabel": "A rocket, standing for a startup."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "A startup is designed to grow fast, usually funded by investors who take equity, which dilutes the founders.",
+        "Unit economics: contribution margin, CAC, LTV (contribution ÷ churn) and payback tell you if each customer is worth winning.",
+        "Burn and runway set the deadline; about half of new businesses survive five years."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "A product sells for $20 and costs $7 to make and deliver. What's its contribution margin?",
+      "choices": [
+        "$13",
+        "$27",
+        "$7",
+        "$20"
+      ],
+      "answer": 0,
+      "explanation": "Contribution margin = price − variable cost = $20 − $7."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "prompt": "Customers contribute $10 a month and 10% cancel each month. Roughly what's the lifetime value?",
+      "choices": [
+        "$100",
+        "$10",
+        "$1,000",
+        "$110"
+      ],
+      "answer": 0,
+      "explanation": "LTV ≈ monthly contribution ÷ churn = $10 ÷ 0.10 = $100."
+    },
+    {
+      "id": "f3",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "What does \"bootstrapping\" mean?",
+      "choices": [
+        "Funding a company yourself",
+        "Raising venture capital",
+        "Going public",
+        "Borrowing from a bank"
+      ],
+      "answer": 0,
+      "explanation": "Bootstrapping is self-funding: no outside investors."
+    },
+    {
+      "id": "f4",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "According to BLS data, about half of new U.S. business establishments are still operating after five years.",
+      "answer": true,
+      "explanation": "For establishments opened in both 1994 and 2002, about 50% survived five years."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "prompt": "Why can a fast-growing company with good unit economics still run low on cash?",
+      "choices": [
+        "It pays to acquire customers up front and recovers the cost over months",
+        "Good unit economics means no revenue",
+        "Growth always lowers prices",
+        "Customers pay before they're acquired"
+      ],
+      "answer": 0,
+      "explanation": "Until the payback period ends, each new customer is a net cash outflow, so rapid growth consumes cash."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "government",
+      "title": "Business Employment Dynamics, Table 7: Survival of private sector establishments by opening year",
+      "authors": "U.S. Bureau of Labor Statistics",
+      "publisher": "bls.gov",
+      "url": "https://www.bls.gov/bdm/us_age_naics_00_table7.txt",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "textbook",
+      "title": "Entrepreneurship",
+      "authors": "Laverty, M., & Littel, C., et al.",
+      "publisher": "OpenStax",
+      "year": "2020",
+      "locator": "§9.1, 9.2, 9.4, 10.1, 10.3",
+      "url": "https://openstax.org/books/entrepreneurship/pages/9-1-overview-of-entrepreneurial-finance-and-accounting-strategies",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "organization",
+      "title": "Startup = Growth",
+      "authors": "Graham, P.",
+      "publisher": "paulgraham.com",
+      "year": "2012",
+      "url": "https://paulgraham.com/growth.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s4",
+      "kind": "government",
+      "title": "Fund your business",
+      "authors": "U.S. Small Business Administration",
+      "publisher": "sba.gov",
+      "url": "https://www.sba.gov/business-guide/plan-your-business/fund-your-business",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Survival rates for the 1994 and 2002 cohorts checked against BLS Table 7. Bootstrapping, friends and family, angels, venture capital, IPO, sale to a larger company, equity and 'hard or expensive to get back', contribution margin ($12/$4/$8), burn rate and runway ($550,000/$50,000 = 11 months) checked against OpenStax Entrepreneurship; SBA's ratio form of contribution margin noted. Graham's definition, the barbershop line, 5–7% a week and the yearly multiples checked against 'Startup = Growth'. CAC, LTV, payback and dilution are standard definitions presented as worked math; all their numbers, the LTV/CAC chart and the study app are invented and labeled as such. Dropped: Series A/B/C labels and product–market fit (not in the sources read)."
+  }
+}

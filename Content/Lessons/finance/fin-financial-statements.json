@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "id": "fin-financial-statements",
+  "topic": "finance",
+  "order": 3,
+  "title": "Reading Financial Statements",
+  "goal": "Read an income statement, balance sheet and cash-flow statement, and see how they connect.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "headline": "A company can be profitable and still run out of cash.",
+      "body": "Profit is what accounting rules say you earned. Cash is what's actually in the bank. They're related, but not the same: a business can book big sales to customers who haven't paid yet, and still miss payroll. Reading financial statements means knowing which number answers which question.",
+      "visual": {
+        "kind": "symbol",
+        "name": "banknote",
+        "caption": "Profit isn't cash",
+        "accessibilityLabel": "A banknote, standing for cash."
+      }
+    },
+    {
+      "id": "who",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1",
+        "s2"
+      ],
+      "heading": "Who reads them, and why",
+      "body": "Investors use financial statements to judge whether a company is worth owning; lenders, whether it can repay; managers and employees, how the business is really doing. Companies whose shares trade publicly are regulated by the U.S. Securities and Exchange Commission, which requires them to report their results.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "i",
+            "label": "Investors",
+            "detail": "worth owning?",
+            "symbol": "chart.line.uptrend.xyaxis",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "l",
+            "label": "Lenders",
+            "detail": "can it repay?",
+            "symbol": "building.columns",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "m",
+            "label": "Managers",
+            "detail": "what's working?",
+            "symbol": "briefcase",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "e",
+            "label": "Employees",
+            "detail": "is it stable?",
+            "symbol": "person.3",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "Four groups who read financial statements: investors, lenders, managers and employees."
+      }
+    },
+    {
+      "id": "four",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The four main statements",
+      "body": "The **balance sheet** shows what a company owns and owes at one moment. The **income statement** shows how much it made and spent over a period. The **cash flow statement** shows where cash actually came from and went. The **statement of shareholders' equity** shows how the owners' stake changed.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "b",
+            "label": "Balance sheet",
+            "detail": "a snapshot",
+            "symbol": "photo",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "i",
+            "label": "Income statement",
+            "detail": "a period's profit",
+            "symbol": "chart.bar",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "c",
+            "label": "Cash flow statement",
+            "detail": "real cash in and out",
+            "symbol": "banknote",
+            "style": "filled",
+            "step": 3
+          },
+          {
+            "id": "e",
+            "label": "Shareholders' equity",
+            "detail": "the owners' stake",
+            "symbol": "person.2",
+            "style": "filled",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "The four statements in a grid: balance sheet, income statement, cash flow statement and statement of shareholders' equity."
+      }
+    },
+    {
+      "id": "income-statement",
+      "type": "steps",
+      "style": "flow",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Reading an income statement, top to bottom",
+      "steps": [
+        {
+          "title": "Net revenues",
+          "body": "Sales, after returns and allowances.",
+          "symbol": "dollarsign.circle"
+        },
+        {
+          "title": "− Cost of sales",
+          "body": "= **Gross profit**.",
+          "symbol": "shippingbox"
+        },
+        {
+          "title": "− Operating expenses",
+          "body": "Salaries, rent, marketing = **operating income**, or income from operations.",
+          "symbol": "building.2"
+        },
+        {
+          "title": "− Interest and taxes",
+          "body": "And other items.",
+          "symbol": "percent"
+        },
+        {
+          "title": "Net income",
+          "body": "The literal bottom line: net earnings or losses.",
+          "symbol": "checkmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "waterfall",
+      "type": "chart",
+      "computed": "Made-up coffee shop: 500 − 150 = 350 gross profit; 350 − 280 = 70 operating income; 70 − 20 = 50 net income ($ thousands).",
+      "chartKind": "bar",
+      "dataKind": "computed",
+      "heading": "A year at a (made-up) coffee shop",
+      "xLabel": "Line",
+      "yLabel": "$ thousands",
+      "series": [
+        {
+          "name": "Amount",
+          "points": [
+            {
+              "x": "Revenue",
+              "y": 500
+            },
+            {
+              "x": "Cost of sales",
+              "y": 150
+            },
+            {
+              "x": "Gross profit",
+              "y": 350
+            },
+            {
+              "x": "Operating expenses",
+              "y": 280
+            },
+            {
+              "x": "Operating income",
+              "y": 70
+            },
+            {
+              "x": "Net income",
+              "y": 50
+            }
+          ]
+        }
+      ],
+      "dataNote": "Invented numbers; interest and taxes of $20,000 are subtracted between operating and net income.",
+      "caption": "Half a million in sales becomes $50,000 of profit. Every line above the bottom one is a place money leaves."
+    },
+    {
+      "id": "equation",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "equal.circle",
+      "statement": "Assets = Liabilities + Shareholders' equity.",
+      "body": "Everything a company owns was paid for either with money it owes (liabilities) or with money that belongs to its owners (equity). That's why the balance sheet always balances."
+    },
+    {
+      "id": "scale",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The balance sheet, balanced",
+      "body": "Assets sit on one side: cash, inventory, equipment, buildings. On the other side: liabilities, like loans and unpaid bills, plus shareholders' equity. If a company borrows $10,000 in cash, assets and liabilities both rise by $10,000, and the scale stays level.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.8,
+        "items": [
+          {
+            "shape": "polygon",
+            "points": [
+              [
+                0.46,
+                0.92
+              ],
+              [
+                0.5,
+                0.6
+              ],
+              [
+                0.54,
+                0.92
+              ]
+            ],
+            "fill": "ink",
+            "stroke": "none",
+            "step": 1
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.12,
+                0.6
+              ],
+              [
+                0.88,
+                0.6
+              ]
+            ],
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.08,
+            "y": 0.28,
+            "w": 0.3,
+            "h": 0.3,
+            "corner": 0.03,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.23,
+            "y": 0.43,
+            "text": "Assets",
+            "textSize": "headline",
+            "fill": "paper",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.62,
+            "y": 0.4,
+            "w": 0.3,
+            "h": 0.18,
+            "corner": 0.03,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.77,
+            "y": 0.49,
+            "text": "Liabilities",
+            "textSize": "body",
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.62,
+            "y": 0.28,
+            "w": 0.3,
+            "h": 0.12,
+            "corner": 0.03,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.77,
+            "y": 0.34,
+            "text": "Equity",
+            "textSize": "body",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A balanced scale: assets on the left, liabilities plus equity stacked on the right."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "A company has $800,000 in assets and $500,000 in liabilities. What is its shareholders' equity?",
+          "choices": [
+            "$300,000",
+            "$1,300,000",
+            "$500,000",
+            "$800,000"
+          ],
+          "answer": 0,
+          "explanation": "Equity = assets − liabilities = $800,000 − $500,000."
+        },
+        {
+          "id": "c1q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "Which statement shows a company's financial position at a single point in time?",
+          "choices": [
+            "The balance sheet",
+            "The income statement",
+            "The cash flow statement",
+            "All of them equally"
+          ],
+          "answer": 0,
+          "explanation": "The balance sheet is a snapshot. The income and cash flow statements cover a period."
+        }
+      ]
+    },
+    {
+      "id": "accrual",
+      "type": "comparison",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "When does a sale count?",
+      "columns": [
+        {
+          "title": "Cash basis",
+          "symbol": "banknote"
+        },
+        {
+          "title": "Accrual basis",
+          "symbol": "calendar"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Records a transaction",
+          "values": [
+            "When payments are received or made",
+            "In the time period it affects"
+          ]
+        },
+        {
+          "label": "Example: a January job paid in March",
+          "values": [
+            "Counts in March",
+            "Counts in January"
+          ]
+        }
+      ],
+      "takeaway": "Accrual accounting matches income to the period that earned it, which is exactly why profit and cash can drift apart."
+    },
+    {
+      "id": "cash-flow",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "The cash flow statement's three parts",
+      "steps": [
+        {
+          "title": "Operating activities",
+          "body": "Cash from running the business: customers paying, suppliers and employees being paid.",
+          "symbol": "gearshape"
+        },
+        {
+          "title": "Investing activities",
+          "body": "Buying or selling long-term assets like equipment, or other companies.",
+          "symbol": "building.2"
+        },
+        {
+          "title": "Financing activities",
+          "body": "Borrowing and repaying, issuing shares, paying dividends.",
+          "symbol": "banknote"
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s2",
+        "s1"
+      ],
+      "heading": "How the statements connect",
+      "body": "Net income from the income statement flows into the statement of owner's equity, increasing retained earnings, which shows up in equity on the balance sheet. The cash flow statement explains how the cash on the balance sheet changed. And it shows how cash differs from net income: related, but not equivalent.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "i",
+            "label": "Income statement",
+            "detail": "net income",
+            "symbol": "chart.bar",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "e",
+            "label": "Equity",
+            "detail": "retained earnings grow",
+            "symbol": "person.2",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "b",
+            "label": "Balance sheet",
+            "detail": "cash and equity",
+            "symbol": "scale.3d",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "i",
+            "to": "e",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "e",
+            "to": "b",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "Net income on the income statement flows into retained earnings, which appear in equity on the balance sheet."
+      }
+    },
+    {
+      "id": "ratios",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Three quick ratios",
+      "body": "**Operating margin** = income from operations ÷ net revenues: how much of each sales dollar survives operating costs. **Working capital** = current assets − current liabilities: can it pay the bills due soon? **Debt-to-equity** = total liabilities ÷ shareholders' equity: how much it leans on borrowed money.",
+      "visual": {
+        "kind": "formula",
+        "parts": [
+          {
+            "text": "Debt-to-equity",
+            "color": "topic"
+          },
+          {
+            "text": " = "
+          },
+          {
+            "text": "total liabilities",
+            "label": "what it owes",
+            "color": "topic"
+          },
+          {
+            "text": " ÷ "
+          },
+          {
+            "text": "shareholders' equity",
+            "label": "what the owners have in",
+            "color": "topic"
+          }
+        ],
+        "accessibilityLabel": "Formula: debt-to-equity equals total liabilities divided by shareholders' equity."
+      }
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "A company buys a new delivery truck with cash. Where does that show up on the cash flow statement?",
+          "choices": [
+            "Investing activities",
+            "Operating activities",
+            "Financing activities",
+            "It doesn't"
+          ],
+          "answer": 0,
+          "explanation": "Buying a long-term asset like a truck is an investing activity."
+        },
+        {
+          "id": "c2q2",
+          "kind": "trueFalse",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Under accrual accounting, a job finished in January but paid for in March is recorded in March.",
+          "answer": false,
+          "explanation": "Accrual accounting records it in the period it affects, January. Cash-basis accounting would record it in March."
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s3"
+      ],
+      "computed": "Operating margin 123,216 ÷ 391,035 ≈ 31.5%; debt-to-equity 308,030 ÷ 56,950 ≈ 5.4; 308,030 + 56,950 = 364,980.",
+      "heading": "Real example: Apple, fiscal 2024",
+      "body": "Apple's annual report (Form 10-K) for the year ended 28 September 2024, read top to bottom in $ millions. Operating margin: about 31.5%. Notice the balance sheet balances exactly, and that debt-to-equity is about 5.4.",
+      "visual": {
+        "kind": "layers",
+        "direction": "down",
+        "layers": [
+          {
+            "label": "Net sales: 391,035",
+            "symbol": "dollarsign.circle"
+          },
+          {
+            "label": "Gross margin: 180,683",
+            "symbol": "shippingbox"
+          },
+          {
+            "label": "Operating income: 123,216",
+            "symbol": "building.2"
+          },
+          {
+            "label": "Net income: 93,736",
+            "symbol": "checkmark.circle"
+          },
+          {
+            "label": "Cash from operations: 118,254",
+            "symbol": "banknote"
+          },
+          {
+            "label": "Assets 364,980 = Liabilities 308,030 + Equity 56,950",
+            "symbol": "scale.3d"
+          }
+        ],
+        "accessibilityLabel": "Apple's fiscal 2024 figures in millions of dollars: net sales 391,035; gross margin 180,683; operating income 123,216; net income 93,736; cash from operations 118,254; assets 364,980 equal liabilities 308,030 plus equity 56,950."
+      }
+    },
+    {
+      "id": "warning",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "A warning sign to look for",
+      "body": "Compare net income with cash from operating activities over several years. If profits keep rising while operating cash flow shrinks, ask why: customers may not be paying, or inventory may be piling up. Over time, real profits should show up as real cash.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "p",
+            "label": "Net income",
+            "detail": "rising",
+            "symbol": "arrow.up.circle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "c",
+            "label": "Operating cash",
+            "detail": "falling",
+            "symbol": "arrow.down.circle",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "q",
+            "label": "Ask why",
+            "symbol": "questionmark.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "If net income is rising while operating cash is falling, ask why."
+      }
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Why it matters",
+      "body": "Whether you're choosing an employer, investing, or starting a business, these statements are the shared language of business. You don't need to be an accountant to read the headlines on each one and ask good questions. This lesson is general education, not financial advice.",
+      "visual": {
+        "kind": "symbol",
+        "name": "doc.text",
+        "caption": "The language of business",
+        "accessibilityLabel": "A document, standing for a financial report."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "The income statement shows profit over a period; the balance sheet shows what's owned and owed at a moment; the cash flow statement tracks real cash.",
+        "Assets = liabilities + equity, and net income feeds into equity through retained earnings.",
+        "Profit and cash differ under accrual accounting, so compare them, and use simple ratios to ask better questions."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Gross profit equals…",
+      "choices": [
+        "Net revenues minus cost of sales",
+        "Revenue minus all expenses",
+        "Net income plus taxes",
+        "Assets minus liabilities"
+      ],
+      "answer": 0,
+      "explanation": "Gross profit subtracts only the cost of sales. Operating expenses, interest and taxes come after."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Taking out a bank loan appears in which section of the cash flow statement?",
+      "choices": [
+        "Financing activities",
+        "Operating activities",
+        "Investing activities",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Borrowing and repaying money, issuing shares and paying dividends are financing activities."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "A company's net income and its cash from operations are always equal.",
+      "answer": false,
+      "explanation": "They're related but not equivalent, largely because accrual accounting records income before or after cash moves."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "Apple reported total assets of $364,980 million and total liabilities of $308,030 million for fiscal 2024. What was its shareholders' equity?",
+      "choices": [
+        "$56,950 million",
+        "$673,010 million",
+        "$93,736 million",
+        "$118,254 million"
+      ],
+      "answer": 0,
+      "explanation": "Equity = assets − liabilities = 364,980 − 308,030 = 56,950."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "What does a high debt-to-equity ratio tell you?",
+      "choices": [
+        "The company relies heavily on money it owes, relative to owners' money",
+        "The company is very profitable",
+        "The company has lots of cash",
+        "The company has no liabilities"
+      ],
+      "answer": 0,
+      "explanation": "Debt-to-equity compares total liabilities with shareholders' equity."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "government",
+      "title": "Beginners' Guide to Financial Statements",
+      "authors": "U.S. Securities and Exchange Commission",
+      "publisher": "sec.gov",
+      "year": "2014",
+      "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s2",
+      "kind": "textbook",
+      "title": "Principles of Accounting, Volume 1: Financial Accounting",
+      "authors": "Franklin, M., Graybeal, P., & Cooper, D.",
+      "publisher": "OpenStax",
+      "year": "2019",
+      "locator": "§2.1",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate",
+      "accessed": "2026-11-25"
+    },
+    {
+      "id": "s3",
+      "kind": "government",
+      "title": "Apple Inc. Form 10-K for the fiscal year ended September 28, 2024 (XBRL financial data)",
+      "authors": "Apple Inc.; U.S. SEC EDGAR",
+      "publisher": "SEC EDGAR",
+      "year": "2024",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-25",
+    "notes": "Four statements and what each shows, assets = liabilities + shareholders' equity, gross profit from net revenues and cost of sales, income from operations, 'bottom line', the three cash-flow sections, cash flows 'related, but not equivalent' to net income, operating margin, working capital and debt-to-equity (total liabilities ÷ equity) checked against the SEC guide. Cash vs accrual basis, net income flowing to the statement of owner's equity, retained earnings, and SEC regulation of public companies checked against OpenStax §2.1. Apple figures checked against SEC EDGAR XBRL data for accession 0000320193-24-000123 (net sales, operating income, operating cash flow, assets, liabilities and equity read directly; gross margin and net income from the same dataset). Coffee shop numbers are invented."
+  }
+}

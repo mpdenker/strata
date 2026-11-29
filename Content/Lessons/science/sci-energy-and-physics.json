@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "id": "sci-energy-and-physics",
+  "topic": "science",
+  "order": 3,
+  "title": "Energy & the Laws of Physics",
+  "goal": "Grasp what energy is, why it's conserved, Newton's laws and the laws of thermodynamics through everyday examples.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    { "id": "hook", "type": "hook", "sourceRefs": ["s1"],
+      "headline": "Why does a dropped ball never bounce higher than where it started?",
+      "body": "Each bounce is a little lower than the last, never higher. The ball isn't losing energy into nothing: some turns into sound and some into warming the ball and the floor. Energy changes form, and it never appears from nowhere.",
+      "visual": { "kind": "shapes", "aspectRatio": 1.8,
+        "items": [
+          { "shape": "line", "points": [[0.05, 0.9], [0.95, 0.9]], "stroke": "ink", "step": 1 },
+          { "shape": "circle", "x": 0.1, "y": 0.12, "r": 0.035, "fill": "topic", "stroke": "none", "step": 1 },
+          { "shape": "line", "points": [[0.1, 0.16], [0.2, 0.86], [0.32, 0.36], [0.44, 0.86], [0.55, 0.52], [0.66, 0.86], [0.75, 0.66], [0.84, 0.86]], "dashed": true, "stroke": "topic", "step": 2 },
+          { "shape": "line", "points": [[0.1, 0.12], [0.95, 0.12]], "dashed": true, "stroke": "muted", "step": 3 },
+          { "shape": "text", "x": 0.72, "y": 0.05, "text": "starting height", "textSize": "caption", "w": 0.4, "fill": "muted", "step": 3 } ],
+        "accessibilityLabel": "A ball dropped from a height bounces repeatedly; each bounce is lower than the last and never reaches the starting height." } },
+
+    { "id": "what-is-energy", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Energy: the ability to do work",
+      "body": "Energy comes in many forms: motion, height, heat, chemical bonds, electric charge. Physicists measure all of them in **joules**: one joule is one kilogram·meter² per second². Lifting a 100-gram apple one meter takes about one joule (0.1 kg × 9.8 m/s² × 1 m).",
+      "visual": { "kind": "diagram", "layout": "grid",
+        "nodes": [
+          { "id": "k", "label": "Motion", "detail": "kinetic", "symbol": "figure.walk", "style": "filled", "step": 1 },
+          { "id": "p", "label": "Height", "detail": "gravitational potential", "symbol": "mountain.2", "style": "filled", "step": 2 },
+          { "id": "h", "label": "Heat", "detail": "thermal", "symbol": "flame", "style": "filled", "step": 3 },
+          { "id": "c", "label": "Chemical", "detail": "food, fuel, batteries", "symbol": "battery.100", "style": "filled", "step": 4 } ],
+        "accessibilityLabel": "Four forms of energy in a grid: motion, height, heat and chemical." } },
+
+    { "id": "kinetic-potential", "type": "comparison", "sourceRefs": ["s1"],
+      "heading": "Two kinds of mechanical energy",
+      "columns": [ { "title": "Kinetic", "symbol": "figure.walk" }, { "title": "Potential (gravity)", "symbol": "mountain.2" } ],
+      "rows": [
+        { "label": "Energy of", "values": ["Motion", "Position: height above the ground"] },
+        { "label": "Formula", "values": ["**½mv²**", "**mgh**"] },
+        { "label": "Grows with", "values": ["Mass, and speed squared: double the speed, four times the energy", "Mass and height"] } ],
+      "takeaway": "A falling object trades one for the other: height becomes speed." },
+
+    { "id": "pendulum", "type": "chart",
+      "computed": "For a 1 kg pendulum on a 1.0 m string released from 30°: PE = mgL(1 − cos θ), KE = total − PE, g = 9.8 m/s².",
+      "sourceRefs": ["s1"],
+      "chartKind": "line", "dataKind": "computed",
+      "heading": "A pendulum trades height for speed",
+      "xLabel": "Angle from the bottom (degrees)", "yLabel": "Energy", "unit": " J",
+      "series": [
+        { "name": "Potential", "points": [ { "x": -30, "y": 1.31 }, { "x": -20, "y": 0.59 }, { "x": -10, "y": 0.15 }, { "x": 0, "y": 0 }, { "x": 10, "y": 0.15 }, { "x": 20, "y": 0.59 }, { "x": 30, "y": 1.31 } ] },
+        { "name": "Kinetic", "points": [ { "x": -30, "y": 0 }, { "x": -20, "y": 0.72 }, { "x": -10, "y": 1.16 }, { "x": 0, "y": 1.31 }, { "x": 10, "y": 1.16 }, { "x": 20, "y": 0.72 }, { "x": 30, "y": 0 } ] },
+        { "name": "Total", "points": [ { "x": -30, "y": 1.31 }, { "x": -20, "y": 1.31 }, { "x": -10, "y": 1.31 }, { "x": 0, "y": 1.31 }, { "x": 10, "y": 1.31 }, { "x": 20, "y": 1.31 }, { "x": 30, "y": 1.31 } ] } ],
+      "dataNote": "Computed, ignoring air resistance. At the bottom all 1.31 J is kinetic, a speed of about 1.62 m/s, matching OpenStax's worked example.",
+      "caption": "At the ends of the swing it's all height; at the bottom it's all speed. The total stays flat." },
+
+    { "id": "conservation", "type": "keyIdea", "sourceRefs": ["s1"], "symbol": "arrow.triangle.2.circlepath",
+      "statement": "Energy is never created or destroyed. It only changes form.",
+      "body": "If only forces like gravity act, mechanical energy (kinetic plus potential) stays constant. Add friction or air resistance and some of it becomes thermal energy, but the grand total, counting every form, still doesn't change." },
+
+    { "id": "newton", "type": "steps", "style": "numbered", "sourceRefs": ["s1"],
+      "heading": "Newton's three laws of motion (1687)",
+      "steps": [
+        { "title": "Inertia", "body": "A body at rest stays at rest, and a moving body keeps moving at constant velocity, unless a net external force acts on it.", "symbol": "hand.raised" },
+        { "title": "F = ma", "body": "Acceleration is proportional to the net force and in the same direction, and inversely proportional to mass.", "symbol": "arrow.right.circle" },
+        { "title": "Action and reaction", "body": "Whenever one body pushes on a second, the second pushes back on the first, equally hard in the opposite direction.", "symbol": "arrow.left.arrow.right" } ] },
+
+    { "id": "newton-quote", "type": "quote", "sourceRefs": ["s2"],
+      "text": "Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impress'd thereon.",
+      "speaker": "Isaac Newton", "work": "Principia, Law I", "year": "1687",
+      "translator": "Andrew Motte (1729)", "publicDomain": true },
+
+    { "id": "f-ma", "type": "textVisual", "sourceRefs": ["s1"],
+      "computed": "a = F ÷ m: 30 N ÷ 15 kg = 2 m/s²; 30 N ÷ 30 kg = 1 m/s².",
+      "heading": "F = ma, at the supermarket",
+      "body": "Push an empty 15 kg cart with a net force of 30 newtons and it speeds up at 2 meters per second, every second. Load it to 30 kg and the same push gives only 1 m/s². Twice the mass, half the acceleration.",
+      "visual": { "kind": "formula",
+        "parts": [
+          { "text": "F", "label": "net force (newtons)", "color": "topic" },
+          { "text": " = " },
+          { "text": "m", "label": "mass (kg)", "color": "topic" },
+          { "text": " × " },
+          { "text": "a", "label": "acceleration (m/s²)", "color": "topic" } ],
+        "accessibilityLabel": "Formula: net force equals mass times acceleration." } },
+
+    { "id": "check-1", "type": "check", "questions": [
+      { "id": "c1q1", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "A car doubles its speed. Its kinetic energy…",
+        "choices": ["Quadruples", "Doubles", "Stays the same", "Halves"], "answer": 0,
+        "explanation": "Kinetic energy is ½mv², so it grows with the square of speed: 2² = 4." },
+      { "id": "c1q2", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "In space, far from any planet, you throw a wrench. What does it do?",
+        "choices": ["Keeps moving in a straight line at constant speed", "Slows down and stops", "Speeds up", "Curves back toward you"], "answer": 0,
+        "explanation": "Newton's first law: with no net force acting, it keeps its velocity." } ] },
+
+    { "id": "heat-temp", "type": "comparison", "sourceRefs": ["s1"],
+      "heading": "Heat isn't temperature",
+      "columns": [ { "title": "Temperature", "symbol": "thermometer.medium" }, { "title": "Heat", "symbol": "flame" } ],
+      "rows": [
+        { "label": "What it is", "values": ["A property of an object: how hot it is", "Energy flowing from a hotter object to a colder one"] },
+        { "label": "Example", "values": ["A cup of tea and a bathtub can both be 60 °C", "The bathtub holds far more energy to give off as it cools"] } ],
+      "takeaway": "Heat is a form of energy flow; temperature is not." },
+
+    { "id": "second-law", "type": "textVisual", "sourceRefs": ["s1", "s3"],
+      "heading": "The second law: why some things only go one way",
+      "body": "Heat never flows on its own from a colder object to a hotter one. Equivalently, **entropy**, a measure of disorder, never decreases for a closed system or for the universe as a whole. One consequence: no heat engine can turn heat into work with 100% efficiency. Perpetual-motion machines can't work.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "h", "label": "Hot", "symbol": "flame", "style": "filled", "step": 1 },
+          { "id": "c", "label": "Cold", "symbol": "snowflake", "style": "outline", "step": 1 } ],
+        "edges": [ { "from": "h", "to": "c", "label": "heat flows this way on its own", "style": "arrow", "step": 2 } ],
+        "accessibilityLabel": "Heat flows on its own from hot to cold, never the reverse." } },
+
+    { "id": "power-plant", "type": "steps", "style": "flow", "sourceRefs": ["s3"],
+      "heading": "Where the energy goes in a power plant",
+      "steps": [
+        { "title": "Chemical", "body": "Burning coal, oil or gas releases stored energy.", "symbol": "flame" },
+        { "title": "Heat", "body": "It boils water into high-pressure steam.", "symbol": "thermometer.medium" },
+        { "title": "Motion", "body": "Steam spins a turbine.", "symbol": "gearshape" },
+        { "title": "Electricity", "body": "A generator converts the spin. Real fossil-fuel plants reach about **42%** efficiency; nuclear plants about **35%**. The rest leaves as waste heat.", "symbol": "bolt" } ] },
+
+    { "id": "zeroth-third", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "The bookend laws",
+      "body": "The **zeroth law**: if two objects are each in thermal equilibrium with a third, they're in equilibrium with each other, so they share a temperature. It's why thermometers work. The **third law**: absolute zero can't be reached in any finite number of cooling steps.",
+      "visual": { "kind": "diagram", "layout": "row",
+        "nodes": [
+          { "id": "a", "label": "A", "symbol": "thermometer.medium", "style": "filled", "step": 1 },
+          { "id": "t", "label": "Thermometer", "symbol": "thermometer.medium", "style": "outline", "step": 2 },
+          { "id": "b", "label": "B", "symbol": "thermometer.medium", "style": "filled", "step": 1 } ],
+        "edges": [ { "from": "a", "to": "t", "label": "same temp", "style": "line", "step": 2 }, { "from": "t", "to": "b", "label": "same temp", "style": "line", "step": 2 } ],
+        "accessibilityLabel": "Object A and object B are each at the same temperature as a thermometer, so they're at the same temperature as each other." } },
+
+    { "id": "emc2", "type": "textVisual", "sourceRefs": ["s1"],
+      "heading": "Mass is energy too",
+      "body": "In 1905, Albert Einstein showed that mass itself is a form of energy. The rest energy of an object is its mass times the speed of light squared. Because c² is enormous, a single gram of mass is equivalent to 9.00 × 10¹³ joules, about twice the energy released by the Hiroshima atomic bomb.",
+      "visual": { "kind": "formula",
+        "parts": [
+          { "text": "E", "label": "energy", "color": "topic" },
+          { "text": " = " },
+          { "text": "m", "label": "mass", "color": "topic" },
+          { "text": "c²", "label": "speed of light, squared", "color": "topic" } ],
+        "accessibilityLabel": "Formula: energy equals mass times the speed of light squared." } },
+
+    { "id": "check-2", "type": "check", "questions": [
+      { "id": "c2q1", "kind": "trueFalse", "sourceRefs": ["s1"],
+        "prompt": "A well-designed engine could convert heat into work with 100% efficiency.", "answer": false,
+        "explanation": "The second law rules this out. Some energy always leaves as waste heat." },
+      { "id": "c2q2", "kind": "multipleChoice", "sourceRefs": ["s1"],
+        "prompt": "You put a cold spoon in hot soup. What happens?",
+        "choices": ["Heat flows from the soup into the spoon until they reach the same temperature", "Cold flows from the spoon into the soup forever", "Nothing, until you stir", "The spoon gets colder"], "answer": 0,
+        "explanation": "Heat flows on its own from hot to cold, until the two reach thermal equilibrium." } ] },
+
+    { "id": "braking", "type": "steps", "style": "flow", "sourceRefs": ["s1"],
+      "heading": "Real example: stopping a car",
+      "steps": [
+        { "title": "Moving car", "body": "Lots of kinetic energy: ½mv².", "symbol": "car" },
+        { "title": "Ordinary brakes", "body": "Friction turns it into internal energy: the brakes heat up. That energy is gone for good, as far as the car is concerned.", "symbol": "flame" },
+        { "title": "Regenerative braking", "body": "In cars with regenerative braking, some of that energy is instead converted into electrical energy stored in the battery.", "symbol": "battery.100" },
+        { "title": "Reuse", "body": "That stored energy helps the car speed up again.", "symbol": "arrow.triangle.2.circlepath" } ] },
+
+    { "id": "why", "type": "textVisual", "sourceRefs": ["s3"],
+      "heading": "Why it matters",
+      "body": "Every engine, power plant and battery is limited by these laws. More than half the energy in fossil fuels burned for electricity ends up as waste heat. Understanding energy is the starting point for thinking clearly about climate, transport and the phone in your pocket.",
+      "visual": { "kind": "symbol", "name": "bolt", "caption": "Engines, climate, batteries",
+        "accessibilityLabel": "A lightning bolt, standing for energy." } },
+
+    { "id": "recap", "type": "recap", "bullets": [
+      "Energy, measured in joules, changes form (motion, height, heat, chemical) but is never created or destroyed.",
+      "Newton's laws: objects keep their motion unless a net force acts; F = ma; every push has an equal push back.",
+      "Heat flows from hot to cold and entropy never decreases, so no engine is 100% efficient; even mass is energy (E = mc²)."
+    ] }
+  ],
+  "finalQuiz": [
+    { "id": "f1", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "A pendulum is at the very bottom of its swing. Its energy is mostly…",
+      "choices": ["Kinetic", "Gravitational potential", "Thermal", "Zero"], "answer": 0,
+      "explanation": "At the lowest point it has its least height and its greatest speed." },
+    { "id": "f2", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "The same push is applied to a 10 kg cart and a 20 kg cart. The heavier cart's acceleration is…",
+      "choices": ["Half as large", "Twice as large", "The same", "Zero"], "answer": 0,
+      "explanation": "a = F ÷ m. Doubling the mass halves the acceleration." },
+    { "id": "f3", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "What's the difference between heat and temperature?",
+      "choices": ["Heat is energy flowing; temperature is how hot something is", "They're the same thing", "Temperature is energy flowing; heat is how hot something is", "Heat only applies to gases"], "answer": 0,
+      "explanation": "Heat is a form of energy flow between objects at different temperatures. Temperature is a property of each object." },
+    { "id": "f4", "kind": "trueFalse", "sourceRefs": ["s3"],
+      "prompt": "Real fossil-fuel power plants convert most of their fuel's energy into electricity.", "answer": false,
+      "explanation": "They reach about 42% efficiency. Most of the energy leaves as waste heat." },
+    { "id": "f5", "kind": "multipleChoice", "sourceRefs": ["s1"],
+      "prompt": "Regenerative braking works by…",
+      "choices": ["Converting some kinetic energy into electrical energy in the battery", "Creating new energy from friction", "Making the brakes hotter", "Storing heat in the tires"], "answer": 0,
+      "explanation": "Instead of wasting all the car's kinetic energy as heat, it recovers some as electricity." }
+  ],
+  "sources": [
+    { "id": "s1", "kind": "textbook", "title": "University Physics", "authors": "Ling, S. J., Sanny, J., & Moebs, W.",
+      "publisher": "OpenStax", "year": "2016", "locator": "Vol. 1 §5.2–5.5, 7.3, 8.3; Vol. 2 §1.1, 1.4, 4.1, 4.6, 4.7; Vol. 3 §5.9",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy", "accessed": "2026-11-25" },
+    { "id": "s2", "kind": "primary", "title": "The Mathematical Principles of Natural Philosophy", "authors": "Newton, I. (trans. A. Motte)",
+      "publisher": "Benjamin Motte (1729); Wikisource", "year": "1687", "locator": "Axioms, or Laws of Motion, Law I",
+      "url": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)/Axioms,_or_Laws_of_Motion", "accessed": "2026-11-25" },
+    { "id": "s3", "kind": "textbook", "title": "College Physics 2e", "authors": "Urone, P. P., & Hinrichs, R.",
+      "publisher": "OpenStax", "year": "2022", "locator": "§15.4 Carnot's Perfect Heat Engine",
+      "url": "https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated", "accessed": "2026-11-25" }
+  ],
+  "factCheck": { "checkedOn": "2026-11-25",
+    "notes": "Joule as kg·m²/s², ½mv², mgh, conservation of mechanical energy and the pendulum example (1.0 m, 30°, 1.62 m/s) checked against University Physics Vol. 1 §7.3, 8.3; Newton's laws and the 1687 Principia against §5.2–5.5. Heat vs temperature, zeroth law, Clausius statement, entropy ('closed system'), third law, regenerative braking and E0 = mc² with the 1 g / Hiroshima comparison checked against Vol. 2 §1.1, 1.4, 4.1, 4.6, 4.7 and Vol. 3 §5.9. Plant efficiencies (~42% fossil, ~35% nuclear) and 'no engine 100% efficient' against College Physics 2e §15.4. Newton quote checked verbatim (Motte spelling 'impress'd'). Pendulum and shopping-cart numbers are computed. The apple example is computed (mgh)." }
+}

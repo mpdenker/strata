@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "id": "phi-epistemology",
+  "topic": "philosophy",
+  "order": 6,
+  "title": "What Can We Know? (Epistemology)",
+  "goal": "Explore what knowledge is, the Gettier problem, skepticism, and how rationalists and empiricists say we know things.",
+  "minutes": 12,
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "sourceRefs": [
+        "s1"
+      ],
+      "headline": "The clock says 3:00. It is 3:00. Do you know the time?",
+      "body": "You glance at a clock you trust, and it reads three o'clock. You're right: it is three. But the clock stopped exactly twelve hours ago. Your belief is true, and you had good reason for it. Yet it seems wrong to say you *knew* the time. Bertrand Russell described a case just like this.",
+      "visual": {
+        "kind": "symbol",
+        "name": "clock",
+        "caption": "Right, but by luck",
+        "accessibilityLabel": "A clock face."
+      }
+    },
+    {
+      "id": "epistemology",
+      "type": "textVisual",
+      "heading": "Epistemology: the theory of knowledge",
+      "body": "Epistemology asks what knowledge is, how we get it, and how far it reaches. Can you know the sun will rise tomorrow? That you're not dreaming? That a news story is true? These questions matter more than ever in an age of endless information.",
+      "visual": {
+        "kind": "symbol",
+        "name": "brain",
+        "caption": "What do you really know?",
+        "accessibilityLabel": "A brain, standing for knowledge."
+      }
+    },
+    {
+      "id": "jtb",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "checkmark.circle",
+      "statement": "The classic definition: knowledge is justified true belief.",
+      "body": "To know something, you must **believe** it, it must be **true**, and you must have good **justification** for it. The idea that knowledge needs more than true belief is often traced to Plato's *Theaetetus*; the three-part analysis was spelled out mostly in the 20th century."
+    },
+    {
+      "id": "venn",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Where the three overlap",
+      "body": "A lucky guess is true belief without justification. A well-reasoned mistake is justified belief that's false. On the classic view, knowledge sits only where all three circles overlap.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.3,
+        "items": [
+          {
+            "shape": "circle",
+            "x": 0.38,
+            "y": 0.38,
+            "r": 0.24,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.26,
+            "y": 0.22,
+            "text": "Belief",
+            "textSize": "body",
+            "step": 1
+          },
+          {
+            "shape": "circle",
+            "x": 0.62,
+            "y": 0.38,
+            "r": 0.24,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.74,
+            "y": 0.22,
+            "text": "Truth",
+            "textSize": "body",
+            "step": 2
+          },
+          {
+            "shape": "circle",
+            "x": 0.5,
+            "y": 0.62,
+            "r": 0.24,
+            "fill": "topicSoft",
+            "stroke": "topic",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.86,
+            "text": "Justification",
+            "textSize": "body",
+            "step": 3
+          },
+          {
+            "shape": "circle",
+            "x": 0.5,
+            "y": 0.46,
+            "r": 0.06,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 4
+          },
+          {
+            "shape": "text",
+            "x": 0.5,
+            "y": 0.46,
+            "text": "K",
+            "textSize": "headline",
+            "fill": "paper",
+            "step": 4
+          }
+        ],
+        "accessibilityLabel": "A Venn diagram of three circles, belief, truth and justification, with knowledge marked K where all three overlap."
+      }
+    },
+    {
+      "id": "gettier",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s1"
+      ],
+      "heading": "Gettier's three-page bombshell",
+      "body": "In 1963, Edmund Gettier published a three-page paper in the journal *Analysis*. He presented two cases where someone has a justified, true belief that still isn't knowledge, because the true belief is inferred from a justified but false one. Like the stopped clock, the belief is right by luck.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "f",
+            "label": "Justified false belief",
+            "symbol": "exclamationmark.triangle",
+            "style": "outline",
+            "step": 1
+          },
+          {
+            "id": "t",
+            "label": "Justified true belief",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 2
+          },
+          {
+            "id": "k",
+            "label": "Knowledge?",
+            "detail": "seemingly not",
+            "symbol": "xmark.circle",
+            "style": "muted",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "f",
+            "to": "t",
+            "label": "infer",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "t",
+            "to": "k",
+            "style": "dashed",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A justified false belief leads by inference to a justified true belief, which still doesn't seem to be knowledge."
+      }
+    },
+    {
+      "id": "check-1",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c1q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "On the classic analysis, which three conditions make up knowledge?",
+          "choices": [
+            "Justification, truth and belief",
+            "Truth, certainty and popularity",
+            "Belief, evidence and agreement",
+            "Logic, truth and memory"
+          ],
+          "answer": 0,
+          "explanation": "Justified true belief: you believe it, it's true, and you have good reason for it."
+        },
+        {
+          "id": "c1q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s1"
+          ],
+          "prompt": "What did Gettier's cases show?",
+          "choices": [
+            "A belief can be justified and true but still not count as knowledge",
+            "No belief can ever be justified",
+            "Truth isn't needed for knowledge",
+            "Knowledge is impossible"
+          ],
+          "answer": 0,
+          "explanation": "In his cases the true belief comes from a justified false one, so it's true by luck."
+        }
+      ]
+    },
+    {
+      "id": "rat-emp",
+      "type": "comparison",
+      "sourceRefs": [
+        "s2"
+      ],
+      "heading": "Where does knowledge come from?",
+      "columns": [
+        {
+          "title": "Rationalism",
+          "symbol": "brain"
+        },
+        {
+          "title": "Empiricism",
+          "symbol": "eye"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Main source",
+          "values": [
+            "Reason: some knowledge doesn't depend on experience",
+            "Experience: knowledge comes through the senses"
+          ]
+        },
+        {
+          "label": "Classic thinkers",
+          "values": [
+            "Descartes, Spinoza, Leibniz",
+            "Locke, Hume, Reid"
+          ]
+        },
+        {
+          "label": "Example",
+          "values": [
+            "\"I think\" proves \"I exist\"",
+            "You learn fire is hot by feeling it"
+          ]
+        }
+      ],
+      "takeaway": "Few philosophers are purely one or the other. The real debate is about how much each source contributes."
+    },
+    {
+      "id": "doubt",
+      "type": "steps",
+      "style": "numbered",
+      "sourceRefs": [
+        "s3"
+      ],
+      "heading": "Descartes' method of doubt",
+      "steps": [
+        {
+          "title": "The senses",
+          "body": "Our senses sometimes deceive us, so set aside everything they report.",
+          "symbol": "eye"
+        },
+        {
+          "title": "Reasoning",
+          "body": "People sometimes make mistakes even in simple proofs, so set aside reasoning too.",
+          "symbol": "function"
+        },
+        {
+          "title": "Dreams",
+          "body": "The same thoughts we have awake can come to us asleep, so maybe none of it is real.",
+          "symbol": "moon"
+        },
+        {
+          "title": "What survives?",
+          "body": "Even while doubting everything, the one doubting must exist.",
+          "symbol": "checkmark.circle"
+        }
+      ]
+    },
+    {
+      "id": "cogito",
+      "type": "quote",
+      "sourceRefs": [
+        "s3"
+      ],
+      "text": "…as I observed that this truth, I think, hence I am, was so certain and of such evidence, that no ground of doubt, however extravagant, could be alleged by the Sceptics capable of shaking it, I concluded that I might, without scruple, accept it as the first principle of the Philosophy of which I was in search.",
+      "speaker": "René Descartes",
+      "work": "Discourse on the Method, Part IV",
+      "year": "1637",
+      "translator": "John Veitch",
+      "publicDomain": true
+    },
+    {
+      "id": "induction",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "Hume's problem of induction",
+      "body": "Every piece of bread you've eaten has nourished you. Do you *know* the next one will? David Hume (in 1739, and again in 1748) argued that reasoning from past experience to the future assumes nature will keep behaving the same way, and that assumption can't itself be proved without going in a circle.",
+      "visual": {
+        "kind": "diagram",
+        "layout": "row",
+        "nodes": [
+          {
+            "id": "p",
+            "label": "Past: bread nourished",
+            "symbol": "checkmark.circle",
+            "style": "filled",
+            "step": 1
+          },
+          {
+            "id": "a",
+            "label": "Assume nature is uniform",
+            "symbol": "questionmark.circle",
+            "style": "outline",
+            "step": 2
+          },
+          {
+            "id": "f",
+            "label": "Future: bread will nourish",
+            "symbol": "arrow.right.circle",
+            "style": "filled",
+            "step": 3
+          }
+        ],
+        "edges": [
+          {
+            "from": "p",
+            "to": "a",
+            "style": "arrow",
+            "step": 2
+          },
+          {
+            "from": "a",
+            "to": "f",
+            "style": "arrow",
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "From past experience, through an unproven assumption that nature is uniform, to a prediction about the future."
+      }
+    },
+    {
+      "id": "kant",
+      "type": "textVisual",
+      "sourceRefs": [
+        "s4"
+      ],
+      "heading": "Kant's two-by-two",
+      "body": "Immanuel Kant sorted judgments two ways. **Analytic** ones are true by meaning alone (\"all bachelors are unmarried\"); **synthetic** ones add information. **A priori** knowledge doesn't depend on experience; **a posteriori** knowledge does. Kant's bold claim, partly a reply to Hume, was that some knowledge is synthetic *and* a priori.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.3,
+        "items": [
+          {
+            "shape": "text",
+            "x": 0.42,
+            "y": 0.06,
+            "text": "A priori",
+            "textSize": "body",
+            "step": 1,
+            "w": 0.36
+          },
+          {
+            "shape": "text",
+            "x": 0.78,
+            "y": 0.06,
+            "text": "A posteriori",
+            "textSize": "body",
+            "step": 1,
+            "w": 0.36
+          },
+          {
+            "shape": "text",
+            "x": 0.1,
+            "y": 0.32,
+            "text": "Analytic",
+            "textSize": "body",
+            "step": 1
+          },
+          {
+            "shape": "text",
+            "x": 0.1,
+            "y": 0.72,
+            "text": "Synthetic",
+            "textSize": "body",
+            "step": 1
+          },
+          {
+            "shape": "rect",
+            "x": 0.24,
+            "y": 0.13,
+            "w": 0.36,
+            "h": 0.38,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.42,
+            "y": 0.32,
+            "text": "\"Bachelors are unmarried\"",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.6,
+            "y": 0.13,
+            "w": 0.36,
+            "h": 0.38,
+            "fill": "paper",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.78,
+            "y": 0.32,
+            "text": "(empty)",
+            "textSize": "caption",
+            "fill": "muted",
+            "step": 2
+          },
+          {
+            "shape": "rect",
+            "x": 0.24,
+            "y": 0.51,
+            "w": 0.36,
+            "h": 0.38,
+            "fill": "topic",
+            "stroke": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.42,
+            "y": 0.7,
+            "text": "Kant: possible!",
+            "textSize": "caption",
+            "fill": "paper",
+            "w": 0.34,
+            "step": 3
+          },
+          {
+            "shape": "rect",
+            "x": 0.6,
+            "y": 0.51,
+            "w": 0.36,
+            "h": 0.38,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 2
+          },
+          {
+            "shape": "text",
+            "x": 0.78,
+            "y": 0.7,
+            "text": "\"The kettle is hot\"",
+            "textSize": "caption",
+            "w": 0.34,
+            "step": 2
+          }
+        ],
+        "accessibilityLabel": "A two-by-two grid: analytic a priori (bachelors are unmarried), analytic a posteriori (empty), synthetic a posteriori (the kettle is hot), and synthetic a priori, which Kant argued is possible."
+      }
+    },
+    {
+      "id": "vat",
+      "type": "textVisual",
+      "heading": "Modern skepticism: a brain in a vat",
+      "body": "Imagine a scientist keeps a brain alive in a vat and feeds it electrical signals that perfectly mimic a normal life. That brain would have exactly your experiences. Can you prove you're not it? If not, can you claim to know you have hands? It's Descartes' dream argument, updated for the computer age.",
+      "visual": {
+        "kind": "shapes",
+        "aspectRatio": 1.6,
+        "items": [
+          {
+            "shape": "rect",
+            "x": 0.3,
+            "y": 0.3,
+            "w": 0.4,
+            "h": 0.55,
+            "corner": 0.04,
+            "fill": "topicSoft",
+            "stroke": "ink",
+            "step": 1
+          },
+          {
+            "shape": "symbol",
+            "x": 0.5,
+            "y": 0.58,
+            "name": "brain",
+            "size": 0.16,
+            "fill": "topic",
+            "step": 2
+          },
+          {
+            "shape": "line",
+            "points": [
+              [
+                0.5,
+                0.3
+              ],
+              [
+                0.5,
+                0.12
+              ],
+              [
+                0.85,
+                0.12
+              ]
+            ],
+            "stroke": "muted",
+            "step": 3
+          },
+          {
+            "shape": "symbol",
+            "x": 0.88,
+            "y": 0.12,
+            "name": "cpu",
+            "size": 0.08,
+            "fill": "ink",
+            "step": 3
+          },
+          {
+            "shape": "text",
+            "x": 0.82,
+            "y": 0.3,
+            "text": "simulated world",
+            "textSize": "caption",
+            "w": 0.3,
+            "step": 3
+          }
+        ],
+        "accessibilityLabel": "A brain in a jar wired to a computer that feeds it a simulated world."
+      }
+    },
+    {
+      "id": "structure",
+      "type": "comparison",
+      "heading": "How beliefs support each other",
+      "columns": [
+        {
+          "title": "Foundationalism",
+          "symbol": "building.columns"
+        },
+        {
+          "title": "Coherentism",
+          "symbol": "network"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Picture",
+          "values": [
+            "A building on a foundation",
+            "A web or raft"
+          ]
+        },
+        {
+          "label": "Claim",
+          "values": [
+            "Some basic beliefs need no further support; others rest on them",
+            "Each belief is justified by how well it fits with the rest"
+          ]
+        },
+        {
+          "label": "Worry",
+          "values": [
+            "What makes the basic beliefs so special?",
+            "Couldn't a coherent story still be false?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-definition",
+      "type": "keyIdea",
+      "sourceRefs": [
+        "s1"
+      ],
+      "symbol": "exclamationmark.bubble",
+      "contested": {
+        "note": "Since Gettier, philosophers have proposed many fourth conditions and replacement analyses, and no analysis of knowledge has been widely accepted."
+      },
+      "statement": "Sixty years after Gettier, still no agreed definition.",
+      "body": "That doesn't mean we know nothing. It means knowledge is harder to define than to recognize, which is itself an interesting discovery."
+    },
+    {
+      "id": "check-2",
+      "type": "check",
+      "questions": [
+        {
+          "id": "c2q1",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s4"
+          ],
+          "prompt": "What is Hume's problem of induction?",
+          "choices": [
+            "Predicting from past experience assumes nature is uniform, which can't be proved without circularity",
+            "We can't trust our senses at all",
+            "Mathematics is unreliable",
+            "Language is too vague for knowledge"
+          ],
+          "answer": 0,
+          "explanation": "Any argument that the future will resemble the past seems to assume what it's trying to prove."
+        },
+        {
+          "id": "c2q2",
+          "kind": "multipleChoice",
+          "sourceRefs": [
+            "s2"
+          ],
+          "prompt": "Which thinker is a classic empiricist?",
+          "choices": [
+            "Locke",
+            "Descartes",
+            "Leibniz",
+            "Spinoza"
+          ],
+          "answer": 0,
+          "explanation": "Locke, Hume and Reid are the classic British empiricists; Descartes, Spinoza and Leibniz are rationalists."
+        }
+      ]
+    },
+    {
+      "id": "viral-claim",
+      "type": "steps",
+      "style": "numbered",
+      "heading": "Real example: a viral health claim",
+      "steps": [
+        {
+          "title": "The claim",
+          "body": "A video says a common spice cures a serious disease. Thousands of comments agree.",
+          "symbol": "iphone"
+        },
+        {
+          "title": "Belief isn't enough",
+          "body": "Many people believing it doesn't make it true.",
+          "symbol": "person.3"
+        },
+        {
+          "title": "Check the justification",
+          "body": "Who says so, and on what evidence: anecdotes, or controlled studies?",
+          "symbol": "magnifyingglass"
+        },
+        {
+          "title": "Check for luck",
+          "body": "Even if the person who took the spice recovered, would they have recovered anyway?",
+          "symbol": "dice"
+        },
+        {
+          "title": "Proportion your belief",
+          "body": "Hold it as tentatively as the evidence warrants, and update when better evidence arrives.",
+          "symbol": "slider.horizontal.3"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "textVisual",
+      "heading": "Why it matters",
+      "body": "Science, journalism and law are all systems for turning belief into knowledge. With convincing fake images, confident chatbots and endless feeds, asking \"how do I know that?\" has never been more practical.",
+      "visual": {
+        "kind": "symbol",
+        "name": "magnifyingglass",
+        "caption": "Science, news, AI",
+        "accessibilityLabel": "A magnifying glass, standing for inquiry."
+      }
+    },
+    {
+      "id": "recap",
+      "type": "recap",
+      "bullets": [
+        "The classic view says knowledge is justified true belief, but Gettier showed lucky cases that meet all three and still fall short.",
+        "Rationalists stress reason (Descartes' \"I think, hence I am\"); empiricists stress experience; Hume showed induction can't be proved non-circularly.",
+        "Skeptical scenarios like dreams or a brain in a vat test how much we can claim to know, and there's still no agreed definition of knowledge."
+      ]
+    }
+  ],
+  "finalQuiz": [
+    {
+      "id": "f1",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "Why doesn't the stopped-clock case count as knowledge?",
+      "choices": [
+        "The belief is true and justified, but only by luck",
+        "The belief is false",
+        "There's no justification at all",
+        "Clocks can't give knowledge"
+      ],
+      "answer": 0,
+      "explanation": "The clock is usually reliable and happens to show the right time, but it's right by accident."
+    },
+    {
+      "id": "f2",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s3"
+      ],
+      "prompt": "What did Descartes take as his first, indubitable principle?",
+      "choices": [
+        "\"I think, hence I am\"",
+        "\"The senses never deceive\"",
+        "\"God exists\"",
+        "\"All knowledge comes from experience\""
+      ],
+      "answer": 0,
+      "explanation": "Even doubting requires a thinker, so his own existence survives every doubt."
+    },
+    {
+      "id": "f3",
+      "kind": "trueFalse",
+      "sourceRefs": [
+        "s1"
+      ],
+      "prompt": "After Gettier's paper, philosophers quickly agreed on a better definition of knowledge.",
+      "answer": false,
+      "explanation": "No analysis has been widely accepted, more than sixty years later."
+    },
+    {
+      "id": "f4",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s4"
+      ],
+      "prompt": "Kant argued that some knowledge is…",
+      "choices": [
+        "Synthetic and a priori",
+        "Analytic and a posteriori",
+        "Neither true nor false",
+        "Only possible through dreams"
+      ],
+      "answer": 0,
+      "explanation": "Kant held that some informative knowledge doesn't depend on experience, partly in reply to Hume."
+    },
+    {
+      "id": "f5",
+      "kind": "multipleChoice",
+      "sourceRefs": [
+        "s2"
+      ],
+      "prompt": "Rationalists hold that…",
+      "choices": [
+        "Some knowledge comes from reason, independent of experience",
+        "All knowledge comes from the senses",
+        "Nothing can be known",
+        "Knowledge is whatever most people believe"
+      ],
+      "answer": 0,
+      "explanation": "That's the core rationalist claim; empiricists put experience first."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "encyclopedia",
+      "title": "The Analysis of Knowledge",
+      "authors": "Ichikawa, J. J., & Steup, M.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s2",
+      "kind": "encyclopedia",
+      "title": "Rationalism vs. Empiricism",
+      "authors": "Markie, P., & Folescu, M.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rationalism-empiricism/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "title": "Discourse on the Method",
+      "authors": "Descartes, R. (trans. J. Veitch)",
+      "publisher": "Wikisource",
+      "year": "1637",
+      "locator": "Part IV",
+      "url": "https://en.wikisource.org/wiki/Discourse_on_the_Method/Part_4",
+      "accessed": "2026-11-26"
+    },
+    {
+      "id": "s4",
+      "kind": "encyclopedia",
+      "title": "The Problem of Induction",
+      "authors": "Henderson, L.",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/induction-problem/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "factCheck": {
+    "checkedOn": "2026-11-26",
+    "notes": "Justified true belief (traced to the Theaetetus; articulated mainly in the 20th century), Gettier 1963 (Analysis, pp. 121–123; two cases of true belief inferred from justified false belief), Russell's stopped clock and 'no analysis has been widely accepted' checked against SEP 'The Analysis of Knowledge'. Rationalist and empiricist camps (Descartes, Spinoza, Leibniz vs Locke, Hume, Reid) checked against SEP 'Rationalism vs. Empiricism'. Senses, reasoning errors, dreaming and the Veitch cogito sentence checked against Discourse Part IV on Wikisource. Hume 1739/1748, the bread example, and Kant's synthetic a priori reply checked against SEP 'The Problem of Induction'. The brain-in-a-vat scenario and foundationalism/coherentism are presented as standard definitions without citation (Putnam's attribution wasn't confirmed). Note: Veitch translates the cogito as 'I think, hence I am'."
+  }
+}

@@ -5,11 +5,14 @@ import { ReviewSession } from './logic/session.js';
 import { addDays, formatKey, parts, makeKey, weekday } from './logic/daykey.js';
 import { app, esc, md, icon, topicStyle, goalRing, streakChip, lessonCard, statusIcon, tabbar, downloadReminder } from './ui.js';
 import { lessonScreen, quizScreen, completeScreen } from './lesson.js';
+import { feedScreen } from './feed-screen.js';
+import { FeedStore } from './logic/feed.js';
 import { questionCard } from './render/sections.js';
 import { plural } from './text.js';
 
 const root = document.getElementById('app');
 const STORAGE_KEY = 'strata.progress.v1';
+const FEED_KEY = 'strata.feed.v1';
 let cleanup = null;
 
 async function boot() {
@@ -29,6 +32,11 @@ async function boot() {
   app.progress = new Progress({
     load: () => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY)); } catch { return null; } },
     save: s => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); } catch (e) { console.error('Could not save progress', e); } },
+  });
+  app.feed = new FeedStore({
+    load: () => { try { return JSON.parse(localStorage.getItem(FEED_KEY)); } catch { return null; } },
+    save: s => { try { localStorage.setItem(FEED_KEY, JSON.stringify(s)); } catch (e) { console.error('Could not save feed', e); } },
+    today: () => app.progress.clock.today(),
   });
   app.go = hash => { location.hash = hash; };
   app.rerender = route;
@@ -50,35 +58,38 @@ function route() {
   cleanup?.();
   cleanup = null;
   document.documentElement.classList.remove('no-sda');
-  const [, name = '', id = '', sub = ''] = (location.hash || '#/').split('/');
+  const [, name = '', id = '', sub = '', extra = ''] = (location.hash || '#/').split('/');
   const exists = qid => !!app.lib.question(qid);
   const due = app.progress.dueCount(exists);
   const withTabs = (html, active) => { root.innerHTML = html + tabbar(active, due); };
 
   if (name === 'lesson') {
     const lesson = app.lib.lesson(decodeURIComponent(id));
-    if (!lesson) return withTabs(notFound('That lesson isn\'t in the library.'), 'home');
+    if (!lesson) return withTabs(notFound('That lesson isn\'t in the library.'), 'learn');
     if (sub === 'quiz') cleanup = quizScreen(root, lesson);
     else if (sub === 'done') completeScreen(root, lesson);
-    else cleanup = lessonScreen(root, lesson);
+    else cleanup = lessonScreen(root, lesson, { at: sub === 'at' ? decodeURIComponent(extra) : null });
     return;
   }
   if (name === 'review' && id === 'session') { cleanup = reviewSessionScreen(); return; }
 
   app.returnTo = location.hash || '#/';
   scrollTo(0, 0);
-  if (name === 'topic') withTabs(topicScreen(decodeURIComponent(id)), 'home');
+  document.documentElement.classList.toggle('reel-mode', !name);
+  if (!name) { cleanup = feedScreen(root, tabbar('feed', due)); return; }
+  if (name === 'learn') withTabs(learnScreen(exists, due), 'learn');
+  else if (name === 'topic') withTabs(topicScreen(decodeURIComponent(id)), 'learn');
   else if (name === 'review') withTabs(reviewScreen(exists), 'review');
   else if (name === 'you') { withTabs(youScreen(), 'you'); bindYou(); }
-  else if (name === 'problems') withTabs(problemsScreen(), 'home');
-  else withTabs(homeScreen(exists, due), 'home');
+  else if (name === 'problems') withTabs(problemsScreen(), 'learn');
+  else withTabs(notFound('That page doesn\'t exist.'), 'feed');
 }
 
-const notFound = msg => `<main class="screen"><div class="empty"><h2>Not found</h2><p>${esc(msg)}</p><p style="margin-top:16px"><a class="btn" href="#/">Home</a></p></div></main>`;
+const notFound = msg => `<main class="screen"><div class="empty"><h2>Not found</h2><p>${esc(msg)}</p><p style="margin-top:16px"><a class="btn" href="#/">For you</a></p></div></main>`;
 
-// MARK: - S1 Home
+// MARK: - S1 Learn (the library: continue, due cards, topic shelves)
 
-function homeScreen(exists, due) {
+function learnScreen(exists, due) {
   const { lib, progress } = app;
   const today = progress.today();
   const streak = progress.streak();
@@ -126,7 +137,7 @@ function homeScreen(exists, due) {
 
   return `<main class="screen">${banner}
     <header class="home-head">
-      <div><div class="date">${formatKey(today.day, { weekday: 'long', month: 'long', day: 'numeric' })}</div><h1 class="page-title">${esc(app.name)}</h1></div>
+      <div><div class="date">${formatKey(today.day, { weekday: 'long', month: 'long', day: 'numeric' })}</div><h1 class="page-title">Learn</h1></div>
       <div class="habit">${goalRing(today.lessonsCompleted, today.goal)}${streakChip(streak)}</div>
     </header>
     ${!streak.todayDone && streak.count ? `<p class="muted small">Do a lesson to keep your ${streak.count}-day streak.</p>` : ''}
@@ -142,7 +153,7 @@ function topicScreen(id) {
   const lessons = lib.lessonsIn(id);
   const done = lessons.filter(l => progress.isCompleted(l.id)).length;
   return `<main class="screen topic-scope" style="${topicStyle(t)}">
-    <a class="back" href="#/">${icon('chevronLeft')}Home</a>
+    <a class="back" href="#/learn">${icon('chevronLeft')}Learn</a>
     <header class="topic-hero">${icon(t.symbol, { cls: 'big-ic' })}<h1>${esc(t.name)}</h1>
       <p class="muted">${done} of ${lessons.length} complete</p>
       <div class="progress-line" style="margin-top:10px" role="img" aria-label="${done} of ${lessons.length} lessons complete"><i style="width:${lessons.length ? (done / lessons.length) * 100 : 0}%"></i></div>
@@ -275,9 +286,11 @@ function youScreen() {
     </div>
     <div class="card stats section-gap" style="margin-top:14px">
       <div><b>${st.lessonsCompleted}</b><span>lessons done</span></div>
+      <div><b>${app.feed.todayCount()}</b><span>cards today</span></div>
       <div><b>${st.cards}</b><span>review cards</span></div>
       <div><b>${st.accuracy === null ? '–' : Math.round(st.accuracy * 100) + '%'}</b><span>answers right</span></div>
     </div>
+    ${savedList()}
     <h2 class="section-gap" style="font-size:1.2rem;margin-bottom:8px">Settings</h2>
     <div class="card" style="padding-top:4px;padding-bottom:4px">
       <div class="setting"><div><div class="label" id="goal-l">Daily goal</div><div class="help">Lessons per day. Changing it never rewrites past days.</div></div>
@@ -287,7 +300,7 @@ function youScreen() {
       <div class="setting"><div><label for="rtime">Daily reminder</label><div class="help">The web can't send reminders on its own, so this adds a repeating event to your calendar.</div></div>
         <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end"><input id="rtime" type="time" value="${time}"><button class="btn quiet" type="button" data-reminder style="min-height:40px">Add to calendar</button></div></div>
       <div class="setting"><div><div class="label">Motion</div><div class="help">Scroll animations follow your device's Reduce Motion setting${matchMedia('(prefers-reduced-motion: reduce)').matches ? ' (on: animations are off)' : ''}.</div></div></div>
-      <div class="setting"><div><div class="label">Reset progress</div><div class="help">Deletes lessons, review cards and streak on this device.</div></div>
+      <div class="setting"><div><div class="label">Reset progress</div><div class="help">Deletes lessons, review cards, streak, likes and saves on this device.</div></div>
         <button class="btn quiet danger" type="button" data-reset style="min-height:40px">Reset</button></div>
     </div>
     <h2 class="section-gap" style="font-size:1.2rem;margin-bottom:8px">About</h2>
@@ -298,14 +311,32 @@ function youScreen() {
     </div></main>`;
 }
 
+/** Cards you saved from the feed or a lesson, newest first. Each opens the lesson at that card. */
+function savedList() {
+  const { lib, feed } = app;
+  const rows = feed.savedKeys().map(key => {
+    const [lessonID, sid] = key.split('/');
+    const lesson = lib.lesson(lessonID);
+    const sec = lesson?.sections.find(x => x.id === sid);
+    if (!sec) return '';
+    const t = lib.topic(lesson.topic);
+    const title = sec.headline ?? sec.heading ?? sec.statement ?? (sec.type === 'quote' ? `“${sec.text}”` : sec.type === 'recap' ? 'Recap' : lesson.title);
+    return `<li class="topic-scope" style="${topicStyle(t)}"><a href="#/lesson/${esc(lessonID)}/at/${esc(sid)}">${icon(t.symbol)}<div><strong>${md(title)}</strong><span class="muted small">${md(lesson.title)}</span></div>${icon('chevronRight')}</a></li>`;
+  }).join('');
+  return `<h2 class="section-gap" style="font-size:1.2rem;margin-bottom:8px">Saved</h2>
+    ${rows ? `<ul class="saved-list card">${rows}</ul>` : `<div class="card muted small">Tap ${icon('bookmark')} on any card to keep it here.</div>`}`;
+}
+
 function bindYou() {
   const { progress } = app;
   root.querySelector('main').addEventListener('click', e => {
     const goal = e.target.closest('[data-goal]');
     if (goal) { progress.setSetting('dailyGoal', Number(goal.dataset.goal)); route(); }
     if (e.target.closest('[data-reminder]')) downloadReminder(progress.settings);
-    if (e.target.closest('[data-reset]') && confirm('Reset all progress? Lessons, review cards and your streak on this device will be deleted. This can\'t be undone.')) {
+    if (e.target.closest('[data-reset]') && confirm('Reset all progress? Lessons, review cards, your streak, likes and saves on this device will be deleted. This can\'t be undone.')) {
       progress.reset();
+      app.feed.reset();
+      app.feedSession = null;
       route();
     }
   });
@@ -319,7 +350,7 @@ function bindYou() {
 // MARK: - S10 Content problems
 
 function problemsScreen() {
-  return `<main class="screen"><a class="back" href="#/">${icon('chevronLeft')}Home</a><h1 class="page-title">Content problems</h1>
+  return `<main class="screen"><a class="back" href="#/learn">${icon('chevronLeft')}Learn</a><h1 class="page-title">Content problems</h1>
     <p class="muted">These files were skipped. For the full check, run <code>swift run --package-path Packages/LessonKit validate-lessons Content</code>.</p>
     <ul class="problem-list">${app.lib.problems.map(p => `<li><strong>${esc(p.file)}</strong><br>${esc(p.message)}</li>`).join('')}</ul></main>`;
 }

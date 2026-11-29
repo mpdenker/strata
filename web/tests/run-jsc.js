@@ -2,5 +2,6 @@
 import { run } from './harness.js';
 import './logic.test.js';
 import './content.test.js';
+import './feed.test.js';
 
 await run(line => print(line));

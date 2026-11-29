@@ -6,7 +6,7 @@
   "title": "What Philosophy Is & the Socratic Method",
   "goal": "Learn what philosophy studies, and use Socratic questioning and basic logic to test ideas.",
   "minutes": 12,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "sections": [
     { "id": "hook", "type": "hook",
       "headline": "What is justice? Give an answer. Now defend it.",
@@ -39,14 +39,14 @@
     { "id": "socrates", "type": "textVisual", "sourceRefs": ["s1"],
       "heading": "Socrates (469–399 BCE)",
       "body": "Socrates of Athens is one of the most influential philosophers in history, despite having written nothing. We know him through others: the comic playwright Aristophanes, the soldier and writer Xenophon, and above all his student Plato, whose dialogues show Socrates questioning everyone he met.",
-      "visual": { "kind": "diagram", "layout": "row",
+      "visual": { "kind": "diagram", "layout": "grid",
         "nodes": [
           { "id": "a", "label": "Aristophanes", "detail": "comedy", "symbol": "theatermasks", "style": "outline", "step": 1 },
           { "id": "s", "label": "Socrates", "detail": "wrote nothing", "symbol": "person", "style": "filled", "step": 2 },
           { "id": "x", "label": "Xenophon", "detail": "memoirs", "symbol": "book", "style": "outline", "step": 1 },
           { "id": "p", "label": "Plato", "detail": "dialogues", "symbol": "books.vertical", "style": "outline", "step": 1 } ],
         "edges": [ { "from": "a", "to": "s", "style": "dashed", "step": 2 }, { "from": "x", "to": "s", "style": "dashed", "step": 2 }, { "from": "p", "to": "s", "style": "dashed", "step": 2 } ],
-        "accessibilityLabel": "Socrates in the middle, known only through three sources: Aristophanes, Xenophon and Plato." } },
+        "accessibilityLabel": "Socrates, known only through three sources: Aristophanes, Xenophon and Plato." } },
 
     { "id": "method", "type": "steps", "style": "cycle", "sourceRefs": ["s1"],
       "heading": "The Socratic method",

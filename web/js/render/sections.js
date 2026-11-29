@@ -113,12 +113,12 @@ const stepText = st => `<div class="step-title">${md(st.title)}</div>${st.body ?
 
 function chartSection(s) {
   const tag = { sourced: ['Sourced data', 'check'], computed: ['Computed', 'function'], illustrative: ['Illustrative, not real data', 'pencil'] }[s.dataKind];
-  const table = `<table class="sr-only"><caption>${esc(s.heading ?? s.yLabel)}</caption>
+  const table = `<div class="sr-only"><table><caption>${esc(s.heading ?? s.yLabel)}</caption>
     <thead><tr><th>${esc(s.xLabel)}</th>${s.series.map(se => `<th>${esc(se.name)}</th>`).join('')}</tr></thead>
     <tbody>${[...new Set(s.series.flatMap(se => se.points.map(p => p.x)))].map(x => `<tr><th>${esc(x)}</th>${s.series.map(se => {
       const p = se.points.find(q => q.x === x);
       return `<td>${p ? esc(formatValue(p.y, s.unit)) : '–'}</td>`;
-    }).join('')}</tr>`).join('')}</tbody></table>`;
+    }).join('')}</tr>`).join('')}</tbody></table></div>`;
   return heading(s.heading) +
     `<span class="data-tag">${icon(tag[1])}${tag[0]}</span>` +
     `<figure class="visual chart-figure">${table}` +

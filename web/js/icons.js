@@ -128,6 +128,12 @@ const P = {
   wave: '<path d="M2 9c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.5 5 0M2 15c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.5 5 0"/>',
   mountain: '<path d="M2 20l7-12 4 6 3-4 6 10z"/>',
   branch: '<path d="M6 21v-6a5 5 0 0 1 5-5h7M14 6l4 4-4 4"/><path d="M6 3v8"/>',
+  heartFill: '<path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.8C20 15.4 12 20 12 20z" fill="currentColor"/>',
+  bookmark: '<path d="M6 3.5h12v17l-6-4.5-6 4.5z"/>',
+  bookmarkFill: '<path d="M6 3.5h12v17l-6-4.5-6 4.5z" fill="currentColor"/>',
+  share: '<path d="M12 15V3.5M7.5 8L12 3.5 16.5 8"/><path d="M8 11H6v9.5h12V11h-2"/>',
+  reel: '<rect x="5" y="2.5" width="14" height="13" rx="2.5"/><path d="M7 19h10M9 21.5h6"/><path d="M10.5 6.5l4 2.5-4 2.5z" fill="currentColor"/>',
+  chevronUp: '<path d="M6 15l6-6 6 6"/>',
   disc: '<circle cx="12" cy="12" r="8" fill="currentColor"/>',
 };
 

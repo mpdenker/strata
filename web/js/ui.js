@@ -6,7 +6,7 @@ import { addDays, weekStart, formatKey } from './logic/daykey.js';
 
 export const app = {
   name: 'Strata',
-  version: '0.2-web',
+  version: '0.3-web',
   /** Filled in by app.js: { lib, progress, go(hash) } */
 };
 
@@ -66,7 +66,7 @@ export function statusIcon(lesson, progress) {
 export function tabbar(active, dueCount) {
   const tab = (id, href, label, ic, extra = '') =>
     `<a href="${href}" ${active === id ? 'aria-current="page"' : ''}>${icon(ic)}${label}${extra}</a>`;
-  return `<nav class="tabbar" aria-label="Main">${tab('home', '#/', 'Home', 'home')}${tab('review', '#/review', 'Review', 'cards',
+  return `<nav class="tabbar" aria-label="Main">${tab('feed', '#/', 'For you', 'reel')}${tab('learn', '#/learn', 'Learn', 'books')}${tab('review', '#/review', 'Review', 'cards',
     dueCount ? `<span class="badge" aria-label="${dueCount} due">${dueCount > 99 ? '99+' : dueCount}</span>` : '')}${tab('you', '#/you', 'You', 'person')}</nav>`;
 }
 

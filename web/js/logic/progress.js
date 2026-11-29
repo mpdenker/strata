@@ -100,7 +100,7 @@ export class Progress {
   get cards() { return Object.values(this.state.cards); }
 
   /**
-   * Records one answer. context: 'inline' | 'final' | 'review'.
+   * Records one answer. context: 'inline' | 'final' | 'review' | 'feed' (the For you feed: like inline, but the lesson's own checks stay unanswered).
    * Returns { created, before, after } (box numbers) so screens can show what moved.
    */
   answer({ lessonID, questionID, localID, choice, correct, context }) {

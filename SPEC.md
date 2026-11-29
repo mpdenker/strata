@@ -59,6 +59,20 @@ You asked to make it a website now and put it in Xcode later. Steps 1–4 now ex
 | App name | `APP_DISPLAY_NAME` in `Config/App.xcconfig` | Read from the same line by the server and build script | One place to rename both |
 | Content problems screen | Debug builds only | Always on (a red banner on Home when a file fails to load) | Personal use; the Swift validator is still the full check |
 
+## 0.7 Swipe cards and a "For you" feed (decided 2026-11-28)
+
+You asked for it to feel like scrolling a social feed, as a replacement for that habit. The website now works this way; it takes the interaction pattern only, with Strata's own look, words and drawings. Where this section and §3–§5 disagree, this section wins. The iPhone app code (`App/`) still has the old long-scroll lesson and should follow this section when it's built.
+
+- **Home is now "For you"**: an endless vertical feed of full-screen cards, one at a time, that snap into place. Cards come from every lesson, in short runs of about four consecutive cards from one lesson, rotating through the five topics. A lesson's first run opens with a cover card ("New lesson", with a button to open the full lesson); its last card is followed by a "take the quiz" card, so the feed leads into finishing lessons, which is what counts toward the daily goal and streak. Every second run adds one due review question, if any are due. Cards you've already seen are skipped; when every card has been seen, the lessons seen longest ago come around again, so the feed never ends. Logic: `web/js/logic/feed.js` (tested).
+- **Each feed card** shows the lesson title and "card 3 of 20" (tap it to open the lesson at that card), the section itself, and a row with like ♥, share and save. Double-tap a card to like it. "Full lesson" opens the lesson at that card. A ⚡ counter in the header shows how many cards you've seen today (a card counts once per day, after you've stayed on it for about a second).
+- **Lessons are swipe cards too**: a cover card, one card per section (a check with two questions becomes two cards), a sources card and a "take the final quiz" card. The top bar shows one segment per card. Resume saves which card you were on. The final quiz, review sessions and Lesson complete are unchanged.
+- **Questions in the feed**: a lesson's own check questions appear as cards and go into your review deck like inline checks (as context `feed`, which doesn't mark the lesson's checks answered). Due review cards answered in the feed move boxes exactly as in a review session.
+- **Tabs**: For you · Learn (the old Home: continue card, due card, topic shelves) · Review · You. You adds **Saved** (cards you bookmarked, each opening the lesson at that card) and "cards today".
+- **Fitting a screen**: most sections fit one phone screen. Cards slightly taller than the screen get tighter spacing and then smaller visuals; longer ones (a few timelines, comparisons and source lists) scroll within the card before the next one snaps in. At accessibility text sizes nothing is shrunk.
+- **Motion**: each card's visual builds when the card lands. Reduce Motion shows every visual complete and turns off the card entrance, heart and counter animations.
+- **Keyboard**: ↓/↑, J/K, Space and Page keys move one card.
+- Likes, saves and seen cards are stored on the device only (`localStorage` key `strata.feed.v1`); Reset progress deletes them too. Sharing uses the system share sheet (or copies the link); the app itself sends nothing.
+
 ## 1. Product in one paragraph
 
 Strata teaches five topics (Psychology, Science & Technology, Finance & Business, History, Philosophy) through 30 long, visual scroll lessons of 10–15 minutes each. A lesson is one vertical page of 15–25 sections. Each section holds one idea: a large diagram built from data, plus a few sentences. Visuals draw themselves as they scroll into view. Quiz checks sit mid-lesson, a 5-question quiz closes the lesson, and every question you answer goes into a Leitner spaced-review deck. A daily goal, a streak with a weekly freeze, and a local reminder bring you back. Everything is bundled in the app; it never touches the network.

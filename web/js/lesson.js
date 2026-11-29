@@ -1,152 +1,125 @@
-// The scroll lesson (S3), the final quiz (S4) and Lesson complete (S5).
+// The lesson as swipe cards (S3), the final quiz (S4) and Lesson complete (S5).
 import { app, esc, md, icon, topicStyle, goalRing, streakChip, weekDots, downloadReminder } from './ui.js';
 import { renderSection, questionCard } from './render/sections.js';
 import { hydrate, clearRegistry } from './render/visuals.js';
-import { setShown, build } from './render/stage.js';
+import { mountReel, actionRow, syncActions, shareLink, toast, swipeHint } from './reel.js';
 import { citation, correctChoice, inlineQuestions, globalID } from './content.js';
 import { plural } from './text.js';
 
-const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// MARK: - S3 scroll lesson
+// MARK: - S3 lesson, as full-screen cards
 
-export function lessonScreen(root, lesson) {
-  const { lib, progress } = app;
+/** A lesson as one card per section; a check with two questions becomes two cards. */
+export function lessonCardList(lesson) {
+  const out = [];
+  for (const s of lesson.sections) {
+    if (s.type === 'check' && s.questions.length > 1) s.questions.forEach(q => out.push({ s: { ...s, questions: [q] }, key: null }));
+    else out.push({ s, key: s.type === 'check' ? null : `${lesson.id}/${s.id}` });
+  }
+  return out;
+}
+
+export function lessonScreen(root, lesson, { at = null } = {}) {
+  const { lib, progress, feed } = app;
   const topic = lib.topic(lesson.topic);
   const p = progress.openLesson(lesson);
   clearRegistry();
 
+  const items = lessonCardList(lesson);
   const sources = lesson.sources.map(s => `<li id="src-${esc(s.id)}">${esc(citation(s))}${s.url ? ` <a href="${esc(s.url)}" target="_blank" rel="noopener">Open source</a>` : ''}</li>`).join('');
+  const cover = `<article class="reel-card cover" data-sid="" aria-label="${esc(lesson.title)}"><div class="card-body">
+      <div class="cover-ic">${icon(topic.symbol)}</div>
+      <div class="eyebrow">${esc(topic.name)} · ${lesson.minutes} min · ${items.length} cards</div>
+      <h1>${md(lesson.title)}</h1>
+      <p class="goal">${md(lesson.goal)}</p>
+      ${topic.note ? `<p class="note">${icon('info')}<span>${esc(topic.note)}</span></p>` : ''}
+    </div>${swipeHint()}</article>`;
+  const cards = items.map(({ s, key }) => `<article class="reel-card t-${s.type}" data-sid="${esc(s.id)}"${key ? ` data-key="${esc(key)}"` : ''}>
+      <div class="card-body">${renderSection(s, lesson, p.answers)}</div>
+      ${key ? actionRow(key, feed) : ''}</article>`).join('');
+  const end = `<article class="reel-card t-sources" data-sid="#sources"><div class="card-body">
+      <section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><ol>${sources}</ol>
+      ${lesson.factCheck ? `<p class="factcheck">Fact-checked ${esc(lesson.factCheck.checkedOn)}. ${esc(lesson.factCheck.notes)}</p>` : ''}</section>
+    </div></article>
+    <article class="reel-card t-end" data-sid="#end"><div class="card-body lesson-end">
+      ${icon('sparkles', { cls: 'end-ic' })}
+      <h2>That's the whole lesson</h2>
+      <p>Five questions to lock it in. They join your review deck, and finishing counts toward today's goal.</p>
+      <a class="btn topic block" href="#/lesson/${esc(lesson.id)}/quiz">Take the final quiz ${icon('arrowRight')}</a>
+    </div></article>`;
+  const total = items.length + 3;
+
   root.innerHTML = `<div class="lesson-screen topic-scope" style="${topicStyle(topic)}">
-    <header class="topbar">
+    <header class="reel-top">
       <a class="icon-btn" href="${esc(app.returnTo ?? '#/')}" aria-label="Close lesson">${icon('close')}</a>
-      <div class="track" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
-      <span class="left" aria-live="off">${lesson.minutes} min</span>
+      <div class="segs" role="progressbar" aria-label="Lesson progress" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="1">${'<i></i>'.repeat(total)}</div>
+      <span class="left" aria-hidden="true">1/${total}</span>
     </header>
-    <article class="lesson">
-      <header class="lesson-header">
-        <div class="eyebrow">${icon(topic.symbol)}${esc(topic.name)} · ${lesson.minutes} min</div>
-        <h1>${md(lesson.title)}</h1>
-        <p class="goal">${md(lesson.goal)}</p>
-        ${topic.note ? `<p class="note">${icon('info')}<span>${esc(topic.note)}</span></p>` : ''}
-      </header>
-      ${lesson.sections.map(s => renderSection(s, lesson, p.answers)).join('')}
-      <section class="sources" aria-labelledby="sources-h">
-        <h2 id="sources-h">Sources</h2><ol>${sources}</ol>
-        ${lesson.factCheck ? `<p class="factcheck">Fact-checked ${esc(lesson.factCheck.checkedOn)}. ${esc(lesson.factCheck.notes)}</p>` : ''}
-      </section>
-      <div class="lesson-end">
-        <p>Five questions to lock it in. They join your review deck.</p>
-        <a class="btn topic block" href="#/lesson/${esc(lesson.id)}/quiz">Take the final quiz ${icon('arrowRight')}</a>
-      </div>
-    </article>
+    <main class="reel" tabindex="-1">${cover}${cards}${end}</main>
     <div class="resume-pill hide" role="status"><span>Resumed where you left off</span><button type="button" data-start-over>Start over</button></div>
   </div>`;
 
   const screen = root.firstElementChild;
-  const article = screen.querySelector('.lesson');
-  const bar = screen.querySelector('.track');
+  const reel = screen.querySelector('.reel');
+  const segs = [...screen.querySelectorAll('.segs i')];
+  const bar = screen.querySelector('.segs');
   const left = screen.querySelector('.left');
-  const sections = [...article.querySelectorAll('.layer')];
-  const visible = new Set();
-  const cancels = [];
-  const sda = CSS.supports?.('animation-timeline: view()');
-  document.documentElement.classList.toggle('no-sda', !sda);
+  hydrate(reel);
 
-  hydrate(article);
-  if (reduceMotion()) for (const st of article.querySelectorAll('.staged')) setShown(st, Number(st.dataset.total), { instant: true });
-
-  const topH = () => screen.querySelector('.topbar').offsetHeight;
-
-  // Layer B: start each section's builds the first time 35% of it (or of the screen) is visible.
-  function checkVisible() {
-    const top = topH(), viewport = innerHeight - top;
-    for (const el of sections) {
-      const r = el.getBoundingClientRect();
-      if (!sda && r.top < innerHeight * 0.92) el.classList.add('in');
-      if (visible.has(el)) continue;
-      const shown = Math.min(r.bottom - top, viewport) - Math.max(r.top - top, 0);
-      if (r.height > 0 && shown >= 0.35 * Math.min(r.height, viewport)) {
-        visible.add(el);
-        if (reduceMotion()) continue;
-        for (const st of el.querySelectorAll('.staged')) {
-          if (Number(st.dataset.shown ?? 0) > 0) continue;
-          cancels.push(build(st, { stagger: Number(st.dataset.stagger ?? 260) }));
-        }
-      }
-    }
-  }
-
-  // Progress bar and minutes left.
-  function updateProgress() {
-    const max = document.documentElement.scrollHeight - innerHeight;
-    const f = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
-    bar.firstElementChild.style.width = `${f * 100}%`;
-    bar.setAttribute('aria-valuenow', Math.round(f * 100));
-    const mins = Math.max(0, Math.ceil(lesson.minutes * (1 - f)));
-    left.textContent = f > 0.98 ? 'Done' : `${mins} min left`;
-    return f;
-  }
-
-  // Resume point: the top-most visible section, and how far into it.
-  function anchor() {
-    const top = topH();
-    const el = sections.find(s => s.getBoundingClientRect().bottom > top + 1);
-    if (!el) return { anchorSectionID: sections.at(-1)?.dataset.sid ?? null, anchorFraction: 1 };
-    const r = el.getBoundingClientRect();
-    if (el === sections[0] && r.top > top) return { anchorSectionID: null, anchorFraction: 0 };
-    return { anchorSectionID: el.dataset.sid, anchorFraction: Math.max(0, (top - r.top) / r.height) };
-  }
-
-  let saveTimer = null;
-  const save = () => { clearTimeout(saveTimer); progress.saveResume(lesson.id, { ...anchor(), progress: updateProgress() }); };
-
-  let ticking = false;
-  const onScroll = () => {
-    checkVisible(); // every event, so a fast fling can't skip past a visual
-    clearTimeout(saveTimer);
-    saveTimer = setTimeout(save, 800);
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => { ticking = false; updateProgress(); });
+  let active = 0;
+  const save = () => {
+    const card = reel.children[active];
+    const sid = card?.dataset.sid || null;
+    progress.saveResume(lesson.id, { anchorSectionID: sid, anchorFraction: 0, progress: total > 1 ? active / (total - 1) : 1 });
   };
+  const ctl = mountReel(reel, {
+    onActive(card, i) {
+      active = i;
+      segs.forEach((s, j) => s.classList.toggle('on', j <= i));
+      bar.setAttribute('aria-valuenow', i + 1);
+      left.textContent = `${i + 1}/${total}`;
+      save();
+    },
+    onLike(card) { feed.toggleLike(card.dataset.key, true); syncActions(card, feed); },
+  });
   const onHide = () => { if (document.visibilityState === 'hidden') save(); };
-
-  addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll);
   document.addEventListener('visibilitychange', onHide);
-  addEventListener('pagehide', save);
 
-  // Inline checks
-  article.addEventListener('click', e => {
+  // Inline checks, likes, saves, shares
+  reel.addEventListener('click', e => {
+    const act = e.target.closest('[data-act]');
+    if (act) {
+      const card = act.closest('.reel-card');
+      const key = card.dataset.key;
+      if (act.dataset.act === 'like') feed.toggleLike(key);
+      if (act.dataset.act === 'save') { if (feed.toggleSave(key)) toast('Saved to You'); }
+      if (act.dataset.act === 'share') shareLink(`${location.origin}${location.pathname}#/lesson/${lesson.id}/at/${card.dataset.sid}`, plainTitle(lesson));
+      syncActions(card, feed);
+      return;
+    }
     const btn = e.target.closest('.choice');
-    const card = btn?.closest('.qcard');
-    if (!btn || !card || btn.getAttribute('aria-disabled') === 'true') return;
-    const localID = card.dataset.local;
+    const qc = btn?.closest('.qcard');
+    if (!btn || !qc || btn.getAttribute('aria-disabled') === 'true') return;
+    const localID = qc.dataset.local;
     const q = lesson.sections.flatMap(s => s.questions ?? []).find(x => x.id === localID);
     const choice = btn.dataset.choice;
-    progress.answer({ lessonID: lesson.id, questionID: card.dataset.q, localID, choice, correct: choice === correctChoice(q), context: 'inline' });
-    card.outerHTML = questionCard(q, card.dataset.q, { picked: choice, context: 'inline', localID });
-    article.querySelector(`.qcard[data-q="${CSS.escape(card.dataset.q)}"] .choice[data-choice="${CSS.escape(choice)}"]`)?.focus();
+    progress.answer({ lessonID: lesson.id, questionID: qc.dataset.q, localID, choice, correct: choice === correctChoice(q), context: 'inline' });
+    qc.outerHTML = questionCard(q, qc.dataset.q, { picked: choice, context: 'inline', localID });
+    reel.querySelector(`.qcard[data-q="${CSS.escape(qc.dataset.q)}"] .choice[data-choice="${CSS.escape(choice)}"]`)?.focus();
   });
 
-  // Restore the saved position (after layout), then show the "Resumed" pill.
-  history.scrollRestoration = 'manual';
+  // Start at a linked card, or where you left off.
   const pill = screen.querySelector('.resume-pill');
-  const target = p.anchorSectionID
-    ? (article.querySelector(`[data-sid="${CSS.escape(p.anchorSectionID)}"]`) ?? null)
-    : null;
-  const restore = () => {
-    if (!target) { scrollTo(0, 0); return; }
-    const y = target.getBoundingClientRect().top + scrollY - topH() + p.anchorFraction * target.offsetHeight;
-    scrollTo({ top: y, behavior: 'instant' });
-  };
-  restore();
-  requestAnimationFrame(() => { restore(); updateProgress(); checkVisible(); });
-  if (target) {
+  const want = at ?? p.anchorSectionID;
+  const startIndex = want ? [...reel.children].findIndex(c => c.dataset.sid === want) : 0;
+  requestAnimationFrame(() => {
+    ctl.go(Math.max(0, startIndex), { instant: true });
+    reel.focus({ preventScroll: true });
+  });
+  if (!at && startIndex > 0) {
     pill.classList.remove('hide');
-    const hideTimer = setTimeout(() => pill.classList.add('hide'), 4000);
-    cancels.push(() => clearTimeout(hideTimer));
+    const t = setTimeout(() => pill.classList.add('hide'), 4000);
+    pill.addEventListener('click', () => clearTimeout(t), { once: true });
   }
   pill.querySelector('[data-start-over]').addEventListener('click', () => {
     progress.startOver(lesson.id);
@@ -156,13 +129,12 @@ export function lessonScreen(root, lesson) {
 
   return () => {
     save();
-    cancels.forEach(c => c());
-    removeEventListener('scroll', onScroll);
-    removeEventListener('resize', onScroll);
+    ctl.destroy();
     document.removeEventListener('visibilitychange', onHide);
-    removeEventListener('pagehide', save);
   };
 }
+
+const plainTitle = lesson => lesson.title.replace(/[*_`]/g, '');
 
 // MARK: - S4 final quiz
 

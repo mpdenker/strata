@@ -2,7 +2,7 @@
 
 A personal app that teaches five topics through long, visual scroll lessons. Diagrams draw themselves as you scroll, quiz checks sit along the way, and spaced review plus a daily streak bring you back. The design is in [SPEC.md](SPEC.md).
 
-**Status:** the **website** in `web/` is complete through Step 5: all **30 lessons** (six per topic), all section types, inline checks and final quizzes, resume, Leitner review, streak with weekly freeze, daily goal, Home, topic pages and the You tab. It works offline after the first visit. The **iPhone app** code (`App/`, SwiftUI) is from Step 1 and hasn't been run yet; it needs Xcode. Both read the same lesson files in `Content/`. SPEC.md §0.6 lists how the website differs from the iPhone spec.
+**Status:** the **website** in `web/` is complete through Step 5: all **30 lessons** (six per topic), all section types, inline checks and final quizzes, resume, Leitner review, streak with weekly freeze, daily goal, topic pages and the You tab. Home is a **For you** feed: full-screen cards from every lesson that you flick through one at a time, with likes, saves and review questions mixed in, and lessons are swipe cards too (SPEC.md §0.7). It works offline after the first visit. The **iPhone app** code (`App/`, SwiftUI) is from Step 1 and hasn't been run yet; it needs Xcode. Both read the same lesson files in `Content/`. SPEC.md §0.6 lists how the website differs from the iPhone spec.
 
 **How the lessons were checked:** every lesson cites 2–4 sources (mostly OpenStax textbooks, the Stanford Encyclopedia of Philosophy, government data and public-domain primary texts), and its `factCheck` note says what was checked against what. Numbers, dates and quotes that couldn't be confirmed in a source that loaded were cut, not softened, so some lessons differ from the outlines in SPEC.md §18. Charts are labeled sourced, computed or illustrative, and genuine disputes carry a **Contested** note.
 
@@ -32,7 +32,7 @@ Then open http://localhost:8000. Progress is saved in that browser.
 scripts/test-web.sh
 ```
 
-38 tests of the website's logic and content, run with macOS's built-in JavaScript engine (no Node needed): Leitner boxes and due dates, streak with freezes, missed days, daylight saving and time-zone travel, resume after reload, every lesson loading, every icon name mapping to an icon, and topic color contrast. You can also open http://localhost:8000/tests/ while the server runs.
+47 tests of the website's logic and content, run with macOS's built-in JavaScript engine (no Node needed): Leitner boxes and due dates, streak with freezes, missed days, daylight saving and time-zone travel, resume after reload, every lesson loading, every icon name mapping to an icon, and topic color contrast, and which cards the For you feed shows next. You can also open http://localhost:8000/tests/ while the server runs.
 
 The lesson rules and the iPhone app's model code have their own tests (43, needs the Command Line Tools):
 
@@ -79,8 +79,9 @@ Change `APP_DISPLAY_NAME` in `Config/App.xcconfig`. The iPhone app and the websi
 
 ```
 web/                  the website: index.html, styles.css, sw.js (offline), js/, tests/
-  js/logic/           Leitner, streak, day keys, saved progress (no page code, so tests run it)
+  js/logic/           Leitner, streak, day keys, saved progress, feed order (no page code, so tests run it)
   js/render/          section types, visuals, charts, staged builds
+  js/reel.js          swipe cards (feed and lessons); js/feed-screen.js draws the For you feed
 Content/              topics.json + Lessons/<topic>/*.json, shared by web and iPhone
 scripts/              serve.py, build_web.py, test-web.sh, typecheck-macos.sh
 App/                  iPhone app (SwiftUI), Step 1
@@ -92,4 +93,4 @@ SPEC.md               the design
 
 ## Privacy
 
-No accounts, analytics or trackers, and no third-party code. The website only loads its own files from wherever it's served (GitHub Pages or your Mac). The code and lessons are public on GitHub; your progress is not. Your progress stays in your browser on that device; "Reset progress" in the You tab deletes it. Source links open only when you tap them.
+No accounts, analytics or trackers, and no third-party code. The website only loads its own files from wherever it's served (GitHub Pages or your Mac). The code and lessons are public on GitHub; your progress is not. Your progress, likes and saves stay in your browser on that device; "Reset progress" in the You tab deletes it. Source links open only when you tap them.
